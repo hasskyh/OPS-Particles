@@ -1,4 +1,4 @@
-// Auto-generated at 2026-10-29 00:13:59.410033 by ops-translator legacy
+// Auto-generated at 2026-11-04 15:42:52.424859 by ops-translator legacy
 
 __constant__ int dims_advec_mom_kernel_mass_flux_z [2][2];
 static int dims_advec_mom_kernel_mass_flux_z_h [2][2] = {{0}};

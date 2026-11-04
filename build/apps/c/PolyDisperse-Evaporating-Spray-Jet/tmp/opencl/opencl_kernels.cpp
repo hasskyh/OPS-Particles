@@ -1,4 +1,4 @@
-// Auto-generated at 2026-10-29 00:14:13.820447 by ops-translator legacy
+// Auto-generated at 2026-11-04 15:43:04.368292 by ops-translator legacy
 
 //header
 #define OPS_API 2
@@ -74,11 +74,17 @@ void ops_decl_const_char(OPS_instance *instance, int dim, char const * type, int
     if(!isbuilt) {
       //clSafeCall( clUnloadCompiler() );
 
-      instance->opencl_instance->OPS_opencl_core.n_kernels = 1;
-      instance->opencl_instance->OPS_opencl_core.kernel = (cl_kernel*) malloc(1*sizeof(cl_kernel));
+      instance->opencl_instance->OPS_opencl_core.n_kernels = 7;
+      instance->opencl_instance->OPS_opencl_core.kernel = (cl_kernel*) malloc(7*sizeof(cl_kernel));
     }
     isbuilt = true;
   }
   
 //user kernel files
+#include "set_one_opencl_kernel.cpp"
+#include "set_val_opencl_kernel.cpp"
 #include "set_zero_opencl_kernel.cpp"
+#include "set_equilibrium_opencl_kernel.cpp"
+#include "macro_opencl_kernel.cpp"
+#include "collide_opencl_kernel.cpp"
+#include "stream_opencl_kernel.cpp"

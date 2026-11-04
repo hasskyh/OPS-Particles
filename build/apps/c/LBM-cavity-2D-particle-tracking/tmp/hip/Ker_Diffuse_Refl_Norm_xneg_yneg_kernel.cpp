@@ -1,4 +1,4 @@
-// Auto-generated at 2026-10-29 00:14:13.238460 by ops-translator legacy
+// Auto-generated at 2026-10-29 18:23:27.321931 by ops-translator legacy
 
 __constant__ int dims_Ker_Diffuse_Refl_Norm_xneg_yneg [2][1];
 static int dims_Ker_Diffuse_Refl_Norm_xneg_yneg_h [2][1] = {{0}};

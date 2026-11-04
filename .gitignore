@@ -30,4 +30,6 @@ ops/fortran/mod
 *.lst
 tea*.in
 .clang-format
-
+.build/
+.build_gcc
+.apps/c/PolyDisperse-Evaporating-Spray-Jet/build.sh

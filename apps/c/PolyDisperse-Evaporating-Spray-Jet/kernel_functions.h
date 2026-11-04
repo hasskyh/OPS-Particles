@@ -1,29 +1,18 @@
 /*
  * kernel_functions.h
  *
- *  Created on: Sep 3, 2025
- *      Author: valantis
+ *  Created on: OCT 29, 2026
+ *      Author: hasskyh
  */
 
 #ifndef KERNEL_FUNCTIONS_H_
 #define KERNEL_FUNCTIONS_H_
+#include <cmath>
 
-inline double calculate_feq2D(const double rho,const double u, const double v,
-                              const int cx,const int cy, const double wi,
-                              double cs) {
+inline double sum_rho(double data[], double x_int[],
+                      double xf[], double yf[], double  dx)
+{ return 0.0; }
 
-  double c_x = static_cast<double>(cx);
-  double c_y = static_cast<double>(cy);
-
-  double cu = cs * c_x * u + cs * c_y * v;
-  double c2 = cs * c_x * cs * c_x
-            + cs * c_y * cs * c_y;
-  double cu2 = cu * cu;
-  double u2 = u * u + v * v;
-  double res = 1.0 + cu + 0.5 * (cu2 - u2);
-
-  return wi * rho * res;
-}
 
 inline double interpolate_data_to_elem(double data[], double x_int[],
                                        double xf[], double yf[], double  dx) {
@@ -47,8 +36,5 @@ inline double interpolate_data_to_elem(double data[], double x_int[],
          N1, N2, N3, N4);
 */
   return data[0] * N1 + data[1] * N2 + data[2] * N3 + data[3] * N4;
-
-
-
 }
-#endif /* APPS_C_OPS_LBM_CAVITY_2D_KERNEL_FUNCTIONS_H_ */
+#endif

@@ -64,21 +64,6 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("C:/Users/44793/VScode/OPS/build/apps/c/mb_shsgc/cmake_install.cmake")
-endif()
-
-if(NOT CMAKE_INSTALL_LOCAL_ONLY)
-  # Include the install script for the subdirectory.
-  include("C:/Users/44793/VScode/OPS/build/apps/c/ops-lbm/step5/cmake_install.cmake")
-endif()
-
-if(NOT CMAKE_INSTALL_LOCAL_ONLY)
-  # Include the install script for the subdirectory.
-  include("C:/Users/44793/VScode/OPS/build/apps/c/LBM-cavity-2D-particle-tracking/cmake_install.cmake")
-endif()
-
-if(NOT CMAKE_INSTALL_LOCAL_ONLY)
-  # Include the install script for the subdirectory.
   include("C:/Users/44793/VScode/OPS/build/apps/c/PolyDisperse-Evaporating-Spray-Jet/cmake_install.cmake")
 endif()
 

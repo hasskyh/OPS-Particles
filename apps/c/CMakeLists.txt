@@ -1007,13 +1007,13 @@
     endif()
 
 #   App: mb_shsgc   # Compiles OK
-    add_subdirectory(mb_shsgc)
+#    add_subdirectory(mb_shsgc)
 
 #   App: ops-lbm    # Compiles OK
-    add_subdirectory(ops-lbm/step5)
+#    add_subdirectory(ops-lbm/step5)
 
 #   App: lbm cavity
-    add_subdirectory(LBM-cavity-2D-particle-tracking)
+#    add_subdirectory(LBM-cavity-2D-particle-tracking)
 
 #   App: PolyDisperse evaporating spray jet
     add_subdirectory(PolyDisperse-Evaporating-Spray-Jet)

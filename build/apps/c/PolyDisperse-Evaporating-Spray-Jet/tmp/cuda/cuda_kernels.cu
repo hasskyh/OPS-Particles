@@ -1,4 +1,4 @@
-// Auto-generated at 2026-10-29 00:14:13.722737 by ops-translator legacy
+// Auto-generated at 2026-11-04 15:43:04.269395 by ops-translator legacy
 
 //header
 #define OPS_API 2
@@ -42,4 +42,10 @@ int size, char *dat, char const *name){
 
 
 //user kernel files
+#include "set_one_kernel.cu"
+#include "set_val_kernel.cu"
 #include "set_zero_kernel.cu"
+#include "set_equilibrium_kernel.cu"
+#include "macro_kernel.cu"
+#include "collide_kernel.cu"
+#include "stream_kernel.cu"

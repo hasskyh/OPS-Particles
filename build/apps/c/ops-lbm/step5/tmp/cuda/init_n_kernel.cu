@@ -1,4 +1,4 @@
-// Auto-generated at 2026-10-29 00:14:12.344538 by ops-translator legacy
+// Auto-generated at 2026-10-29 18:23:25.898296 by ops-translator legacy
 
 __constant__ int dims_init_n [2][1];
 static int dims_init_n_h [2][1] = {{0}};

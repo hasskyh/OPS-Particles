@@ -1,4 +1,4 @@
-// Auto-generated at 2026-10-29 00:14:11.578773 by ops-translator legacy
+// Auto-generated at 2026-10-29 18:37:19.327830 by ops-translator legacy
 
 __constant__ int dims_calupwindeff_kernel [7][1];
 static int dims_calupwindeff_kernel_h [7][1] = {{0}};

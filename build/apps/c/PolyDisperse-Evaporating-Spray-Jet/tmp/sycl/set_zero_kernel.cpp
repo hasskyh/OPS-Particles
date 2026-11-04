@@ -1,4 +1,4 @@
-// Auto-generated at 2026-10-29 00:14:13.828584 by ops-translator legacy
+// Auto-generated at 2026-11-04 15:43:04.382150 by ops-translator legacy
 
 
 //  ==================
@@ -32,12 +32,12 @@ void ops_par_loop_set_zero_execute(ops_kernel_descriptor *desc)
     args[0] = arg0;
 
 #if defined(CHECKPOINTING) && !defined(OPS_LAZY)
-    if (!ops_checkpointing_before(args,1, range, 0)) return;
+    if (!ops_checkpointing_before(args,1, range, 2)) return;
 #endif
 
     if (block->instance->OPS_diags > 1) {
-        ops_timing_realloc(block->instance, 0, "set_zero");
-        block->instance->OPS_kernels[0].count++;
+        ops_timing_realloc(block->instance, 2, "set_zero");
+        block->instance->OPS_kernels[2].count++;
         ops_timers_core(&__c1, &__t1);
     }
 
@@ -85,7 +85,7 @@ int arg_idx[3];
 
     if (block->instance->OPS_diags > 1) {
         ops_timers_core(&__c2, &__t2);
-        block->instance->OPS_kernels[0].mpi_time += __t2 - __t1;
+        block->instance->OPS_kernels[2].mpi_time += __t2 - __t1;
     }
 
     int start_0 = start[0];
@@ -130,7 +130,7 @@ int arg_idx[3];
     if (block->instance->OPS_diags > 1) {
         block->instance->sycl_instance->queue->wait();
         ops_timers_core(&__c1, &__t1);
-        block->instance->OPS_kernels[0].time += __t1 -__t2;
+        block->instance->OPS_kernels[2].time += __t1 -__t2;
     }
 
 #ifndef OPS_LAZY
@@ -143,8 +143,8 @@ int arg_idx[3];
 //  Update kernel record
 //  ====================
     ops_timers_core(&__c2, &__t2);
-    block->instance->OPS_kernels[0].mpi_time += __t2 -__t1;
-    block->instance->OPS_kernels[0].transfer += ops_compute_transfer(dim, start, end, &arg0);
+    block->instance->OPS_kernels[2].mpi_time += __t2 -__t1;
+    block->instance->OPS_kernels[2].transfer += ops_compute_transfer(dim, start, end, &arg0);
 }
 }
 
@@ -161,6 +161,6 @@ void ops_par_loop_set_zero(
 
     args[0] = arg0;
 
-    create_kerneldesc_and_enque("set_zero", args, 1, 0, dim, 1, range, block, ops_par_loop_set_zero_execute);
+    create_kerneldesc_and_enque("set_zero", args, 1, 2, dim, 1, range, block, ops_par_loop_set_zero_execute);
 }
 #endif
