@@ -151,3 +151,62 @@ void bump_experiment(ACC<double> &ux,
                   (z-centrez)*(z-centrez);
   ux(0,0,0) = amplitude * exp(-r_sqrd / (2 * width * width));
 }
+
+// This copies the nearest neighbour cell into the boundary cells, aka an open boundary
+void open_boundary(ACC<double> &f,
+                   const int *idx,
+                   const int *dims) {
+  int ox = idx[0] < 0 ? 1 : (idx[0] >= dims[0] ? -1 : 0);
+  int oy = idx[1] < 0 ? 1 : (idx[1] >= dims[1] ? -1 : 0);
+  int oz = idx[2] < 0 ? 1 : (idx[2] >= dims[2] ? -1 : 0);
+
+  for (int i = 0; i < 27; i++) f(i,0,0,0) = f(i,ox,oy,oz);
+}
+
+void inlet(ACC<double> &f, const int *idx, double *params,
+  const int *cx, const int *cy, const int *cz, const double *w) {
+
+  const double centre_y = params[0];
+  const double centre_z = params[1];
+  const double radius   = params[2];
+  const double u_inlet  = params[3];
+  const double density  = params[4];
+
+  const double dy = idx[1] - centre_y;
+  const double dz = idx[2] - centre_z;
+
+  if (dy*dy + dz*dz <= radius*radius) {
+    const double uu = u_inlet * u_inlet;
+
+    for (int i = 0; i < 27; i++) {
+      double cu = cx[i] * u_inlet;
+
+      f(i,0,0,0) = w[i] * density *
+        (1 + 3*cu + 4.5*cu*cu - 1.5*uu);
+    }
+  }
+}
+
+void spawn_particles(ACC<double> &f, const int *idx, double *params,
+  const int *cx, const int *cy, const int *cz, const double *w) {
+
+  const double centre_y = params[0];
+  const double centre_z = params[1];
+  const double radius   = params[2];
+  const double u_inlet  = params[3];
+  const double density  = params[4];
+
+  const double dy = idx[1] - centre_y;
+  const double dz = idx[2] - centre_z;
+
+  if (dy*dy + dz*dz <= radius*radius) {
+    const double uu = u_inlet * u_inlet;
+
+    for (int i = 0; i < 27; i++) {
+      double cu = cx[i] * u_inlet;
+
+      f(i,0,0,0) = w[i] * density *
+        (1 + 3*cu + 4.5*cu*cu - 1.5*uu);
+    }
+  }
+}

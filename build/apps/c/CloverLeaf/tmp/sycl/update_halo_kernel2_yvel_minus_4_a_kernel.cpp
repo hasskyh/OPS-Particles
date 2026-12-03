@@ -1,4 +1,4 @@
-// Auto-generated at 2026-11-04 15:42:46.095399 by ops-translator legacy
+// Auto-generated at 2026-12-03 17:12:31.768602 by ops-translator legacy
 
 
 //  ==================

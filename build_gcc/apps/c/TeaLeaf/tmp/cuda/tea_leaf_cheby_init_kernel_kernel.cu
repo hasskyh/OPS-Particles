@@ -1,4 +1,4 @@
-// Auto-generated at 2026-11-04 18:17:35.132690 by ops-translator legacy
+// Auto-generated at 2026-12-03 21:33:28.492888 by ops-translator legacy
 
 __constant__ int dims_tea_leaf_cheby_init_kernel [8][1];
 static int dims_tea_leaf_cheby_init_kernel_h [8][1] = {{0}};

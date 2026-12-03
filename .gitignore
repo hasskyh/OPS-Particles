@@ -33,3 +33,6 @@ tea*.in
 .build/
 .build_gcc
 .apps/c/PolyDisperse-Evaporating-Spray-Jet/build.sh
+
+# Throwaway image experiment (see image_sim/)
+apps/c/PolyDisperse-Evaporating-Spray-Jet/image_sim/

@@ -97,19 +97,6 @@ int local_decide_rebuild(const double *xPart, const double *xGrid, const double 
   return 0;
 }
 
-void get_local_point(const int point,const int size[],
-                            const int d_m[],const int dim, int grid[]) {
-  int address = point;
-  for (int i = dim - 1; i >= 0; i--) {
-    int prod = 1;
-    for (int j = 0; j < i; j++)
-      prod *= size[j];
-    grid[i] = address / prod;
-    address -= grid[i] * prod;
-    grid[i] += d_m[i];
-  }
-}
-
 static int get_address(const int point[], const int size[], const int d_m[],
                        const int dim) {
   int address = 0;
@@ -2093,7 +2080,7 @@ int _ops_particle_decide_build_only_local_uniform(ops_particle_mapping map,
 
       if (del_flag) {
 
-        printf("Particle %d marked for deletion: [%f %f]", i, xpos[2 * i], xpos[2 * i + 1]);
+        // printf("Particle %d marked for deletion: [%f %f]", i, xpos[2 * i], xpos[2 * i + 1]);
 
        part2grid[i] = -1;
        map->decide = true; //Enforce mapping;

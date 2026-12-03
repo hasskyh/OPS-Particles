@@ -1,4 +1,4 @@
-// Auto-generated at 2026-11-04 18:17:38.462285 by ops-translator legacy
+// Auto-generated at 2026-12-03 21:33:30.874316 by ops-translator legacy
 
 //header
 #define OPS_3D
@@ -52,11 +52,13 @@ void ops_decl_const_char(OPS_instance *instance, int dim, char const * type, int
 }
 
 //user kernel files
+#include "init_particle_grid_kernel.cpp"
 #include "set_one_kernel.cpp"
 #include "set_val_kernel.cpp"
 #include "set_zero_kernel.cpp"
-#include "bump_experiment_kernel.cpp"
 #include "set_equilibrium_kernel.cpp"
 #include "collide_kernel.cpp"
+#include "open_boundary_kernel.cpp"
+#include "inlet_kernel.cpp"
 #include "stream_kernel.cpp"
 #include "macro_kernel.cpp"

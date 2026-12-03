@@ -1,4 +1,4 @@
-// Auto-generated at 2026-11-04 18:17:38.324709 by ops-translator legacy
+// Auto-generated at 2026-12-03 21:33:30.721707 by ops-translator legacy
 
 //header
 #define OPS_API 2
@@ -41,11 +41,13 @@ int size, char *dat, char const *name){
 
 
 //user kernel files
+#include "init_particle_grid_kernel.cpp"
 #include "set_one_kernel.cpp"
 #include "set_val_kernel.cpp"
 #include "set_zero_kernel.cpp"
-#include "bump_experiment_kernel.cpp"
 #include "set_equilibrium_kernel.cpp"
 #include "collide_kernel.cpp"
+#include "open_boundary_kernel.cpp"
+#include "inlet_kernel.cpp"
 #include "stream_kernel.cpp"
 #include "macro_kernel.cpp"

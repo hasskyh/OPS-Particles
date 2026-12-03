@@ -29,9 +29,9 @@ int main(int argc, char ** argv) {
     ops_init(argc, argv, 1);
 
     ops_block lb_block = ops_decl_block(3, "lattice-boltzmann_grid");
-    int xmax = 16;
-    int ymax = 16;
-    int zmax = 16;
+    int xmax = 32;
+    int ymax = 32;
+    int zmax = 32;
     ops_decl_const("xmax",1,"int",&xmax);
     ops_decl_const("ymax",1,"int",&ymax);
     ops_decl_const("zmax",1,"int",&zmax);
@@ -42,8 +42,8 @@ int main(int argc, char ** argv) {
     int d_m[]  = {-1,-1,-1};     // max boundary depths in the negative direction
     int d_p[]  = { 1, 1, 1};     // max boundary depths in the positive direction
 
-    const double velocity_val = 0.05;
-    const double tau = 0.8;
+    const double velocity_val = 0.0;
+    const double tau = 0.55;
 
     double *temp_dbl = NULL;
 
@@ -113,8 +113,9 @@ int main(int argc, char ** argv) {
 
     ops_partition("");
 
-    int full_range[] = {-1, xmax+1, -1, ymax+1, -1, zmax+1};
-    int interior[] = {0, xmax, 0, ymax, 0, zmax};
+    int full_range[] = {-1,xmax+1, -1,ymax+1, -1,zmax+1};
+    int interior[] = {0,xmax, 0,ymax, 0,zmax};
+    int left_wall[] = {-1,0, 0,ymax, 0,zmax};
     ops_par_loop(set_one, "set one", lb_block, 3, full_range,
       ops_arg_dat(rho, 1, S3D_1pt, "double", OPS_WRITE));
     ops_par_loop(set_val, "set val", lb_block, 3, full_range,
@@ -131,6 +132,17 @@ int main(int argc, char ** argv) {
     ops_par_loop(set_zero, "set zero", lb_block, 3, full_range,
       ops_arg_dat(pressure, 1, S3D_1pt, "double", OPS_WRITE));
 
+    //const double amplitude = 0.05;
+    //const double width = 2.0;
+    //const double params[] = {amplitude, width, xmax/2.0, ymax/2.0, zmax/2.0};
+
+    // Stencil for bump experiment
+    //ops_par_loop(bump_experiment, "bump", lb_block, 3, full_range,
+    //  ops_arg_dat(u_x, 1, S3D_1pt, "double", OPS_WRITE),
+    //  ops_arg_idx(),
+    //  ops_arg_gbl(params, 5, "double", OPS_READ)
+    //);
+    
     // Stencil for setting equilibrium
     ops_par_loop(set_equilibrium, "set equilibrium", lb_block, 3, full_range,
       ops_arg_dat(f,  27, S3D_1pt, "double", OPS_WRITE),
@@ -143,25 +155,20 @@ int main(int argc, char ** argv) {
       ops_arg_gbl(c_z, 27, "int", OPS_READ),
       ops_arg_gbl(w_d3q27, 27, "double", OPS_READ)
     );
-    
-    for (int timestep = 0; timestep < 10; timestep++) {
 
-      if (timestep % 5 == 0) {
+    double cpu;
+    double et;
+    ops_timers(&cpu, &et);
+    double inlet_velocity = 0.1;
+    double inlet_density  = 1.00;
+    double params[] = {ymax / 2.0, zmax / 2.0, 6, inlet_velocity, inlet_density};
+    for (int timestep = 0; timestep < 100; timestep++) {
+
+      if (timestep % 2 == 0) {
         output_grid_dat(group, timestep);
       }
 
-      ops_par_loop(macro, "macroscopic", lb_block, 3, full_range,
-        ops_arg_dat(f,  27, S3D_1pt, "double", OPS_READ),
-        ops_arg_dat(rho, 1, S3D_1pt, "double", OPS_WRITE),
-        ops_arg_dat(u_x, 1, S3D_1pt, "double", OPS_WRITE),
-        ops_arg_dat(u_y, 1, S3D_1pt, "double", OPS_WRITE),
-        ops_arg_dat(u_z, 1, S3D_1pt, "double", OPS_WRITE),
-        ops_arg_gbl(c_x, 27, "int", OPS_READ),
-        ops_arg_gbl(c_y, 27, "int", OPS_READ),
-        ops_arg_gbl(c_z, 27, "int", OPS_READ)
-      );
-
-      ops_par_loop(collide, "collide", lb_block, 3, full_range,
+      ops_par_loop(collide, "collide", lb_block, 3, interior,
         ops_arg_dat(f,  27, S3D_1pt, "double", OPS_READ),
         ops_arg_dat(f_copy,  27, S3D_1pt, "double", OPS_WRITE),
         ops_arg_dat(rho, 1, S3D_1pt, "double", OPS_READ),
@@ -175,6 +182,36 @@ int main(int argc, char ** argv) {
         ops_arg_gbl(&tau, 1, "double", OPS_READ)
       );
 
+      ops_par_loop(open_boundary, "boundary", lb_block, 3, full_range,
+        ops_arg_dat(f_copy,  27, S3D_27, "double", OPS_RW),
+        ops_arg_idx(),
+        ops_arg_gbl(size, 3, "int", OPS_READ)
+      );
+
+      params[3] = 0.05;
+      params[2] = 32;
+      ops_par_loop(inlet, "wall speed", lb_block, 3, left_wall,
+        ops_arg_dat(f_copy,  27, S3D_1pt, "double", OPS_RW),
+        ops_arg_idx(),
+        ops_arg_gbl(params, 5, "double", OPS_READ),
+        ops_arg_gbl(c_x, 27, "int", OPS_READ),
+        ops_arg_gbl(c_y, 27, "int", OPS_READ),
+        ops_arg_gbl(c_z, 27, "int", OPS_READ),
+        ops_arg_gbl(w_d3q27, 27, "double", OPS_READ)
+      );
+
+      params[3] = 0.1;
+      params[2] = 6;
+      ops_par_loop(inlet, "inlet", lb_block, 3, left_wall,
+        ops_arg_dat(f_copy,  27, S3D_1pt, "double", OPS_RW),
+        ops_arg_idx(),
+        ops_arg_gbl(params, 5, "double", OPS_READ),
+        ops_arg_gbl(c_x, 27, "int", OPS_READ),
+        ops_arg_gbl(c_y, 27, "int", OPS_READ),
+        ops_arg_gbl(c_z, 27, "int", OPS_READ),
+        ops_arg_gbl(w_d3q27, 27, "double", OPS_READ)
+      );
+
       ops_par_loop(stream, "stream", lb_block, 3, interior,
         ops_arg_dat(f, 27, S3D_1pt, "double", OPS_WRITE),
         ops_arg_dat(f_copy, 27, S3D_27, "double", OPS_READ),
@@ -183,8 +220,20 @@ int main(int argc, char ** argv) {
         ops_arg_gbl(c_z, 27, "int", OPS_READ)
       );
 
-
+      ops_par_loop(macro, "macroscopic", lb_block, 3, interior,
+        ops_arg_dat(f,  27, S3D_1pt, "double", OPS_READ),
+        ops_arg_dat(rho, 1, S3D_1pt, "double", OPS_WRITE),
+        ops_arg_dat(u_x, 1, S3D_1pt, "double", OPS_WRITE),
+        ops_arg_dat(u_y, 1, S3D_1pt, "double", OPS_WRITE),
+        ops_arg_dat(u_z, 1, S3D_1pt, "double", OPS_WRITE),
+        ops_arg_gbl(c_x, 27, "int", OPS_READ),
+        ops_arg_gbl(c_y, 27, "int", OPS_READ),
+        ops_arg_gbl(c_z, 27, "int", OPS_READ)
+      );
     }
+
+    output_grid_dat(group, 100);
+    ops_timing_output_stdout();
 
 //    ops_par_loop(apply_stencil, "apply_stencil", lb_block, 3, interior,
 //      ops_arg_dat(rho, 1, S3D_27, "double", OPS_READ));

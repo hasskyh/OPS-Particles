@@ -1,4 +1,4 @@
-// Auto-generated at 2026-11-04 18:17:38.178330 by ops-translator legacy
+// Auto-generated at 2026-12-03 21:33:30.606044 by ops-translator legacy
 
 
 //  ==================
@@ -53,12 +53,12 @@ void ops_par_loop_macro_execute(ops_kernel_descriptor *desc)
     args[7] = arg7;
 
 #if defined(CHECKPOINTING) && !defined(OPS_LAZY)
-    if (!ops_checkpointing_before(args, 8, range, 7)) return;
+    if (!ops_checkpointing_before(args, 8, range, 9)) return;
 #endif
 
     if (block->instance->OPS_diags > 1) {
-        ops_timing_realloc(block->instance, 7, "macro");
-        block->instance->OPS_kernels[7].count++;
+        ops_timing_realloc(block->instance, 9, "macro");
+        block->instance->OPS_kernels[9].count++;
         ops_timers_core(&__c1, &__t1);
     }
 
@@ -179,7 +179,7 @@ void ops_par_loop_macro_execute(ops_kernel_descriptor *desc)
 
     if (block->instance->OPS_diags > 1) {
         ops_timers_core(&__c2, &__t2);
-        block->instance->OPS_kernels[7].mpi_time += __t2 - __t1;
+        block->instance->OPS_kernels[9].mpi_time += __t2 - __t1;
     }
 
     #pragma omp target teams distribute parallel for collapse(3)
@@ -233,7 +233,7 @@ ACC<double> uz(xdim4_macro, ydim4_macro, uz_p + n_x*1 + n_y * xdim4_macro*1 + n_
 
 if (block->instance->OPS_diags > 1) {
 ops_timers_core(&__c1, &__t1);
-block->instance->OPS_kernels[7].time += __t1 - __t2;
+block->instance->OPS_kernels[9].time += __t1 - __t2;
 }
 #ifndef OPS_LAZY
     ops_set_dirtybit_device(args, 8);
@@ -248,12 +248,12 @@ block->instance->OPS_kernels[7].time += __t1 - __t2;
         //  Update kernel record
         //  ====================
         ops_timers_core(&__c2, &__t2);
-        block->instance->OPS_kernels[7].mpi_time += __t2 - __t1;
-        block->instance->OPS_kernels[7].transfer += ops_compute_transfer(dim, start, end, &arg0);
-        block->instance->OPS_kernels[7].transfer += ops_compute_transfer(dim, start, end, &arg1);
-        block->instance->OPS_kernels[7].transfer += ops_compute_transfer(dim, start, end, &arg2);
-        block->instance->OPS_kernels[7].transfer += ops_compute_transfer(dim, start, end, &arg3);
-        block->instance->OPS_kernels[7].transfer += ops_compute_transfer(dim, start, end, &arg4);
+        block->instance->OPS_kernels[9].mpi_time += __t2 - __t1;
+        block->instance->OPS_kernels[9].transfer += ops_compute_transfer(dim, start, end, &arg0);
+        block->instance->OPS_kernels[9].transfer += ops_compute_transfer(dim, start, end, &arg1);
+        block->instance->OPS_kernels[9].transfer += ops_compute_transfer(dim, start, end, &arg2);
+        block->instance->OPS_kernels[9].transfer += ops_compute_transfer(dim, start, end, &arg3);
+        block->instance->OPS_kernels[9].transfer += ops_compute_transfer(dim, start, end, &arg4);
     }
 }
 
@@ -284,6 +284,6 @@ void ops_par_loop_macro(
     args[6] = arg6;
     args[7] = arg7;
 
-    create_kerneldesc_and_enque("macro", args, 8, 7, dim, 1, range, block, ops_par_loop_macro_execute);
+    create_kerneldesc_and_enque("macro", args, 8, 9, dim, 1, range, block, ops_par_loop_macro_execute);
 }
 #endif

@@ -1,4 +1,4 @@
-// Auto-generated at 2026-11-04 18:17:38.144775 by ops-translator legacy
+// Auto-generated at 2026-12-03 21:33:30.572215 by ops-translator legacy
 
 
 //  ==================
@@ -35,12 +35,12 @@ void ops_par_loop_set_val_execute(ops_kernel_descriptor *desc)
     args[1] = arg1;
 
 #if defined(CHECKPOINTING) && !defined(OPS_LAZY)
-    if (!ops_checkpointing_before(args, 2, range, 1)) return;
+    if (!ops_checkpointing_before(args, 2, range, 2)) return;
 #endif
 
     if (block->instance->OPS_diags > 1) {
-        ops_timing_realloc(block->instance, 1, "set_val");
-        block->instance->OPS_kernels[1].count++;
+        ops_timing_realloc(block->instance, 2, "set_val");
+        block->instance->OPS_kernels[2].count++;
         ops_timers_core(&__c1, &__t1);
     }
 
@@ -118,7 +118,7 @@ void ops_par_loop_set_val_execute(ops_kernel_descriptor *desc)
 
     if (block->instance->OPS_diags > 1) {
         ops_timers_core(&__c2, &__t2);
-        block->instance->OPS_kernels[1].mpi_time += __t2 - __t1;
+        block->instance->OPS_kernels[2].mpi_time += __t2 - __t1;
     }
 
     #pragma omp target teams distribute parallel for collapse(3)
@@ -137,7 +137,7 @@ void ops_par_loop_set_val_execute(ops_kernel_descriptor *desc)
 
     if (block->instance->OPS_diags > 1) {
         ops_timers_core(&__c1, &__t1);
-        block->instance->OPS_kernels[1].time += __t1 - __t2;
+        block->instance->OPS_kernels[2].time += __t1 - __t2;
     }
 #ifndef OPS_LAZY
     ops_set_dirtybit_device(args, 2);
@@ -149,8 +149,8 @@ void ops_par_loop_set_val_execute(ops_kernel_descriptor *desc)
         //  Update kernel record
         //  ====================
         ops_timers_core(&__c2, &__t2);
-        block->instance->OPS_kernels[1].mpi_time += __t2 - __t1;
-        block->instance->OPS_kernels[1].transfer += ops_compute_transfer(dim, start, end, &arg0);
+        block->instance->OPS_kernels[2].mpi_time += __t2 - __t1;
+        block->instance->OPS_kernels[2].transfer += ops_compute_transfer(dim, start, end, &arg0);
     }
 }
 
@@ -169,6 +169,6 @@ void ops_par_loop_set_val(
     args[0] = arg0;
     args[1] = arg1;
 
-    create_kerneldesc_and_enque("set_val", args, 2, 1, dim, 1, range, block, ops_par_loop_set_val_execute);
+    create_kerneldesc_and_enque("set_val", args, 2, 2, dim, 1, range, block, ops_par_loop_set_val_execute);
 }
 #endif

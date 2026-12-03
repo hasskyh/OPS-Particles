@@ -1,4 +1,4 @@
-// Auto-generated at 2026-11-04 15:43:02.022944 by ops-translator legacy
+// Auto-generated at 2026-12-03 17:12:44.520877 by ops-translator legacy
 
 __constant__ int dims_tea_leaf_common_residual_kernel [7][1];
 static int dims_tea_leaf_common_residual_kernel_h [7][1] = {{0}};

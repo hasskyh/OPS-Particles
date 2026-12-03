@@ -36,7 +36,7 @@
         if(NOT LIBTRID_PATH)
             message(
                 WARNING
-                    "The install path of the scalar tridiagonal solver library (LIBTRID_PATH) is not specified and the apps which need it will not compiled!"
+                    "The install path of the scalar tridiagonal solver library (LIBTRID_PATH) is not specified and the apps which need it will not compile!"
             )
         endif()
 

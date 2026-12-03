@@ -2,12 +2,19 @@
 
 #include "kernel_functions.h"
 
-void KerInsertData(ACCP<double>& up) {
-  up(0, 0) = 0.0;
-  up(1, 0) = 0.0;
+void init_particle_grid(ACC<double>& xf, const double *dx, const int *idx)  {
+  xf(0, 0, 0, 0) = (*dx) * static_cast<double>(idx[0]);
+  xf(1, 0, 0, 0) = (*dx) * static_cast<double>(idx[1]);
+  xf(2, 0, 0, 0) = (*dx) * static_cast<double>(idx[2]);
 }
 
-int KerDecide(int dim, double xmin[], double xmax[], double *xlocal,
+void insert_particles(ACCP<double>& up) {
+  up(0, 0) = 0.0;
+  up(1, 0) = 0.0;
+  up(2, 0) = 0.0;
+}
+
+int decide(int dim, double xmin[], double xmax[], double *xlocal,
               double *shape) {
   for (int i = 0; i < dim; i++) {
     if (xlocal[i] < xmin[i] || xlocal[i] > xmax[i])
@@ -17,83 +24,53 @@ int KerDecide(int dim, double xmin[], double xmax[], double *xlocal,
   return 1;
 }
 
-void KerUpdatePosition(ACCP<double> &x_p, const ACCP<double>& u_p,
-                       const double *dt) {
-
- // printf("Prior update xp = [%12.9e %12.9e]\n", x_p(0, 0), x_p(1, 0));
-  double xold = x_p(0, 0);
-  x_p(0, 0) += u_p(0, 0) * (*dt);
-  if (x_p(0, 0) <= 0.0)
-    x_p(0, 0) = 0.5 * xold;
-  else if (x_p(0, 0) >= 1.0)
-    x_p(0, 0) = 0.5 * (xold + 1.0);
-
-  xold = x_p(1, 0);
-
-  x_p(1, 0) += u_p(1, 0) * (*dt);
-  if (x_p(1, 0) <= 0.)
-    x_p(1, 0) = 0.5 * xold;
-  else if (x_p(1, 0) >= 1.0)
-    x_p(1, 0) = 0.5 * (xold + 1.0);
-
-
-
-  //printf("x_p = [%12.9e %12.9e]\n", x_p(0, 0), x_p(1, 0));
+// Move particles. All quantities are in lattice units (dx = dt = 1).
+// Particles that leave the domain are detected by the bounding box 
+// and deleted in build_maps().
+void update_particle_position(ACCP<double> &particle_pos,
+                              const ACCP<double>& particle_vel,
+                              const double *dt) {
+  particle_pos(0, 0) += particle_vel(0, 0) * (*dt);
+  particle_pos(1, 0) += particle_vel(1, 0) * (*dt);
+  particle_pos(2, 0) += particle_vel(2, 0) * (*dt);
 }
 
 
-void KerUpdateParticleVelocity(ACCP<double>& u_p, const ACCP<double>& x_p,
-                               const ACC<double>& u_f, const ACC<double>& v_f,
-                               const ACC<double>& x_f,  const double *dx) {
+// One-way coupling: the particle takes the local fluid velocity, trilinearly
+// interpolated from the 8 grid nodes of the cell that contains it.
+void update_particle_velocity(ACCP<double>& vel_particle,
+                              const ACCP<double>& position_particle,
+                              const ACC<double>& u_x,
+                              const ACC<double>& u_y,
+                              const ACC<double>& u_z,
+                              const ACC<double>& position_grid,
+                              const double *dx) {
 
-  //Get positions of fluid
-  double x_fl[4], y_fl[4];
-  double u_fl[4], v_fl[4];
-  double xint[2];
+  // Node offsets (x,y,z) from the lower corner of the cell, in the order that
+  // interpolate_data_to_elem() expects
+  static const int ox[8] = {0, 1, 1, 0, 0, 1, 1, 0};
+  static const int oy[8] = {0, 0, 1, 1, 0, 0, 1, 1};
+  static const int oz[8] = {0, 0, 0, 0, 1, 1, 1, 1};
 
-  x_fl[0] = x_f(0, 0, 0);
-  x_fl[1] = x_f(0, 1, 0);
-  x_fl[2] = x_f(0, 1, 1);
-  x_fl[3] = x_f(0, 0, 1);
+  double x_fl[8], y_fl[8], z_fl[8];
+  double u_x_fl[8], u_y_fl[8], u_z_fl[8];
+  double xint[3];
 
-  u_fl[0] = u_f(0, 0, 0);
-  u_fl[1] = u_f(0, 1, 0);
-  u_fl[2] = u_f(0, 1, 1);
-  u_fl[3] = u_f(0, 0, 1);
+  for (int n = 0; n < 8; n++) {
+    x_fl[n] = position_grid(0, ox[n], oy[n], oz[n]);
+    y_fl[n] = position_grid(1, ox[n], oy[n], oz[n]);
+    z_fl[n] = position_grid(2, ox[n], oy[n], oz[n]);
 
-  //Get data in y-direction
-  y_fl[0] = x_f(1, 0, 0);
-  y_fl[1] = x_f(1, 1, 0);
-  y_fl[2] = x_f(1, 1, 1);
-  y_fl[3] = x_f(1, 0, 1);
+    u_x_fl[n] = u_x(0, ox[n], oy[n], oz[n]);
+    u_y_fl[n] = u_y(0, ox[n], oy[n], oz[n]);
+    u_z_fl[n] = u_z(0, ox[n], oy[n], oz[n]);
+  }
 
-  v_fl[0] = v_f(0, 0, 0);
-  v_fl[1] = v_f(0, 1, 0);
-  v_fl[2] = v_f(0, 1, 1);
-  v_fl[3] = v_f(0, 0, 1);
+  xint[0] = position_particle(0, 0);
+  xint[1] = position_particle(1, 0);
+  xint[2] = position_particle(2, 0);
 
-  xint[0] = x_p(0, 0);
-  xint[1] = x_p(1, 0);
-
-  // printf("Particle x = [%12.9e %12.9e] dx = %12.9e\n", xint[0], xint[1], *dx);
-
-  u_p(0, 0) = interpolate_data_to_elem(u_fl, xint, x_fl, y_fl, *dx); //TODO
-  u_p(1, 0) = interpolate_data_to_elem(v_fl, xint, x_fl, y_fl, *dx); //TODO
-
-  if (xint[0] == 1.0)
-    u_p(0, 0) = 0.0;
-
-/*
-  double xcm =  0.5 * (x_fl[0] + x_fl[1]);
-  double ycm =  0.5 * (y_fl[0] + y_fl[3]);
-  printf("u_nodes = [%12.9e %12.9e %12.9e %12.9e]\n",
-         u_fl[0], u_fl[1], u_fl[2], u_fl[3]);
-  printf("v_nodes = [%12.9e %12.9e %12.9e %12.9e]\n", v_fl[0], v_fl[1], v_fl[2], v_fl[3]);
-  printf("xfl = [%12.9e %12.9e %12.9e %12.9e]\n", x_fl[0], x_fl[1], x_fl[2], x_fl[3]);
-
-  printf("xi= %12.9e nu  = %12.9e\n", (xint[0] - xcm) / (0.5 * (*dx)),
-         (xint[1] - ycm) / (0.5 * (*dx)));
-  printf("Computed velocity: u_p = [%12.9e %12.9e]\n", u_p(0, 0), u_p(1, 0));
-*/
-
+  vel_particle(0, 0) = interpolate_data_to_elem(u_x_fl, xint, x_fl, y_fl, z_fl, *dx);
+  vel_particle(1, 0) = interpolate_data_to_elem(u_y_fl, xint, x_fl, y_fl, z_fl, *dx);
+  vel_particle(2, 0) = interpolate_data_to_elem(u_z_fl, xint, x_fl, y_fl, z_fl, *dx);
 }

@@ -1,4 +1,4 @@
-// Auto-generated at 2026-11-04 18:17:19.089792 by ops-translator legacy
+// Auto-generated at 2026-12-03 21:33:09.394394 by ops-translator legacy
 
 __constant__ int dims_poisson_kernel_stencil [3][1];
 static int dims_poisson_kernel_stencil_h [3][1] = {{0}};
