@@ -1,4 +1,4 @@
-// Auto-generated at 2026-12-03 17:12:45.084274 by ops-translator legacy
+// Auto-generated at 2026-12-06 14:23:09.050596 by ops-translator legacy
 
 __constant__ int dims_tea_leaf_ppcg_reduce_kernel [4][1];
 static int dims_tea_leaf_ppcg_reduce_kernel_h [4][1] = {{0}};

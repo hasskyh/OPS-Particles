@@ -1,4 +1,4 @@
-// Auto-generated at 2026-12-03 17:12:38.253188 by ops-translator legacy
+// Auto-generated at 2026-12-06 14:22:52.672157 by ops-translator legacy
 
 __constant__ int dims_initialise_chunk_kernel_volume [7][2];
 static int dims_initialise_chunk_kernel_volume_h [7][2] = {{0}};

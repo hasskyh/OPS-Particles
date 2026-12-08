@@ -176,8 +176,10 @@ def load_step(data_dir, step, i, j, k, rho0, slab=None, with_particles=True):
         return parts[keep, hcol], parts[keep, vcol]
 
     def cut(sel, a, b, h, v, label, pxy):
-        return dict(drho=drho[sel], ux=ux[sel], speed=speed[sel],
-                    a=a[sel], b=b[sel], h=h, v=v, label=label,
+        # .copy() so the small 2D slice does not keep the whole 3D array alive
+        return dict(drho=drho[sel].copy(), ux=ux[sel].copy(),
+                    speed=speed[sel].copy(),
+                    a=a[sel].copy(), b=b[sel].copy(), h=h, v=v, label=label,
                     px=pxy[0], py=pxy[1],
                     n_particles=None if parts is None else len(parts))
 
@@ -292,11 +294,27 @@ def plot_step(planes, step, outfile, scales, stride, arrow_min, show):
 def make_gif(frame_files, gif_path, fps):
     from PIL import Image
 
-    frames = [Image.open(p).convert('RGB') for p in frame_files]
-    frames[0].save(gif_path, save_all=True, append_images=frames[1:],
-                   duration=int(1000 / fps), loop=0)
-    for im in frames:
-        im.close()
+    # Load frames lazily, one at a time, as 256-colour images (about 1/3 the
+    # memory of RGB), instead of decoding every PNG up front.
+    def frame(path):
+        with Image.open(path) as im:
+            return im.convert('RGB').quantize(colors=256, method=Image.MEDIANCUT)
+
+    first = frame(frame_files[0])
+    first.save(gif_path, save_all=True,
+               append_images=(frame(p) for p in frame_files[1:]),
+               duration=int(1000 / fps), loop=0)
+
+
+def _load(data_dir, step, args):
+    return load_step(data_dir, step, args.i, args.j, args.k, args.rho0,
+                     slab=args.slab, with_particles=not args.no_particles)
+
+
+def _plot(job):
+    planes, step, outfile, scales, stride, arrow_min = job
+    plot_step(planes, step, outfile, scales, stride, arrow_min, False)
+    return outfile
 
 
 def main():
@@ -308,8 +326,9 @@ def main():
     p.add_argument('--i', type=int, default=None, help='x index of the yz plane')
     p.add_argument('--j', type=int, default=None, help='y index of the xz plane')
     p.add_argument('--k', type=int, default=None, help='z index of the xy plane')
-    p.add_argument('--stride', type=int, default=1,
-                   help='cells between arrows (default: about 16 arrows per axis)')
+    p.add_argument('--stride', type=int, default=6,
+                   help='cells between streamline seed points (default 6; '
+                        '1 seeds every cell and is very slow)')
     p.add_argument('--arrow-min', type=float, default=0.05,
                    help='hide arrows where in-plane speed is below this fraction '
                         'of the maximum speed (default 0.05)')
@@ -346,18 +365,32 @@ def main():
     out_dir = os.path.abspath(args.out) if args.out else os.path.join(data_dir, 'img')
     os.makedirs(out_dir, exist_ok=True)
 
-    loaded = [load_step(data_dir, step, args.i, args.j, args.k, args.rho0,
-                        slab=args.slab, with_particles=not args.no_particles)
-              for step in chosen]
-    scales = scales_over(loaded)  # shared by all frames
-
     show = not args.noshow and len(chosen) == 1
-    frame_files = []
-    for step, planes in zip(chosen, loaded):
-        outfile = os.path.join(out_dir, f'flow_t{step:05d}.png')
-        plot_step(planes, step, outfile, scales, args.stride, args.arrow_min, show)
-        frame_files.append(outfile)
-        print(f'saved {outfile}')
+    workers = min(len(chosen), max(1, (os.cpu_count() or 2) - 2))
+    if args.noshow and workers > 1:
+        # Frames are independent, so load and plot them in parallel
+        os.environ['MPLBACKEND'] = 'Agg'  # inherited by the worker processes
+        from multiprocessing import Pool
+        with Pool(workers) as pool:
+            print(f'loading {len(chosen)} steps on {workers} processes...', flush=True)
+            loaded = pool.starmap(_load, [(data_dir, s, args) for s in chosen])
+            scales = scales_over(loaded)  # shared by all frames
+            jobs = [(planes, step, os.path.join(out_dir, f'flow_t{step:05d}.png'),
+                     scales, args.stride, args.arrow_min)
+                    for step, planes in zip(chosen, loaded)]
+            frame_files = []
+            for outfile in pool.imap(_plot, jobs):
+                frame_files.append(outfile)
+                print(f'saved {outfile}', flush=True)
+    else:
+        loaded = [_load(data_dir, s, args) for s in chosen]
+        scales = scales_over(loaded)  # shared by all frames
+        frame_files = []
+        for step, planes in zip(chosen, loaded):
+            outfile = os.path.join(out_dir, f'flow_t{step:05d}.png')
+            plot_step(planes, step, outfile, scales, args.stride, args.arrow_min, show)
+            frame_files.append(outfile)
+            print(f'saved {outfile}', flush=True)
 
     if len(frame_files) > 1:
         gif_path = os.path.join(out_dir, 'flow.gif')

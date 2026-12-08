@@ -1,4 +1,4 @@
-// Auto-generated at 2026-12-03 17:12:29.264634 by ops-translator legacy
+// Auto-generated at 2026-12-06 14:22:31.071978 by ops-translator legacy
 
 __constant__ int dims_advec_mom_kernel_x1 [5][1];
 static int dims_advec_mom_kernel_x1_h [5][1] = {{0}};

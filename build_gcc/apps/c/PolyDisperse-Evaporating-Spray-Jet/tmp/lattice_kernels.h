@@ -163,6 +163,56 @@ void open_boundary(ACC<double> &f,
   for (int i = 0; i < 27; i++) f(i,0,0,0) = f(i,ox,oy,oz);
 }
 
+void pressurised_boundary(ACC<double> &f_copy,
+                          const ACC<double> &rho, 
+                          const ACC<double> &ux, 
+                          const ACC<double> &uy, 
+                          const ACC<double> &uz, 
+                          const int *cx, 
+                          const int *cy,
+                          const int *cz, 
+                          const double *w,
+                          const int *idx,
+                          const int *dims) {
+  int ox = idx[0] < 0 ? 1 : (idx[0] >= dims[0] ? -1 : 0);
+  int oy = idx[1] < 0 ? 1 : (idx[1] >= dims[1] ? -1 : 0);
+  int oz = idx[2] < 0 ? 1 : (idx[2] >= dims[2] ? -1 : 0);
+  if (ox == 0 && oy == 0 && oz == 0) return;
+
+  double u_x = ux(ox,oy,oz);
+  double u_y = uy(ox,oy,oz);
+  double u_z = uz(ox,oy,oz);
+  double density = rho(ox,oy,oz);
+
+  double uu = u_x*u_x 
+    + u_y*u_y
+    + u_z*u_z;
+
+  for (int i = 0; i < 27; i++) {
+    double cu = cx[i]*u_x 
+    + cy[i]*u_y 
+    + cz[i]*u_z;
+
+    double f_eq_n = w[i] * density * 
+      (1 + 3*cu + 4.5*cu*cu - 1.5*uu);
+    double f_eq_b = w[i] * 1 *
+      (1 + 3*cu + 4.5*cu*cu - 1.5*uu);
+    
+    f_copy(i,0,0,0) = f_eq_b + (f_copy(i,ox,oy,oz) - f_eq_n);
+  }
+}
+
+inline double hash_noise(unsigned int a, unsigned int b, unsigned int c,
+                         unsigned int seed) {
+  unsigned int h = a * 73856093u ^ b * 19349663u ^ c * 83492791u ^ seed * 2654435761u;
+  h ^= h >> 16; h *= 0x7feb352dU;
+  h ^= h >> 15; h *= 0x846ca68bU;
+  h ^= h >> 16;
+  return h * (2.0 / 4294967295.0) - 1.0;
+}
+
+// params = {centre_y, centre_z, radius, u_inlet, density, timestep, noise_amp}
+// noise_amp is the transverse velocity fluctuation as a fraction of u_inlet.
 void inlet(ACC<double> &f, const int *idx, double *params,
   const int *cx, const int *cy, const int *cz, const double *w) {
 
@@ -171,42 +221,21 @@ void inlet(ACC<double> &f, const int *idx, double *params,
   const double radius   = params[2];
   const double u_inlet  = params[3];
   const double density  = params[4];
+  const unsigned int step = (unsigned int) params[5];
+  const double noise_amp  = params[6];
 
   const double dy = idx[1] - centre_y;
   const double dz = idx[2] - centre_z;
 
   if (dy*dy + dz*dz <= radius*radius) {
-    const double uu = u_inlet * u_inlet;
+    // random transverse velocity, fresh every step and every cell
+    const double u_y = noise_amp * u_inlet * hash_noise(idx[1], idx[2], step, 1u);
+    const double u_z = noise_amp * u_inlet * hash_noise(idx[1], idx[2], step, 2u);
+    const double uu  = u_inlet*u_inlet + u_y*u_y + u_z*u_z;
 
     for (int i = 0; i < 27; i++) {
-      double cu = cx[i] * u_inlet;
-
-      f(i,0,0,0) = w[i] * density *
-        (1 + 3*cu + 4.5*cu*cu - 1.5*uu);
-    }
-  }
-}
-
-void spawn_particles(ACC<double> &f, const int *idx, double *params,
-  const int *cx, const int *cy, const int *cz, const double *w) {
-
-  const double centre_y = params[0];
-  const double centre_z = params[1];
-  const double radius   = params[2];
-  const double u_inlet  = params[3];
-  const double density  = params[4];
-
-  const double dy = idx[1] - centre_y;
-  const double dz = idx[2] - centre_z;
-
-  if (dy*dy + dz*dz <= radius*radius) {
-    const double uu = u_inlet * u_inlet;
-
-    for (int i = 0; i < 27; i++) {
-      double cu = cx[i] * u_inlet;
-
-      f(i,0,0,0) = w[i] * density *
-        (1 + 3*cu + 4.5*cu*cu - 1.5*uu);
+      double cu = cx[i]*u_inlet + cy[i]*u_y + cz[i]*u_z;
+      f(i,0,0,0) = w[i] * density * (1 + 3*cu + 4.5*cu*cu - 1.5*uu);
     }
   }
 }

@@ -1,4 +1,4 @@
-// Auto-generated at 2026-12-03 21:33:30.663767 by ops-translator legacy
+// Auto-generated at 2026-12-08 00:14:18.553920 by ops-translator legacy
 
 //header
 #define OPS_API 2
@@ -48,7 +48,7 @@ int size, char *dat, char const *name){
 #include "set_zero_kernel.cu"
 #include "set_equilibrium_kernel.cu"
 #include "collide_kernel.cu"
-#include "open_boundary_kernel.cu"
+#include "pressurised_boundary_kernel.cu"
 #include "inlet_kernel.cu"
 #include "stream_kernel.cu"
 #include "macro_kernel.cu"

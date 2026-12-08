@@ -1,4 +1,4 @@
-// Auto-generated at 2026-12-03 21:33:18.611003 by ops-translator legacy
+// Auto-generated at 2026-12-08 00:14:10.080807 by ops-translator legacy
 
 __constant__ int dims_flux_calc_kernelz [4][2];
 static int dims_flux_calc_kernelz_h [4][2] = {{0}};

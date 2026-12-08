@@ -1,4 +1,4 @@
-// Auto-generated at 2026-12-03 17:12:36.693942 by ops-translator legacy
+// Auto-generated at 2026-12-06 14:22:48.539992 by ops-translator legacy
 
 __constant__ int dims_initialise_chunk_kernel_celly [3][2];
 static int dims_initialise_chunk_kernel_celly_h [3][2] = {{0}};

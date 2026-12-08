@@ -1,4 +1,4 @@
-// Auto-generated at 2026-12-03 17:12:46.686635 by ops-translator legacy
+// Auto-generated at 2026-12-06 14:23:12.488885 by ops-translator legacy
 
 __constant__ int dims_collide [11][2];
 static int dims_collide_h [11][2] = {{0}};
@@ -132,12 +132,12 @@ void ops_par_loop_collide_execute(ops_kernel_descriptor *desc) {
     args[10] = arg10;
 
 #if CHECKPOINTING && !OPS_LAZY
-    if (!ops_checkpointing_before(args, 11, range, 4)) return;
+    if (!ops_checkpointing_before(args, 11, range, 5)) return;
 #endif
 
     if (block->instance->OPS_diags > 1) {
-        ops_timing_realloc(block->instance, 4, "collide");
-        block->instance->OPS_kernels[4].count++;
+        ops_timing_realloc(block->instance, 5, "collide");
+        block->instance->OPS_kernels[5].count++;
         ops_timers_core(&__c1, &__t1);
     }
 
@@ -316,7 +316,7 @@ void ops_par_loop_collide_execute(ops_kernel_descriptor *desc) {
 
     if (block->instance->OPS_diags > 1) {
         ops_timers_core(&__c2, &__t2);
-        block->instance->OPS_kernels[4].mpi_time += __t2 - __t1;
+        block->instance->OPS_kernels[5].mpi_time += __t2 - __t1;
     }
 
 
@@ -339,7 +339,7 @@ void ops_par_loop_collide_execute(ops_kernel_descriptor *desc) {
     if (block->instance->OPS_diags>1) {
         cutilSafeCall(block->instance->ostream(), cudaDeviceSynchronize());
         ops_timers_core(&__c1, &__t1);
-        block->instance->OPS_kernels[4].time += __t1 - __t2;
+        block->instance->OPS_kernels[5].time += __t1 - __t2;
     }
 
 #ifndef OPS_LAZY
@@ -352,13 +352,13 @@ void ops_par_loop_collide_execute(ops_kernel_descriptor *desc) {
         //  Update kernel record
         //  ====================
         ops_timers_core(&__c2, &__t2);
-        block->instance->OPS_kernels[4].mpi_time += __t2 - __t1;
-        block->instance->OPS_kernels[4].transfer += ops_compute_transfer(dim, start_indx, end_indx, &arg0);
-        block->instance->OPS_kernels[4].transfer += ops_compute_transfer(dim, start_indx, end_indx, &arg1);
-        block->instance->OPS_kernels[4].transfer += ops_compute_transfer(dim, start_indx, end_indx, &arg2);
-        block->instance->OPS_kernels[4].transfer += ops_compute_transfer(dim, start_indx, end_indx, &arg3);
-        block->instance->OPS_kernels[4].transfer += ops_compute_transfer(dim, start_indx, end_indx, &arg4);
-        block->instance->OPS_kernels[4].transfer += ops_compute_transfer(dim, start_indx, end_indx, &arg5);
+        block->instance->OPS_kernels[5].mpi_time += __t2 - __t1;
+        block->instance->OPS_kernels[5].transfer += ops_compute_transfer(dim, start_indx, end_indx, &arg0);
+        block->instance->OPS_kernels[5].transfer += ops_compute_transfer(dim, start_indx, end_indx, &arg1);
+        block->instance->OPS_kernels[5].transfer += ops_compute_transfer(dim, start_indx, end_indx, &arg2);
+        block->instance->OPS_kernels[5].transfer += ops_compute_transfer(dim, start_indx, end_indx, &arg3);
+        block->instance->OPS_kernels[5].transfer += ops_compute_transfer(dim, start_indx, end_indx, &arg4);
+        block->instance->OPS_kernels[5].transfer += ops_compute_transfer(dim, start_indx, end_indx, &arg5);
     }
 }
 
@@ -382,6 +382,6 @@ void ops_par_loop_collide(char const *name, ops_block block, int dim, int* range
     args[9] = arg9;
     args[10] = arg10;
 
-    create_kerneldesc_and_enque("collide", args, 11, 4, dim, 1, range, block, ops_par_loop_collide_execute);
+    create_kerneldesc_and_enque("collide", args, 11, 5, dim, 1, range, block, ops_par_loop_collide_execute);
 }
 #endif

@@ -1,4 +1,4 @@
-// Auto-generated at 2026-12-03 17:12:46.700071 by ops-translator legacy
+// Auto-generated at 2026-12-06 14:23:12.504051 by ops-translator legacy
 
 __constant__ int dims_inlet [7][2];
 static int dims_inlet_h [7][2] = {{0}};
@@ -34,6 +34,7 @@ __device__ void inlet_gpu(ACC<double> &f,
     }
   }
 }
+
 
 //  ============================
 //  Cuda kernel wrapper function
@@ -106,12 +107,12 @@ void ops_par_loop_inlet_execute(ops_kernel_descriptor *desc) {
     args[6] = arg6;
 
 #if CHECKPOINTING && !OPS_LAZY
-    if (!ops_checkpointing_before(args, 7, range, 6)) return;
+    if (!ops_checkpointing_before(args, 7, range, 7)) return;
 #endif
 
     if (block->instance->OPS_diags > 1) {
-        ops_timing_realloc(block->instance, 6, "inlet");
-        block->instance->OPS_kernels[6].count++;
+        ops_timing_realloc(block->instance, 7, "inlet");
+        block->instance->OPS_kernels[7].count++;
         ops_timers_core(&__c1, &__t1);
     }
 
@@ -227,7 +228,7 @@ void ops_par_loop_inlet_execute(ops_kernel_descriptor *desc) {
 
     if (block->instance->OPS_diags > 1) {
         ops_timers_core(&__c2, &__t2);
-        block->instance->OPS_kernels[6].mpi_time += __t2 - __t1;
+        block->instance->OPS_kernels[7].mpi_time += __t2 - __t1;
     }
 
 
@@ -248,7 +249,7 @@ void ops_par_loop_inlet_execute(ops_kernel_descriptor *desc) {
     if (block->instance->OPS_diags>1) {
         cutilSafeCall(block->instance->ostream(), cudaDeviceSynchronize());
         ops_timers_core(&__c1, &__t1);
-        block->instance->OPS_kernels[6].time += __t1 - __t2;
+        block->instance->OPS_kernels[7].time += __t1 - __t2;
     }
 
 #ifndef OPS_LAZY
@@ -261,8 +262,8 @@ void ops_par_loop_inlet_execute(ops_kernel_descriptor *desc) {
         //  Update kernel record
         //  ====================
         ops_timers_core(&__c2, &__t2);
-        block->instance->OPS_kernels[6].mpi_time += __t2 - __t1;
-        block->instance->OPS_kernels[6].transfer += ops_compute_transfer(dim, start_indx, end_indx, &arg0);
+        block->instance->OPS_kernels[7].mpi_time += __t2 - __t1;
+        block->instance->OPS_kernels[7].transfer += ops_compute_transfer(dim, start_indx, end_indx, &arg0);
     }
 }
 
@@ -281,6 +282,6 @@ void ops_par_loop_inlet(char const *name, ops_block block, int dim, int* range,
     args[5] = arg5;
     args[6] = arg6;
 
-    create_kerneldesc_and_enque("inlet", args, 7, 6, dim, 1, range, block, ops_par_loop_inlet_execute);
+    create_kerneldesc_and_enque("inlet", args, 7, 7, dim, 1, range, block, ops_par_loop_inlet_execute);
 }
 #endif

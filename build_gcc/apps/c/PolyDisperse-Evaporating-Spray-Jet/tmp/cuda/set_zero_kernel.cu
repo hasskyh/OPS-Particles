@@ -1,4 +1,4 @@
-// Auto-generated at 2026-12-03 21:33:30.632284 by ops-translator legacy
+// Auto-generated at 2026-12-08 00:14:18.517990 by ops-translator legacy
 
 __constant__ int dims_set_zero [1][2];
 static int dims_set_zero_h [1][2] = {{0}};

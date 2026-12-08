@@ -1,4 +1,4 @@
-// Auto-generated at 2026-12-03 17:12:36.380321 by ops-translator legacy
+// Auto-generated at 2026-12-06 14:22:47.526154 by ops-translator legacy
 
 __constant__ int dims_advec_cell_kernel4_zdir [11][2];
 static int dims_advec_cell_kernel4_zdir_h [11][2] = {{0}};

@@ -1,4 +1,4 @@
-// Auto-generated at 2026-12-03 21:33:12.047436 by ops-translator legacy
+// Auto-generated at 2026-12-08 00:14:03.638528 by ops-translator legacy
 
 __constant__ int dims_calc_dt_kernel [11][1];
 static int dims_calc_dt_kernel_h [11][1] = {{0}};

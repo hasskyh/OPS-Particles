@@ -1,4 +1,4 @@
-// Auto-generated at 2026-12-03 17:12:36.253521 by ops-translator legacy
+// Auto-generated at 2026-12-06 14:22:47.157033 by ops-translator legacy
 
 //header
 #define OPS_3D

@@ -1,4 +1,4 @@
-// Auto-generated at 2026-12-03 21:33:30.617888 by ops-translator legacy
+// Auto-generated at 2026-12-08 00:14:18.508267 by ops-translator legacy
 
 __constant__ int dims_init_particle_grid [3][2];
 static int dims_init_particle_grid_h [3][2] = {{0}};

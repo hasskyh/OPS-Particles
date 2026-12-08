@@ -66,9 +66,9 @@ int main(int argc, char ** argv) {
     //==========================================================
 
     ops_block lb_block = ops_decl_block(3, "lattice-boltzmann_grid");
-    int xmax = 32;
-    int ymax = 32;
-    int zmax = 32;
+    int xmax = 192;
+    int ymax = 64;
+    int zmax = 64;
     ops_decl_const("xmax",1,"int",&xmax);
     ops_decl_const("ymax",1,"int",&ymax);
     ops_decl_const("zmax",1,"int",&zmax);
@@ -238,14 +238,14 @@ int main(int argc, char ** argv) {
     // Run simulation
     //=============================================================
 
-    int Nsteps = 1000;
+    int Nsteps = 500;
 
     // Particle source: a disc matching the inlet, just downstream of it
     // (lattice units). Must be inside the particle domain [0, xmax-1].
-    const double inlet_disc[] = {ymax / 2.0, zmax / 2.0, 6.0};
+    const double inlet_disc[] = {(ymax - 1) / 2.0, (zmax - 1) / 2.0, 12.0};
     const double spawn_x = 0.0;
-    const int spawn_count = 20;
-    const int spawn_interval = 10;
+    const int spawn_count = 10;
+    const int spawn_interval = 20;
     spawn_particles(spawn_count, spawn_x, inlet_disc, particle, particle_vel, map);
     ops_particle_build_maps(particle, true);
 
@@ -254,10 +254,12 @@ int main(int argc, char ** argv) {
     ops_timers(&cpu, &et);
     double inlet_velocity = 0.1;
     double inlet_density  = 1.00;
-    double params[] = {ymax / 2.0, zmax / 2.0, 6, inlet_velocity, inlet_density};
+    double noise_amp = 0.1;  // transverse fluctuation, fraction of inlet velocity
+    // {centre_y, centre_z, radius, u_inlet, density, timestep, noise_amp}
+    double params[] = {ymax / 2.0, zmax / 2.0, 6, inlet_velocity, inlet_density, 0.0, 0.0};
     for (int timestep = 0; timestep < Nsteps; timestep++) {
 
-      if (timestep % 50 == 0) {
+      if (timestep % 2 == 0) {
         output_grid_dat(group, timestep);
         ops_particle_print_data_to_txtfile(particle,
           ("particle_data_" + std::to_string(timestep) + ".txt").c_str());
@@ -284,18 +286,28 @@ int main(int argc, char ** argv) {
       );
 
       // Boundary conditions
-      ops_par_loop(open_boundary, "boundary", lb_block, 3, full_range,
+      ops_par_loop(pressurised_boundary, "boundary", lb_block, 3, full_range,
         ops_arg_dat(f_copy,  27, S3D_27, "double", OPS_RW),
+        ops_arg_dat(rho, 1, S3D_27, "double", OPS_READ),
+        ops_arg_dat(u_x, 1, S3D_27, "double", OPS_READ),
+        ops_arg_dat(u_y, 1, S3D_27, "double", OPS_READ),
+        ops_arg_dat(u_z, 1, S3D_27, "double", OPS_READ),
+        ops_arg_gbl(c_x, 27, "int", OPS_READ),
+        ops_arg_gbl(c_y, 27, "int", OPS_READ),
+        ops_arg_gbl(c_z, 27, "int", OPS_READ),
+        ops_arg_gbl(w_d3q27, 27, "double", OPS_READ),
         ops_arg_idx(),
         ops_arg_gbl(size, 3, "int", OPS_READ)
       );
 
-      params[3] = 0.05;
+      params[5] = timestep;
+      params[3] = 0.01;
       params[2] = 32;
+      params[6] = 0.0;  // no noise on the slow wall flow
       ops_par_loop(inlet, "wall speed", lb_block, 3, left_wall,
         ops_arg_dat(f_copy,  27, S3D_1pt, "double", OPS_RW),
         ops_arg_idx(),
-        ops_arg_gbl(params, 5, "double", OPS_READ),
+        ops_arg_gbl(params, 7, "double", OPS_READ),
         ops_arg_gbl(c_x, 27, "int", OPS_READ),
         ops_arg_gbl(c_y, 27, "int", OPS_READ),
         ops_arg_gbl(c_z, 27, "int", OPS_READ),
@@ -304,10 +316,11 @@ int main(int argc, char ** argv) {
 
       params[3] = 0.1;
       params[2] = 6;
+      params[6] = noise_amp;
       ops_par_loop(inlet, "inlet", lb_block, 3, left_wall,
         ops_arg_dat(f_copy,  27, S3D_1pt, "double", OPS_RW),
         ops_arg_idx(),
-        ops_arg_gbl(params, 5, "double", OPS_READ),
+        ops_arg_gbl(params, 7, "double", OPS_READ),
         ops_arg_gbl(c_x, 27, "int", OPS_READ),
         ops_arg_gbl(c_y, 27, "int", OPS_READ),
         ops_arg_gbl(c_z, 27, "int", OPS_READ),

@@ -1,4 +1,4 @@
-// Auto-generated at 2026-12-03 21:33:30.655691 by ops-translator legacy
+// Auto-generated at 2026-12-08 00:14:18.546111 by ops-translator legacy
 
 __constant__ int dims_stream [5][2];
 static int dims_stream_h [5][2] = {{0}};

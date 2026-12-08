@@ -1,4 +1,4 @@
-// Auto-generated at 2026-12-03 21:33:30.817592 by ops-translator legacy
+// Auto-generated at 2026-12-08 00:14:18.676202 by ops-translator legacy
 
 //header
 #define OPS_API 2
@@ -87,7 +87,7 @@ void ops_decl_const_char(OPS_instance *instance, int dim, char const * type, int
 #include "set_zero_opencl_kernel.cpp"
 #include "set_equilibrium_opencl_kernel.cpp"
 #include "collide_opencl_kernel.cpp"
-#include "open_boundary_opencl_kernel.cpp"
+#include "pressurised_boundary_opencl_kernel.cpp"
 #include "inlet_opencl_kernel.cpp"
 #include "stream_opencl_kernel.cpp"
 #include "macro_opencl_kernel.cpp"

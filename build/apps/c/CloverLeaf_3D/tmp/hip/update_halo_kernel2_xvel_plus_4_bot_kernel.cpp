@@ -1,4 +1,4 @@
-// Auto-generated at 2026-12-03 17:12:38.447745 by ops-translator legacy
+// Auto-generated at 2026-12-06 14:22:53.314888 by ops-translator legacy
 
 __constant__ int dims_update_halo_kernel2_xvel_plus_4_bot [3][2];
 static int dims_update_halo_kernel2_xvel_plus_4_bot_h [3][2] = {{0}};

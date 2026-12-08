@@ -1,4 +1,4 @@
-// Auto-generated at 2026-12-03 21:33:30.793669 by ops-translator legacy
+// Auto-generated at 2026-12-08 00:14:18.660161 by ops-translator legacy
 
 
     #ifdef OCL_FMA_SWITCH_ON
@@ -184,7 +184,7 @@ void ops_par_loop_inlet(char const *name, ops_block block, int dim, int* range,
 
   int consts_bytes = 0;
 
-  consts_bytes += ROUND_UP(5*sizeof(double));
+  consts_bytes += ROUND_UP(7*sizeof(double));
   consts_bytes += ROUND_UP(27*sizeof(int));
   consts_bytes += ROUND_UP(27*sizeof(int));
   consts_bytes += ROUND_UP(27*sizeof(int));
@@ -195,8 +195,8 @@ void ops_par_loop_inlet(char const *name, ops_block block, int dim, int* range,
   consts_bytes = 0;
   arg2.data = block->instance->OPS_consts_h + consts_bytes;
   arg2.data_d = block->instance->OPS_consts_d + consts_bytes;
-  for (int d=0; d<5; d++) ((double *)arg2.data)[d] = arg2h[d];
-  consts_bytes += ROUND_UP(5*sizeof(int));
+  for (int d=0; d<7; d++) ((double *)arg2.data)[d] = arg2h[d];
+  consts_bytes += ROUND_UP(7*sizeof(int));
   consts_bytes = 0;
   arg3.data = block->instance->OPS_consts_h + consts_bytes;
   arg3.data_d = block->instance->OPS_consts_d + consts_bytes;

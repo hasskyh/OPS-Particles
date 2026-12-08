@@ -1,4 +1,4 @@
-// Auto-generated at 2026-12-03 17:12:46.960518 by ops-translator legacy
+// Auto-generated at 2026-12-06 14:23:12.831573 by ops-translator legacy
 
 
 //  ==================
@@ -53,12 +53,12 @@ void ops_par_loop_macro_execute(ops_kernel_descriptor *desc)
     args[7] = arg7;
 
 #if defined(CHECKPOINTING) && !defined(OPS_LAZY)
-    if (!ops_checkpointing_before(args,8, range, 8)) return;
+    if (!ops_checkpointing_before(args,8, range, 9)) return;
 #endif
 
     if (block->instance->OPS_diags > 1) {
-        ops_timing_realloc(block->instance, 8, "macro");
-        block->instance->OPS_kernels[8].count++;
+        ops_timing_realloc(block->instance, 9, "macro");
+        block->instance->OPS_kernels[9].count++;
         ops_timers_core(&__c1, &__t1);
     }
 
@@ -152,7 +152,7 @@ int arg_idx[3];
 
     if (block->instance->OPS_diags > 1) {
         ops_timers_core(&__c2, &__t2);
-        block->instance->OPS_kernels[8].mpi_time += __t2 - __t1;
+        block->instance->OPS_kernels[9].mpi_time += __t2 - __t1;
     }
 
     int start_0 = start[0];
@@ -231,7 +231,7 @@ int arg_idx[3];
     if (block->instance->OPS_diags > 1) {
         block->instance->sycl_instance->queue->wait();
         ops_timers_core(&__c1, &__t1);
-        block->instance->OPS_kernels[8].time += __t1 -__t2;
+        block->instance->OPS_kernels[9].time += __t1 -__t2;
     }
 
 #ifndef OPS_LAZY
@@ -247,12 +247,12 @@ int arg_idx[3];
 //  Update kernel record
 //  ====================
     ops_timers_core(&__c2, &__t2);
-    block->instance->OPS_kernels[8].mpi_time += __t2 -__t1;
-    block->instance->OPS_kernels[8].transfer += ops_compute_transfer(dim, start, end, &arg0);
-    block->instance->OPS_kernels[8].transfer += ops_compute_transfer(dim, start, end, &arg1);
-    block->instance->OPS_kernels[8].transfer += ops_compute_transfer(dim, start, end, &arg2);
-    block->instance->OPS_kernels[8].transfer += ops_compute_transfer(dim, start, end, &arg3);
-    block->instance->OPS_kernels[8].transfer += ops_compute_transfer(dim, start, end, &arg4);
+    block->instance->OPS_kernels[9].mpi_time += __t2 -__t1;
+    block->instance->OPS_kernels[9].transfer += ops_compute_transfer(dim, start, end, &arg0);
+    block->instance->OPS_kernels[9].transfer += ops_compute_transfer(dim, start, end, &arg1);
+    block->instance->OPS_kernels[9].transfer += ops_compute_transfer(dim, start, end, &arg2);
+    block->instance->OPS_kernels[9].transfer += ops_compute_transfer(dim, start, end, &arg3);
+    block->instance->OPS_kernels[9].transfer += ops_compute_transfer(dim, start, end, &arg4);
 }
 }
 
@@ -283,6 +283,6 @@ void ops_par_loop_macro(
     args[6] = arg6;
     args[7] = arg7;
 
-    create_kerneldesc_and_enque("macro", args, 8, 8, dim, 1, range, block, ops_par_loop_macro_execute);
+    create_kerneldesc_and_enque("macro", args, 8, 9, dim, 1, range, block, ops_par_loop_macro_execute);
 }
 #endif

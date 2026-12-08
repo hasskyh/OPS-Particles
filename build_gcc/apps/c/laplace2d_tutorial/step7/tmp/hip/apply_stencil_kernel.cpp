@@ -1,4 +1,4 @@
-// Auto-generated at 2026-12-03 21:33:09.754063 by ops-translator legacy
+// Auto-generated at 2026-12-08 00:14:01.465388 by ops-translator legacy
 
 __constant__ int dims_apply_stencil [3][1];
 static int dims_apply_stencil_h [3][1] = {{0}};

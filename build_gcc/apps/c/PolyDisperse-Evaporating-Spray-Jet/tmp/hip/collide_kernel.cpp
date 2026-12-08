@@ -1,4 +1,4 @@
-// Auto-generated at 2026-12-03 21:33:30.691483 by ops-translator legacy
+// Auto-generated at 2026-12-08 00:14:18.581608 by ops-translator legacy
 
 __constant__ int dims_collide [11][2];
 static int dims_collide_h [11][2] = {{0}};

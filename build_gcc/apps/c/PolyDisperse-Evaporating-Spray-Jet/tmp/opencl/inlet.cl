@@ -1,4 +1,4 @@
-// Auto-generated at 2026-12-03 21:33:30.790643 by ops-translator legacy
+// Auto-generated at 2026-12-08 00:14:18.658145 by ops-translator legacy
 
 
 #ifdef OCL_FMA
@@ -45,18 +45,21 @@ void inlet(ptrm_double f,
   const double radius   = params[2];
   const double u_inlet  = params[3];
   const double density  = params[4];
+  const unsigned int step = (unsigned int) params[5];
+  const double noise_amp  = params[6];
 
   const double dy = idx[1] - centre_y;
   const double dz = idx[2] - centre_z;
 
   if (dy*dy + dz*dz <= radius*radius) {
-    const double uu = u_inlet * u_inlet;
+
+    const double u_y = noise_amp * u_inlet * hash_noise(idx[1], idx[2], step, 1u);
+    const double u_z = noise_amp * u_inlet * hash_noise(idx[1], idx[2], step, 2u);
+    const double uu  = u_inlet*u_inlet + u_y*u_y + u_z*u_z;
 
     for (int i = 0; i < 27; i++) {
-      double cu = cx[i] * u_inlet;
-
-      OPS_ACCM(f, i,0,0,0) = w[i] * density *
-        (1 + 3*cu + 4.5*cu*cu - 1.5*uu);
+      double cu = cx[i]*u_inlet + cy[i]*u_y + cz[i]*u_z;
+      OPS_ACCM(f, i,0,0,0) = w[i] * density * (1 + 3*cu + 4.5*cu*cu - 1.5*uu);
     }
   }
 }

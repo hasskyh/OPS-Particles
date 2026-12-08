@@ -186,3 +186,27 @@ void inlet(ACC<double> &f, const int *idx, double *params,
     }
   }
 }
+
+void spawn_particles(ACC<double> &f, const int *idx, double *params,
+  const int *cx, const int *cy, const int *cz, const double *w) {
+
+  const double centre_y = params[0];
+  const double centre_z = params[1];
+  const double radius   = params[2];
+  const double u_inlet  = params[3];
+  const double density  = params[4];
+
+  const double dy = idx[1] - centre_y;
+  const double dz = idx[2] - centre_z;
+
+  if (dy*dy + dz*dz <= radius*radius) {
+    const double uu = u_inlet * u_inlet;
+
+    for (int i = 0; i < 27; i++) {
+      double cu = cx[i] * u_inlet;
+
+      f(i,0,0,0) = w[i] * density *
+        (1 + 3*cu + 4.5*cu*cu - 1.5*uu);
+    }
+  }
+}

@@ -1,4 +1,4 @@
-// Auto-generated at 2026-12-03 17:12:46.860691 by ops-translator legacy
+// Auto-generated at 2026-12-06 14:23:12.709803 by ops-translator legacy
 
 
     #ifdef OCL_FMA_SWITCH_ON
@@ -87,7 +87,7 @@
           instance->ostream() << "compiling open_boundary -- done\n";
 
         // Create the OpenCL kernel
-        instance->opencl_instance->OPS_opencl_core.kernel[5] = clCreateKernel(instance->opencl_instance->OPS_opencl_core.program, "ops_open_boundary", &ret);
+        instance->opencl_instance->OPS_opencl_core.kernel[6] = clCreateKernel(instance->opencl_instance->OPS_opencl_core.program, "ops_open_boundary", &ret);
         clSafeCall( ret );
 
         isbuilt_open_boundary = true;
@@ -108,12 +108,12 @@ void ops_par_loop_open_boundary(char const *name, ops_block block, int dim, int*
 
 
   #ifdef CHECKPOINTING
-  if (!ops_checkpointing_before(args,3,range,5)) return;
+  if (!ops_checkpointing_before(args,3,range,6)) return;
   #endif
 
   if (block->instance->OPS_diags > 1) {
-      ops_timing_realloc(block->instance,5,"open_boundary");
-      block->instance->OPS_kernels[5].count++;
+      ops_timing_realloc(block->instance,6,"open_boundary");
+      block->instance->OPS_kernels[6].count++;
       ops_timers_core(&c1,&t1);
   }
 
@@ -211,23 +211,23 @@ void ops_par_loop_open_boundary(char const *name, ops_block block, int dim, int*
 
   if (block->instance->OPS_diags > 1) {
       ops_timers_core(&c2,&t2);
-      block->instance->OPS_kernels[5].mpi_time += t2-t1;
+      block->instance->OPS_kernels[6].mpi_time += t2-t1;
   }
 
   if (globalWorkSize[0]>0 && globalWorkSize[1]>0 && globalWorkSize[2]>0) {
 
-      clSafeCall( clSetKernelArg(block->instance->opencl_instance->OPS_opencl_core.kernel[5], 0, sizeof(cl_mem), (void*) &arg0.data_d ));
-      clSafeCall( clSetKernelArg(block->instance->opencl_instance->OPS_opencl_core.kernel[5], 1, sizeof(cl_mem), (void*) &arg2.data_d ));
-      clSafeCall( clSetKernelArg(block->instance->opencl_instance->OPS_opencl_core.kernel[5], 2, sizeof(cl_int), (void*) &base0 ));
-      clSafeCall( clSetKernelArg(block->instance->opencl_instance->OPS_opencl_core.kernel[5], 3, sizeof(cl_int), (void*) &arg_idx[0] ));
-      clSafeCall( clSetKernelArg(block->instance->opencl_instance->OPS_opencl_core.kernel[5], 4, sizeof(cl_int), (void*) &arg_idx[1] ));
-      clSafeCall( clSetKernelArg(block->instance->opencl_instance->OPS_opencl_core.kernel[5], 5, sizeof(cl_int), (void*) &arg_idx[2] ));
-      clSafeCall( clSetKernelArg(block->instance->opencl_instance->OPS_opencl_core.kernel[5], 6, sizeof(cl_int), (void*) &x_size ));
-      clSafeCall( clSetKernelArg(block->instance->opencl_instance->OPS_opencl_core.kernel[5], 7, sizeof(cl_int), (void*) &y_size ));
-      clSafeCall( clSetKernelArg(block->instance->opencl_instance->OPS_opencl_core.kernel[5], 8, sizeof(cl_int), (void*) &z_size ));
+      clSafeCall( clSetKernelArg(block->instance->opencl_instance->OPS_opencl_core.kernel[6], 0, sizeof(cl_mem), (void*) &arg0.data_d ));
+      clSafeCall( clSetKernelArg(block->instance->opencl_instance->OPS_opencl_core.kernel[6], 1, sizeof(cl_mem), (void*) &arg2.data_d ));
+      clSafeCall( clSetKernelArg(block->instance->opencl_instance->OPS_opencl_core.kernel[6], 2, sizeof(cl_int), (void*) &base0 ));
+      clSafeCall( clSetKernelArg(block->instance->opencl_instance->OPS_opencl_core.kernel[6], 3, sizeof(cl_int), (void*) &arg_idx[0] ));
+      clSafeCall( clSetKernelArg(block->instance->opencl_instance->OPS_opencl_core.kernel[6], 4, sizeof(cl_int), (void*) &arg_idx[1] ));
+      clSafeCall( clSetKernelArg(block->instance->opencl_instance->OPS_opencl_core.kernel[6], 5, sizeof(cl_int), (void*) &arg_idx[2] ));
+      clSafeCall( clSetKernelArg(block->instance->opencl_instance->OPS_opencl_core.kernel[6], 6, sizeof(cl_int), (void*) &x_size ));
+      clSafeCall( clSetKernelArg(block->instance->opencl_instance->OPS_opencl_core.kernel[6], 7, sizeof(cl_int), (void*) &y_size ));
+      clSafeCall( clSetKernelArg(block->instance->opencl_instance->OPS_opencl_core.kernel[6], 8, sizeof(cl_int), (void*) &z_size ));
 
       //call/enqueue opencl kernel wrapper function
-      clSafeCall( clEnqueueNDRangeKernel(block->instance->opencl_instance->OPS_opencl_core.command_queue, block->instance->opencl_instance->OPS_opencl_core.kernel[5], 3, NULL, globalWorkSize, localWorkSize, 0, NULL, NULL) );
+      clSafeCall( clEnqueueNDRangeKernel(block->instance->opencl_instance->OPS_opencl_core.command_queue, block->instance->opencl_instance->OPS_opencl_core.kernel[6], 3, NULL, globalWorkSize, localWorkSize, 0, NULL, NULL) );
   }
   if (block->instance->OPS_diags>1) {
       clSafeCall( clFinish(block->instance->opencl_instance->OPS_opencl_core.command_queue) );
@@ -235,7 +235,7 @@ void ops_par_loop_open_boundary(char const *name, ops_block block, int dim, int*
 
   if (block->instance->OPS_diags > 1) {
       ops_timers_core(&c1,&t1);
-      block->instance->OPS_kernels[5].time += t1-t2;
+      block->instance->OPS_kernels[6].time += t1-t2;
   }
 
   ops_set_dirtybit_device(args, 3);
@@ -244,7 +244,7 @@ void ops_par_loop_open_boundary(char const *name, ops_block block, int dim, int*
   if (block->instance->OPS_diags > 1) {
       //Update kernel record
       ops_timers_core(&c2,&t2);
-      block->instance->OPS_kernels[5].mpi_time += t2-t1;
-      block->instance->OPS_kernels[5].transfer += ops_compute_transfer(dim, start, end, &arg0);
+      block->instance->OPS_kernels[6].mpi_time += t2-t1;
+      block->instance->OPS_kernels[6].transfer += ops_compute_transfer(dim, start, end, &arg0);
   }
 }

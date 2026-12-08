@@ -1,4 +1,4 @@
-// Auto-generated at 2026-12-03 17:12:46.650137 by ops-translator legacy
+// Auto-generated at 2026-12-06 14:23:12.434416 by ops-translator legacy
 
 //header
 #define OPS_3D
@@ -36,6 +36,7 @@ int size, char *dat, char const *name){
 }
 
 //user kernel files
+#include "init_particle_grid_kernel.cpp"
 #include "set_one_kernel.cpp"
 #include "set_val_kernel.cpp"
 #include "set_zero_kernel.cpp"

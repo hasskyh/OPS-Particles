@@ -1,4 +1,4 @@
-// Auto-generated at 2026-12-03 21:33:19.670343 by ops-translator legacy
+// Auto-generated at 2026-12-08 00:14:11.351251 by ops-translator legacy
 
 __constant__ int dims_viscosity_kernel [12][2];
 static int dims_viscosity_kernel_h [12][2] = {{0}};

@@ -1,4 +1,4 @@
-// Auto-generated at 2026-12-03 21:33:29.463933 by ops-translator legacy
+// Auto-generated at 2026-12-08 00:14:17.580033 by ops-translator legacy
 
 
 #ifdef OCL_FMA

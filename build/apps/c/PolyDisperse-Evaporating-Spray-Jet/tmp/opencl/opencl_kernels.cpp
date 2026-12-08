@@ -1,4 +1,4 @@
-// Auto-generated at 2026-12-03 17:12:46.896768 by ops-translator legacy
+// Auto-generated at 2026-12-06 14:23:12.746885 by ops-translator legacy
 
 //header
 #define OPS_API 2
@@ -74,13 +74,14 @@ void ops_decl_const_char(OPS_instance *instance, int dim, char const * type, int
     if(!isbuilt) {
       //clSafeCall( clUnloadCompiler() );
 
-      instance->opencl_instance->OPS_opencl_core.n_kernels = 9;
-      instance->opencl_instance->OPS_opencl_core.kernel = (cl_kernel*) malloc(9*sizeof(cl_kernel));
+      instance->opencl_instance->OPS_opencl_core.n_kernels = 10;
+      instance->opencl_instance->OPS_opencl_core.kernel = (cl_kernel*) malloc(10*sizeof(cl_kernel));
     }
     isbuilt = true;
   }
   
 //user kernel files
+#include "init_particle_grid_opencl_kernel.cpp"
 #include "set_one_opencl_kernel.cpp"
 #include "set_val_opencl_kernel.cpp"
 #include "set_zero_opencl_kernel.cpp"

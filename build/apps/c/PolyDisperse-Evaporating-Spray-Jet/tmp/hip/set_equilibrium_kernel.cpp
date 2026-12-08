@@ -1,4 +1,4 @@
-// Auto-generated at 2026-12-03 17:12:46.743889 by ops-translator legacy
+// Auto-generated at 2026-12-06 14:23:12.574681 by ops-translator legacy
 
 __constant__ int dims_set_equilibrium [9][2];
 static int dims_set_equilibrium_h [9][2] = {{0}};
@@ -117,12 +117,12 @@ void ops_par_loop_set_equilibrium_execute(ops_kernel_descriptor *desc) {
     args[8] = arg8;
 
 #if CHECKPOINTING && !OPS_LAZY
-    if (!ops_checkpointing_before(args, 9, range, 3)) return;
+    if (!ops_checkpointing_before(args, 9, range, 4)) return;
 #endif
 
     if (block->instance->OPS_diags > 1) {
-        ops_timing_realloc(block->instance, 3, "set_equilibrium");
-        block->instance->OPS_kernels[3].count++;
+        ops_timing_realloc(block->instance, 4, "set_equilibrium");
+        block->instance->OPS_kernels[4].count++;
         ops_timers_core(&__c1, &__t1);
     }
 
@@ -285,7 +285,7 @@ void ops_par_loop_set_equilibrium_execute(ops_kernel_descriptor *desc) {
 
     if (block->instance->OPS_diags > 1) {
         ops_timers_core(&__c2, &__t2);
-        block->instance->OPS_kernels[3].mpi_time += __t2 - __t1;
+        block->instance->OPS_kernels[4].mpi_time += __t2 - __t1;
     }
 
 
@@ -307,7 +307,7 @@ void ops_par_loop_set_equilibrium_execute(ops_kernel_descriptor *desc) {
     if (block->instance->OPS_diags>1) {
         hipSafeCall(block->instance->ostream(), hipDeviceSynchronize());
         ops_timers_core(&__c1, &__t1);
-        block->instance->OPS_kernels[3].time += __t1 - __t2;
+        block->instance->OPS_kernels[4].time += __t1 - __t2;
     }
 
 #ifndef OPS_LAZY
@@ -320,12 +320,12 @@ void ops_par_loop_set_equilibrium_execute(ops_kernel_descriptor *desc) {
         //  Update kernel record
         //  ====================
         ops_timers_core(&__c2, &__t2);
-        block->instance->OPS_kernels[3].mpi_time += __t2 - __t1;
-        block->instance->OPS_kernels[3].transfer += ops_compute_transfer(dim, start_indx, end_indx, &arg0);
-        block->instance->OPS_kernels[3].transfer += ops_compute_transfer(dim, start_indx, end_indx, &arg1);
-        block->instance->OPS_kernels[3].transfer += ops_compute_transfer(dim, start_indx, end_indx, &arg2);
-        block->instance->OPS_kernels[3].transfer += ops_compute_transfer(dim, start_indx, end_indx, &arg3);
-        block->instance->OPS_kernels[3].transfer += ops_compute_transfer(dim, start_indx, end_indx, &arg4);
+        block->instance->OPS_kernels[4].mpi_time += __t2 - __t1;
+        block->instance->OPS_kernels[4].transfer += ops_compute_transfer(dim, start_indx, end_indx, &arg0);
+        block->instance->OPS_kernels[4].transfer += ops_compute_transfer(dim, start_indx, end_indx, &arg1);
+        block->instance->OPS_kernels[4].transfer += ops_compute_transfer(dim, start_indx, end_indx, &arg2);
+        block->instance->OPS_kernels[4].transfer += ops_compute_transfer(dim, start_indx, end_indx, &arg3);
+        block->instance->OPS_kernels[4].transfer += ops_compute_transfer(dim, start_indx, end_indx, &arg4);
     }
 }
 
@@ -347,6 +347,6 @@ void ops_par_loop_set_equilibrium(char const *name, ops_block block, int dim, in
     args[7] = arg7;
     args[8] = arg8;
 
-    create_kerneldesc_and_enque("set_equilibrium", args, 9, 3, dim, 1, range, block, ops_par_loop_set_equilibrium_execute);
+    create_kerneldesc_and_enque("set_equilibrium", args, 9, 4, dim, 1, range, block, ops_par_loop_set_equilibrium_execute);
 }
 #endif

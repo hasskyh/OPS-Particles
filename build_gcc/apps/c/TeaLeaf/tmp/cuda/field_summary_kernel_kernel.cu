@@ -1,4 +1,4 @@
-// Auto-generated at 2026-12-03 21:33:28.298000 by ops-translator legacy
+// Auto-generated at 2026-12-08 00:14:16.752950 by ops-translator legacy
 
 __constant__ int dims_field_summary_kernel [8][1];
 static int dims_field_summary_kernel_h [8][1] = {{0}};

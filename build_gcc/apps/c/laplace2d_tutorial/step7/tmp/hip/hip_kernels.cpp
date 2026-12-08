@@ -1,4 +1,4 @@
-// Auto-generated at 2026-12-03 21:33:09.760126 by ops-translator legacy
+// Auto-generated at 2026-12-08 00:14:01.469421 by ops-translator legacy
 
 //header
 #define OPS_API 2

@@ -1,4 +1,4 @@
-// Auto-generated at 2026-12-03 17:12:46.760188 by ops-translator legacy
+// Auto-generated at 2026-12-06 14:23:12.599677 by ops-translator legacy
 
 __constant__ int dims_open_boundary [3][2];
 static int dims_open_boundary_h [3][2] = {{0}};
@@ -74,12 +74,12 @@ void ops_par_loop_open_boundary_execute(ops_kernel_descriptor *desc) {
     args[2] = arg2;
 
 #if CHECKPOINTING && !OPS_LAZY
-    if (!ops_checkpointing_before(args, 3, range, 5)) return;
+    if (!ops_checkpointing_before(args, 3, range, 6)) return;
 #endif
 
     if (block->instance->OPS_diags > 1) {
-        ops_timing_realloc(block->instance, 5, "open_boundary");
-        block->instance->OPS_kernels[5].count++;
+        ops_timing_realloc(block->instance, 6, "open_boundary");
+        block->instance->OPS_kernels[6].count++;
         ops_timers_core(&__c1, &__t1);
     }
 
@@ -171,7 +171,7 @@ void ops_par_loop_open_boundary_execute(ops_kernel_descriptor *desc) {
 
     if (block->instance->OPS_diags > 1) {
         ops_timers_core(&__c2, &__t2);
-        block->instance->OPS_kernels[5].mpi_time += __t2 - __t1;
+        block->instance->OPS_kernels[6].mpi_time += __t2 - __t1;
     }
 
 
@@ -190,7 +190,7 @@ void ops_par_loop_open_boundary_execute(ops_kernel_descriptor *desc) {
     if (block->instance->OPS_diags>1) {
         hipSafeCall(block->instance->ostream(), hipDeviceSynchronize());
         ops_timers_core(&__c1, &__t1);
-        block->instance->OPS_kernels[5].time += __t1 - __t2;
+        block->instance->OPS_kernels[6].time += __t1 - __t2;
     }
 
 #ifndef OPS_LAZY
@@ -203,8 +203,8 @@ void ops_par_loop_open_boundary_execute(ops_kernel_descriptor *desc) {
         //  Update kernel record
         //  ====================
         ops_timers_core(&__c2, &__t2);
-        block->instance->OPS_kernels[5].mpi_time += __t2 - __t1;
-        block->instance->OPS_kernels[5].transfer += ops_compute_transfer(dim, start_indx, end_indx, &arg0);
+        block->instance->OPS_kernels[6].mpi_time += __t2 - __t1;
+        block->instance->OPS_kernels[6].transfer += ops_compute_transfer(dim, start_indx, end_indx, &arg0);
     }
 }
 
@@ -218,6 +218,6 @@ void ops_par_loop_open_boundary(char const *name, ops_block block, int dim, int*
     args[1] = arg1;
     args[2] = arg2;
 
-    create_kerneldesc_and_enque("open_boundary", args, 3, 5, dim, 1, range, block, ops_par_loop_open_boundary_execute);
+    create_kerneldesc_and_enque("open_boundary", args, 3, 6, dim, 1, range, block, ops_par_loop_open_boundary_execute);
 }
 #endif
