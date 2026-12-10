@@ -16,10 +16,10 @@
 void output_grid_dat(ops_dat *group,
   int timestep) {
   //Assume rho, x, y, z
-  std::string rho_out = "rho_timestep_" + std::to_string(timestep) + ".txt";
-  std::string x_out = "x_timestep_" + std::to_string(timestep) + ".txt";
-  std::string y_out = "y_timestep_" + std::to_string(timestep) + ".txt";
-  std::string z_out = "z_timestep_" + std::to_string(timestep) + ".txt";
+  std::string rho_out = "data/rho_timestep_" + std::to_string(timestep) + ".txt";
+  std::string x_out = "data/x_timestep_" + std::to_string(timestep) + ".txt";
+  std::string y_out = "data/y_timestep_" + std::to_string(timestep) + ".txt";
+  std::string z_out = "data/z_timestep_" + std::to_string(timestep) + ".txt";
 
   ops_print_dat_to_txtfile(group[0], rho_out.c_str());
   ops_print_dat_to_txtfile(group[1], x_out.c_str());
@@ -221,7 +221,7 @@ int main(int argc, char ** argv) {
     //  ops_arg_idx(),
     //  ops_arg_gbl(params, 5, "double", OPS_READ)
     //);
-    
+
     // Stencil for setting equilibrium
     ops_par_loop(set_equilibrium, "set equilibrium", lb_block, 3, full_range,
       ops_arg_dat(f,  27, S3D_1pt, "double", OPS_WRITE),
@@ -239,7 +239,7 @@ int main(int argc, char ** argv) {
     // Run simulation
     //=============================================================
 
-    int Nsteps = 500;
+    int Nsteps = 10000;
 
     // Particle source: a disc matching the inlet, just downstream of it
     // (lattice units). Must be inside the particle domain [0, xmax-1].
@@ -261,10 +261,10 @@ int main(int argc, char ** argv) {
 
     for (int timestep = 0; timestep < Nsteps; timestep++) {
 
-      if (timestep % 2 == 0) {
+      if (timestep % 50 == 0) {
         output_grid_dat(group, timestep);
         ops_particle_print_data_to_txtfile(particle,
-          ("particle_data_" + std::to_string(timestep) + ".txt").c_str());
+          ("data/particle_data_" + std::to_string(timestep) + ".txt").c_str());
       }
 
       // Spawn new particles in the inlet disc every spawn_interval steps
@@ -288,7 +288,7 @@ int main(int argc, char ** argv) {
       );
 
       // Boundary conditions
-      ops_par_loop(pressurised_boundary, "boundary", lb_block, 3, full_range,
+      ops_par_loop(closed_boundary, "boundary", lb_block, 3, full_range,
         ops_arg_dat(f_copy,  27, S3D_27, "double", OPS_RW),
         ops_arg_dat(rho, 1, S3D_27, "double", OPS_READ),
         ops_arg_dat(u_x, 1, S3D_27, "double", OPS_READ),
@@ -304,7 +304,7 @@ int main(int argc, char ** argv) {
 
       params[5] = timestep;
       params[3] = 0.01;
-      params[2] = 32;
+      params[2] = ymax/2;
       params[6] = 0.0;  // no noise on the slow wall flow
       ops_par_loop(inlet, "wall speed", lb_block, 3, left_wall,
         ops_arg_dat(f_copy,  27, S3D_1pt, "double", OPS_RW),
@@ -374,7 +374,7 @@ int main(int argc, char ** argv) {
 
     output_grid_dat(group, Nsteps);
     ops_particle_print_data_to_txtfile(particle,
-      ("particle_data_" + std::to_string(Nsteps) + ".txt").c_str());
+      ("data/particle_data_" + std::to_string(Nsteps) + ".txt").c_str());
     ops_timing_output_stdout();
 
 //  ops_par_loop(apply_stencil, "apply_stencil", lb_block, 3, interior,

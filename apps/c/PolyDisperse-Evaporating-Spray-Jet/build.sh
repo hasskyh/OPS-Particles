@@ -1,55 +1,53 @@
 #!/usr/bin/env bash
-# Configure (first time only), build and optionally run a pdesj target.
-#
-# Usage (from Git Bash or the MSYS2 MinGW64 shell, NOT PowerShell):
-#   ./build.sh                  build pdesj_dev_seq
-#   ./build.sh run              build pdesj_dev_seq and run it
-#   ./build.sh pdesj_seq run    build the translated sequential target and run it
-#   ./build.sh clean            delete the build dir so the next call reconfigures
-#
-# Targets: pdesj_dev_seq (no code generation, best for development),
-#          pdesj_seq, pdesj_openmp, pdesj_tiled (go through the OPS translator)
-
 set -euo pipefail
-
-MINGW=/c/MSYS2/mingw64/bin
-# mingw64 must come before clang64, or cmake picks Clang, which has no OpenMP
-export PATH="$MINGW:$PATH"
 
 APP_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 OPS_ROOT="$(cd "$APP_DIR/../../.." && pwd)"
-BUILD_DIR="$OPS_ROOT/build_gcc"
-APP_BUILD="$BUILD_DIR/apps/c/PolyDisperse-Evaporating-Spray-Jet"
+OPS_VENV="$OPS_ROOT/ops_translator/ops_venv"
+export OPS_INSTALL_PATH="$OPS_ROOT/ops"
+export OPS_COMPILER=gnu
 
 target=pdesj_dev_seq
 run=0
 for arg in "$@"; do
     case "$arg" in
-        clean) rm -rf "$BUILD_DIR"; echo "removed $BUILD_DIR"; exit 0 ;;
-        run)   run=1 ;;
-        *)     target="$arg" ;;
+        pdesj_dev_seq|pdesj_seq) target="$arg" ;;
+        run) run=1 ;;
+        clean)
+            make -C "$APP_DIR" clean
+            exit 0
+            ;;
+        *)
+            echo "Usage: $0 [pdesj_dev_seq|pdesj_seq] [run|clean]" >&2
+            exit 2
+            ;;
     esac
 done
 
-# The OPS cmake setup copies the app sources into build_gcc/.../tmp and runs
-# the translator at configure time, so we must reconfigure on every build or
-# edits are silently ignored. Compilers are cached on first configure; if it
-# picked the wrong one, run "./build.sh clean" and try again.
-if [ ! -f "$BUILD_DIR/Makefile" ]; then
-    cmake -S "$OPS_ROOT" -B "$BUILD_DIR" -G "MinGW Makefiles" \
-        -DCMAKE_BUILD_TYPE=Debug \
-        -DCMAKE_C_COMPILER=C:/MSYS2/mingw64/bin/gcc.exe \
-        -DCMAKE_CXX_COMPILER=C:/MSYS2/mingw64/bin/g++.exe \
-        -DCMAKE_Fortran_COMPILER=C:/MSYS2/mingw64/bin/gfortran.exe \
-        -DBUILD_OPS_APPS=ON \
-        -DLEGACY_CODEGEN=ON
-else
-    cmake "$BUILD_DIR" > /dev/null
+if [[ ! -x "$OPS_VENV/bin/python3" ]]; then
+    echo "OPS translator environment not found: $OPS_VENV" >&2
+    echo "Set it up with ops_translator/setup_venv.sh first." >&2
+    exit 1
 fi
 
-mingw32-make -C "$BUILD_DIR" -j4 "$target"
+source "$OPS_VENV/bin/activate"
 
-if [ "$run" -eq 1 ]; then
-    cd "$APP_BUILD"
-    "./$target.exe"
+if [[ -z "${LIBCLANG_PATH:-}" ]]; then
+    LIBCLANG_PATH="$(find "$OPS_VENV" -name 'libclang*.so*' -print -quit)"
+    if [[ -z "$LIBCLANG_PATH" ]]; then
+        echo "libclang shared library not found in $OPS_VENV." >&2
+        echo "Install libclang==16.0.6 in the OPS virtual environment or set LIBCLANG_PATH." >&2
+        exit 1
+    fi
+    export LIBCLANG_PATH
+elif [[ ! -f "$LIBCLANG_PATH" ]]; then
+    echo "LIBCLANG_PATH does not point to a library file: $LIBCLANG_PATH" >&2
+    exit 1
+fi
+
+make -C "$OPS_INSTALL_PATH/c" seq
+make -C "$APP_DIR" "$target"
+
+if [[ "$run" -eq 1 ]]; then
+    (cd "$APP_DIR" && "./$target")
 fi

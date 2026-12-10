@@ -38,6 +38,7 @@
 
 
 #include "ops_lib_core.h"
+#include "ops_particle_seq.h"
 #include <ops_exceptions.h>
 #include <string>
 #include <assert.h>

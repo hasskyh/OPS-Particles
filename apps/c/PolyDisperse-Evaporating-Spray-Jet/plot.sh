@@ -10,7 +10,7 @@
 
 set -euo pipefail
 
-PY=/c/Python313/python
+PY=/dcs/24/u5604126/OPS/OPS-Particles/ops_translator/ops_venv/bin/python3
 APP_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
 if [ ! -x "$PY" ] && [ ! -x "$PY.exe" ]; then

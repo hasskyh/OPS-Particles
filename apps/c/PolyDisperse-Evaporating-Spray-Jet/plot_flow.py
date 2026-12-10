@@ -36,9 +36,7 @@ import sys
 import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-DEFAULT_DIR = os.path.join(
-    HERE, '..', '..', '..', 'build_gcc', 'apps', 'c',
-    'PolyDisperse-Evaporating-Spray-Jet')
+DEFAULT_DIR = HERE
 
 
 def read_ops_grid(filename):
@@ -366,7 +364,12 @@ def main():
     os.makedirs(out_dir, exist_ok=True)
 
     show = not args.noshow and len(chosen) == 1
-    workers = min(len(chosen), max(1, (os.cpu_count() or 2) - 2))
+    slurm_cpus = os.environ.get('SLURM_CPUS_PER_TASK')
+    if slurm_cpus is None:
+        max_workers = max(1, (os.cpu_count() or 2) - 2)
+    else:
+        max_workers = max(1, int(slurm_cpus))
+    workers = min(len(chosen), max_workers)
     if args.noshow and workers > 1:
         # Frames are independent, so load and plot them in parallel
         os.environ['MPLBACKEND'] = 'Agg'  # inherited by the worker processes

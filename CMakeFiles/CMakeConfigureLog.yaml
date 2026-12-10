@@ -1,0 +1,1742 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineSystem.cmake:205 (message)"
+      - "CMakeLists.txt:4 (project)"
+    message: |
+      The system is: Linux - 5.14.0-741.29.1.el9_9.0.1.x86_64 - x86_64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:4 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: /local/java/gcc-13.3.0/bin/gcc 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
+      
+      The C compiler identification is GNU, found in:
+        /dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/3.31.8/CompilerIdC/a.out
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:4 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: /local/java/gcc-13.3.0/bin/g++ 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
+      
+      The CXX compiler identification is GNU, found in:
+        /dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/3.31.8/CompilerIdCXX/a.out
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineFortranCompiler.cmake:190 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:4 (project)"
+    message: |
+      Compiling the Fortran compiler identification source file "CMakeFortranCompilerId.F" succeeded.
+      Compiler: /local/java/gcc-13.3.0/bin/gfortran 
+      Build flags: 
+      Id flags: -v 
+      
+      The output was:
+      0
+      Driving: /local/java/gcc-13.3.0/bin/gfortran -v CMakeFortranCompilerId.F -l gfortran -l m -shared-libgcc
+      Using built-in specs.
+      COLLECT_GCC=/local/java/gcc-13.3.0/bin/gfortran
+      COLLECT_LTO_WRAPPER=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper
+      Target: x86_64-pc-linux-gnu
+      Configured with: ./configure --prefix /tmp/dcs-tmp.xw/gcc13.3.0 --disable-multilib
+      Thread model: posix
+      Supported LTO compression algorithms: zlib zstd
+      gcc version 13.3.0 (GCC) 
+      COLLECT_GCC_OPTIONS='-v' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'a-'
+       /local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/f951 CMakeFortranCompilerId.F -ffixed-form -cpp=/tmp/dcs-tmp.u5604126/cc9Q5XxJ.f90 -quiet -v -iprefix /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/ CMakeFortranCompilerId.F -quiet -dumpdir a- -dumpbase CMakeFortranCompilerId.F -dumpbase-ext .F -mtune=generic -march=x86-64 -version -fintrinsic-modules-path /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/finclude -fpre-include=/usr/include/finclude/math-vector-fortran.h -o /tmp/dcs-tmp.u5604126/cchUos8A.s
+      GNU Fortran (GCC) version 13.3.0 (x86_64-pc-linux-gnu)
+      	compiled by GNU C version 13.3.0, GMP version 6.2.0, MPFR version 4.1.0-p9, MPC version 1.2.1, isl version none
+      GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+      ignoring nonexistent directory "/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../x86_64-pc-linux-gnu/include"
+      ignoring duplicate directory "/local/java/gcc-13.3.0/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/13.3.0/include"
+      ignoring duplicate directory "/local/java/gcc-13.3.0/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed"
+      ignoring nonexistent directory "/local/java/gcc-13.3.0/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../x86_64-pc-linux-gnu/include"
+      #include "..." search starts here:
+      #include <...> search starts here:
+       /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/finclude
+       /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/include
+       /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed
+       /usr/local/include
+       /local/java/gcc-13.3.0/bin/../lib/gcc/../../include
+       /usr/include
+      End of search list.
+      COLLECT_GCC_OPTIONS='-v' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'a-'
+       as -v --64 -o /tmp/dcs-tmp.u5604126/ccxQRp83.o /tmp/dcs-tmp.u5604126/cchUos8A.s
+      GNU assembler version 2.35.2 (x86_64-redhat-linux) using BFD version version 2.35.2-72.el9
+      Reading specs from /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/libgfortran.spec
+      rename spec lib to liborig
+      COLLECT_GCC_OPTIONS='-v' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'a-'
+      COMPILER_PATH=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/local/java/gcc-13.3.0/bin/../libexec/gcc/
+      LIBRARY_PATH=/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/local/java/gcc-13.3.0/bin/../lib/gcc/:/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../:/lib/:/usr/lib/
+      COLLECT_GCC_OPTIONS='-v' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'a.'
+       /local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/collect2 -plugin /local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/liblto_plugin.so -plugin-opt=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/dcs-tmp.u5604126/ccIJsPQ3.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lquadmath -plugin-opt=-pass-through=-lm -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 /lib/../lib64/crt1.o /lib/../lib64/crti.o /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtbegin.o -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0 -L/local/java/gcc-13.3.0/bin/../lib/gcc -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../.. /tmp/dcs-tmp.u5604126/ccxQRp83.o -lgfortran -lm -lgcc_s -lgcc --as-needed -lquadmath --no-as-needed -lm -lc -lgcc_s -lgcc /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtend.o /lib/../lib64/crtn.o
+      COLLECT_GCC_OPTIONS='-v' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'a.'
+      
+      
+      Compilation of the Fortran compiler identification source "CMakeFortranCompilerId.F" produced "a.out"
+      
+      The Fortran compiler identification is GNU, found in:
+        /dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/3.31.8/CompilerIdFortran/a.out
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:74 (try_compile)"
+      - "/usr/share/cmake/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:4 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-FAPngo"
+      binary: "/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-FAPngo"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-FAPngo'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_90068/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_90068.dir/build.make CMakeFiles/cmTC_90068.dir/build
+        gmake[1]: Entering directory '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-FAPngo'
+        Building C object CMakeFiles/cmTC_90068.dir/CMakeCCompilerABI.c.o
+        /local/java/gcc-13.3.0/bin/gcc   -v -o CMakeFiles/cmTC_90068.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake/Modules/CMakeCCompilerABI.c
+        Using built-in specs.
+        COLLECT_GCC=/local/java/gcc-13.3.0/bin/gcc
+        Target: x86_64-pc-linux-gnu
+        Configured with: ./configure --prefix /tmp/dcs-tmp.xw/gcc13.3.0 --disable-multilib
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 13.3.0 (GCC) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_90068.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_90068.dir/'
+         /local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/cc1 -quiet -v -iprefix /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/ /usr/share/cmake/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_90068.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -o /tmp/dcs-tmp.u5604126/ccnytDwT.s
+        GNU C17 (GCC) version 13.3.0 (x86_64-pc-linux-gnu)
+        	compiled by GNU C version 13.3.0, GMP version 6.1.2, MPFR version 3.1.6-p2, MPC version 1.1.0, isl version none
+        warning: GMP header version 6.1.2 differs from library version 6.2.0.
+        warning: MPFR header version 3.1.6-p2 differs from library version 4.1.0-p9.
+        warning: MPC header version 1.1.0 differs from library version 1.2.1.
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../x86_64-pc-linux-gnu/include"
+        ignoring duplicate directory "/local/java/gcc-13.3.0/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/13.3.0/include"
+        ignoring duplicate directory "/local/java/gcc-13.3.0/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed"
+        ignoring nonexistent directory "/local/java/gcc-13.3.0/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../x86_64-pc-linux-gnu/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/include
+         /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed
+         /usr/local/include
+         /local/java/gcc-13.3.0/bin/../lib/gcc/../../include
+         /usr/include
+        End of search list.
+        Compiler executable checksum: 3bbf189ebbce3da3428db1821a094d8e
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_90068.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_90068.dir/'
+         as -v --64 -o CMakeFiles/cmTC_90068.dir/CMakeCCompilerABI.c.o /tmp/dcs-tmp.u5604126/ccnytDwT.s
+        GNU assembler version 2.35.2 (x86_64-redhat-linux) using BFD version version 2.35.2-72.el9
+        COMPILER_PATH=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/local/java/gcc-13.3.0/bin/../libexec/gcc/
+        LIBRARY_PATH=/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/local/java/gcc-13.3.0/bin/../lib/gcc/:/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_90068.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_90068.dir/CMakeCCompilerABI.c.'
+        Linking C executable cmTC_90068
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_90068.dir/link.txt --verbose=1
+        Using built-in specs.
+        COLLECT_GCC=/local/java/gcc-13.3.0/bin/gcc
+        COLLECT_LTO_WRAPPER=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper
+        Target: x86_64-pc-linux-gnu
+        Configured with: ./configure --prefix /tmp/dcs-tmp.xw/gcc13.3.0 --disable-multilib
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 13.3.0 (GCC) 
+        COMPILER_PATH=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/local/java/gcc-13.3.0/bin/../libexec/gcc/
+        LIBRARY_PATH=/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/local/java/gcc-13.3.0/bin/../lib/gcc/:/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_90068' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_90068.'
+         /local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/collect2 -plugin /local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/liblto_plugin.so -plugin-opt=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/dcs-tmp.u5604126/ccC7BwYW.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_90068 /lib/../lib64/crt1.o /lib/../lib64/crti.o /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtbegin.o -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0 -L/local/java/gcc-13.3.0/bin/../lib/gcc -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../.. -v CMakeFiles/cmTC_90068.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtend.o /lib/../lib64/crtn.o
+        collect2 version 13.3.0
+        /usr/bin/ld -plugin /local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/liblto_plugin.so -plugin-opt=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/dcs-tmp.u5604126/ccC7BwYW.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_90068 /lib/../lib64/crt1.o /lib/../lib64/crti.o /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtbegin.o -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0 -L/local/java/gcc-13.3.0/bin/../lib/gcc -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../.. -v CMakeFiles/cmTC_90068.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtend.o /lib/../lib64/crtn.o
+        GNU ld version 2.35.2-72.el9
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_90068' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_90068.'
+        /local/java/gcc-13.3.0/bin/gcc  -v -Wl,-v CMakeFiles/cmTC_90068.dir/CMakeCCompilerABI.c.o -o cmTC_90068
+        gmake[1]: Leaving directory '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-FAPngo'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:182 (message)"
+      - "/usr/share/cmake/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:4 (project)"
+    message: |
+      Parsed C implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/include]
+          add: [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed]
+          add: [/usr/local/include]
+          add: [/local/java/gcc-13.3.0/bin/../lib/gcc/../../include]
+          add: [/usr/include]
+        end of search list found
+        collapse include dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/include] ==> [/local/java/gcc-13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include]
+        collapse include dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed] ==> [/local/java/gcc-13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed]
+        collapse include dir [/usr/local/include] ==> [/usr/local/include]
+        collapse include dir [/local/java/gcc-13.3.0/bin/../lib/gcc/../../include] ==> [/local/java/gcc-13.3.0/include]
+        collapse include dir [/usr/include] ==> [/usr/include]
+        implicit include dirs: [/local/java/gcc-13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include;/local/java/gcc-13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed;/usr/local/include;/local/java/gcc-13.3.0/include;/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:218 (message)"
+      - "/usr/share/cmake/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:4 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(\\.[a-z]+)?))("|,| |$)]
+        ignore line: [Change Dir: '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-FAPngo']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_90068/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_90068.dir/build.make CMakeFiles/cmTC_90068.dir/build]
+        ignore line: [gmake[1]: Entering directory '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-FAPngo']
+        ignore line: [Building C object CMakeFiles/cmTC_90068.dir/CMakeCCompilerABI.c.o]
+        ignore line: [/local/java/gcc-13.3.0/bin/gcc   -v -o CMakeFiles/cmTC_90068.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake/Modules/CMakeCCompilerABI.c]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/local/java/gcc-13.3.0/bin/gcc]
+        ignore line: [Target: x86_64-pc-linux-gnu]
+        ignore line: [Configured with: ./configure --prefix /tmp/dcs-tmp.xw/gcc13.3.0 --disable-multilib]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 13.3.0 (GCC) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_90068.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_90068.dir/']
+        ignore line: [ /local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/cc1 -quiet -v -iprefix /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/ /usr/share/cmake/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_90068.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -o /tmp/dcs-tmp.u5604126/ccnytDwT.s]
+        ignore line: [GNU C17 (GCC) version 13.3.0 (x86_64-pc-linux-gnu)]
+        ignore line: [	compiled by GNU C version 13.3.0  GMP version 6.1.2  MPFR version 3.1.6-p2  MPC version 1.1.0  isl version none]
+        ignore line: [warning: GMP header version 6.1.2 differs from library version 6.2.0.]
+        ignore line: [warning: MPFR header version 3.1.6-p2 differs from library version 4.1.0-p9.]
+        ignore line: [warning: MPC header version 1.1.0 differs from library version 1.2.1.]
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../x86_64-pc-linux-gnu/include"]
+        ignore line: [ignoring duplicate directory "/local/java/gcc-13.3.0/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/13.3.0/include"]
+        ignore line: [ignoring duplicate directory "/local/java/gcc-13.3.0/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/local/java/gcc-13.3.0/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../x86_64-pc-linux-gnu/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/include]
+        ignore line: [ /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /local/java/gcc-13.3.0/bin/../lib/gcc/../../include]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: 3bbf189ebbce3da3428db1821a094d8e]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_90068.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_90068.dir/']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_90068.dir/CMakeCCompilerABI.c.o /tmp/dcs-tmp.u5604126/ccnytDwT.s]
+        ignore line: [GNU assembler version 2.35.2 (x86_64-redhat-linux) using BFD version version 2.35.2-72.el9]
+        ignore line: [COMPILER_PATH=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/local/java/gcc-13.3.0/bin/../libexec/gcc/]
+        ignore line: [LIBRARY_PATH=/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/local/java/gcc-13.3.0/bin/../lib/gcc/:/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_90068.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_90068.dir/CMakeCCompilerABI.c.']
+        ignore line: [Linking C executable cmTC_90068]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_90068.dir/link.txt --verbose=1]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/local/java/gcc-13.3.0/bin/gcc]
+        ignore line: [COLLECT_LTO_WRAPPER=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper]
+        ignore line: [Target: x86_64-pc-linux-gnu]
+        ignore line: [Configured with: ./configure --prefix /tmp/dcs-tmp.xw/gcc13.3.0 --disable-multilib]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 13.3.0 (GCC) ]
+        ignore line: [COMPILER_PATH=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/local/java/gcc-13.3.0/bin/../libexec/gcc/]
+        ignore line: [LIBRARY_PATH=/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/local/java/gcc-13.3.0/bin/../lib/gcc/:/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_90068' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_90068.']
+        link line: [ /local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/collect2 -plugin /local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/liblto_plugin.so -plugin-opt=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/dcs-tmp.u5604126/ccC7BwYW.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_90068 /lib/../lib64/crt1.o /lib/../lib64/crti.o /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtbegin.o -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0 -L/local/java/gcc-13.3.0/bin/../lib/gcc -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../.. -v CMakeFiles/cmTC_90068.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtend.o /lib/../lib64/crtn.o]
+          arg [/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/dcs-tmp.u5604126/ccC7BwYW.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_90068] ==> ignore
+          arg [/lib/../lib64/crt1.o] ==> obj [/lib/../lib64/crt1.o]
+          arg [/lib/../lib64/crti.o] ==> obj [/lib/../lib64/crti.o]
+          arg [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtbegin.o] ==> obj [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtbegin.o]
+          arg [-L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0] ==> dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0]
+          arg [-L/local/java/gcc-13.3.0/bin/../lib/gcc] ==> dir [/local/java/gcc-13.3.0/bin/../lib/gcc]
+          arg [-L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64] ==> dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64]
+          arg [-L/lib/../lib64] ==> dir [/lib/../lib64]
+          arg [-L/usr/lib/../lib64] ==> dir [/usr/lib/../lib64]
+          arg [-L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../..] ==> dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../..]
+          arg [-v] ==> ignore
+          arg [CMakeFiles/cmTC_90068.dir/CMakeCCompilerABI.c.o] ==> ignore
+          arg [-lgcc] ==> lib [gcc]
+          arg [--push-state] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [--pop-state] ==> ignore
+          arg [-lc] ==> lib [c]
+          arg [-lgcc] ==> lib [gcc]
+          arg [--push-state] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [--pop-state] ==> ignore
+          arg [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtend.o] ==> obj [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtend.o]
+          arg [/lib/../lib64/crtn.o] ==> obj [/lib/../lib64/crtn.o]
+        ignore line: [collect2 version 13.3.0]
+        ignore line: [/usr/bin/ld -plugin /local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/liblto_plugin.so -plugin-opt=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/dcs-tmp.u5604126/ccC7BwYW.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_90068 /lib/../lib64/crt1.o /lib/../lib64/crti.o /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtbegin.o -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0 -L/local/java/gcc-13.3.0/bin/../lib/gcc -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../.. -v CMakeFiles/cmTC_90068.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtend.o /lib/../lib64/crtn.o]
+        linker tool for 'C': /usr/bin/ld
+        collapse obj [/lib/../lib64/crt1.o] ==> [/lib64/crt1.o]
+        collapse obj [/lib/../lib64/crti.o] ==> [/lib64/crti.o]
+        collapse obj [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtbegin.o] ==> [/local/java/gcc-13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtbegin.o]
+        collapse obj [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtend.o] ==> [/local/java/gcc-13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtend.o]
+        collapse obj [/lib/../lib64/crtn.o] ==> [/lib64/crtn.o]
+        collapse library dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0] ==> [/local/java/gcc-13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0]
+        collapse library dir [/local/java/gcc-13.3.0/bin/../lib/gcc] ==> [/local/java/gcc-13.3.0/lib/gcc]
+        collapse library dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64] ==> [/local/java/gcc-13.3.0/lib64]
+        collapse library dir [/lib/../lib64] ==> [/lib64]
+        collapse library dir [/usr/lib/../lib64] ==> [/usr/lib64]
+        collapse library dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../..] ==> [/local/java/gcc-13.3.0/lib]
+        implicit libs: [gcc;gcc_s;c;gcc;gcc_s]
+        implicit objs: [/lib64/crt1.o;/lib64/crti.o;/local/java/gcc-13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtbegin.o;/local/java/gcc-13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtend.o;/lib64/crtn.o]
+        implicit dirs: [/local/java/gcc-13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0;/local/java/gcc-13.3.0/lib/gcc;/local/java/gcc-13.3.0/lib64;/lib64;/usr/lib64;/local/java/gcc-13.3.0/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CMakeDetermineLinkerId.cmake:40 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:255 (cmake_determine_linker_id)"
+      - "/usr/share/cmake/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:4 (project)"
+    message: |
+      Running the C compiler's linker: "/usr/bin/ld" "-v"
+      GNU ld version 2.35.2-72.el9
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:74 (try_compile)"
+      - "/usr/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:4 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-zbAu4X"
+      binary: "/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-zbAu4X"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-zbAu4X'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_86478/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_86478.dir/build.make CMakeFiles/cmTC_86478.dir/build
+        gmake[1]: Entering directory '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-zbAu4X'
+        Building CXX object CMakeFiles/cmTC_86478.dir/CMakeCXXCompilerABI.cpp.o
+        /local/java/gcc-13.3.0/bin/g++   -v -o CMakeFiles/cmTC_86478.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp
+        Using built-in specs.
+        COLLECT_GCC=/local/java/gcc-13.3.0/bin/g++
+        Target: x86_64-pc-linux-gnu
+        Configured with: ./configure --prefix /tmp/dcs-tmp.xw/gcc13.3.0 --disable-multilib
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 13.3.0 (GCC) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_86478.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_86478.dir/'
+         /local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/cc1plus -quiet -v -iprefix /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/ -D_GNU_SOURCE /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_86478.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o /tmp/dcs-tmp.u5604126/ccpHeN5S.s
+        GNU C++17 (GCC) version 13.3.0 (x86_64-pc-linux-gnu)
+        	compiled by GNU C version 13.3.0, GMP version 6.2.0, MPFR version 4.1.0-p9, MPC version 1.2.1, isl version none
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../x86_64-pc-linux-gnu/include"
+        ignoring duplicate directory "/local/java/gcc-13.3.0/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0"
+        ignoring duplicate directory "/local/java/gcc-13.3.0/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/x86_64-pc-linux-gnu"
+        ignoring duplicate directory "/local/java/gcc-13.3.0/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/backward"
+        ignoring duplicate directory "/local/java/gcc-13.3.0/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/13.3.0/include"
+        ignoring duplicate directory "/local/java/gcc-13.3.0/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed"
+        ignoring nonexistent directory "/local/java/gcc-13.3.0/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../x86_64-pc-linux-gnu/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0
+         /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/x86_64-pc-linux-gnu
+         /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/backward
+         /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/include
+         /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed
+         /usr/local/include
+         /local/java/gcc-13.3.0/bin/../lib/gcc/../../include
+         /usr/include
+        End of search list.
+        Compiler executable checksum: 1cb6b8035ff07afc91616967fbbbae1e
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_86478.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_86478.dir/'
+         as -v --64 -o CMakeFiles/cmTC_86478.dir/CMakeCXXCompilerABI.cpp.o /tmp/dcs-tmp.u5604126/ccpHeN5S.s
+        GNU assembler version 2.35.2 (x86_64-redhat-linux) using BFD version version 2.35.2-72.el9
+        COMPILER_PATH=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/local/java/gcc-13.3.0/bin/../libexec/gcc/
+        LIBRARY_PATH=/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/local/java/gcc-13.3.0/bin/../lib/gcc/:/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_86478.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_86478.dir/CMakeCXXCompilerABI.cpp.'
+        Linking CXX executable cmTC_86478
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_86478.dir/link.txt --verbose=1
+        Using built-in specs.
+        COLLECT_GCC=/local/java/gcc-13.3.0/bin/g++
+        COLLECT_LTO_WRAPPER=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper
+        Target: x86_64-pc-linux-gnu
+        Configured with: ./configure --prefix /tmp/dcs-tmp.xw/gcc13.3.0 --disable-multilib
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 13.3.0 (GCC) 
+        COMPILER_PATH=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/local/java/gcc-13.3.0/bin/../libexec/gcc/
+        LIBRARY_PATH=/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/local/java/gcc-13.3.0/bin/../lib/gcc/:/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_86478' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_86478.'
+         /local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/collect2 -plugin /local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/liblto_plugin.so -plugin-opt=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/dcs-tmp.u5604126/ccQB0LEP.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_86478 /lib/../lib64/crt1.o /lib/../lib64/crti.o /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtbegin.o -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0 -L/local/java/gcc-13.3.0/bin/../lib/gcc -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../.. -v CMakeFiles/cmTC_86478.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtend.o /lib/../lib64/crtn.o
+        collect2 version 13.3.0
+        /usr/bin/ld -plugin /local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/liblto_plugin.so -plugin-opt=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/dcs-tmp.u5604126/ccQB0LEP.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_86478 /lib/../lib64/crt1.o /lib/../lib64/crti.o /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtbegin.o -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0 -L/local/java/gcc-13.3.0/bin/../lib/gcc -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../.. -v CMakeFiles/cmTC_86478.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtend.o /lib/../lib64/crtn.o
+        GNU ld version 2.35.2-72.el9
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_86478' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_86478.'
+        /local/java/gcc-13.3.0/bin/g++  -v -Wl,-v CMakeFiles/cmTC_86478.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_86478
+        gmake[1]: Leaving directory '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-zbAu4X'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:182 (message)"
+      - "/usr/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:4 (project)"
+    message: |
+      Parsed CXX implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0]
+          add: [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/x86_64-pc-linux-gnu]
+          add: [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/backward]
+          add: [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/include]
+          add: [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed]
+          add: [/usr/local/include]
+          add: [/local/java/gcc-13.3.0/bin/../lib/gcc/../../include]
+          add: [/usr/include]
+        end of search list found
+        collapse include dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0] ==> [/local/java/gcc-13.3.0/include/c++/13.3.0]
+        collapse include dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/x86_64-pc-linux-gnu] ==> [/local/java/gcc-13.3.0/include/c++/13.3.0/x86_64-pc-linux-gnu]
+        collapse include dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/backward] ==> [/local/java/gcc-13.3.0/include/c++/13.3.0/backward]
+        collapse include dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/include] ==> [/local/java/gcc-13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include]
+        collapse include dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed] ==> [/local/java/gcc-13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed]
+        collapse include dir [/usr/local/include] ==> [/usr/local/include]
+        collapse include dir [/local/java/gcc-13.3.0/bin/../lib/gcc/../../include] ==> [/local/java/gcc-13.3.0/include]
+        collapse include dir [/usr/include] ==> [/usr/include]
+        implicit include dirs: [/local/java/gcc-13.3.0/include/c++/13.3.0;/local/java/gcc-13.3.0/include/c++/13.3.0/x86_64-pc-linux-gnu;/local/java/gcc-13.3.0/include/c++/13.3.0/backward;/local/java/gcc-13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include;/local/java/gcc-13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed;/usr/local/include;/local/java/gcc-13.3.0/include;/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:218 (message)"
+      - "/usr/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:4 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(\\.[a-z]+)?))("|,| |$)]
+        ignore line: [Change Dir: '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-zbAu4X']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_86478/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_86478.dir/build.make CMakeFiles/cmTC_86478.dir/build]
+        ignore line: [gmake[1]: Entering directory '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-zbAu4X']
+        ignore line: [Building CXX object CMakeFiles/cmTC_86478.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/local/java/gcc-13.3.0/bin/g++   -v -o CMakeFiles/cmTC_86478.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/local/java/gcc-13.3.0/bin/g++]
+        ignore line: [Target: x86_64-pc-linux-gnu]
+        ignore line: [Configured with: ./configure --prefix /tmp/dcs-tmp.xw/gcc13.3.0 --disable-multilib]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 13.3.0 (GCC) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_86478.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_86478.dir/']
+        ignore line: [ /local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/cc1plus -quiet -v -iprefix /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/ -D_GNU_SOURCE /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_86478.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o /tmp/dcs-tmp.u5604126/ccpHeN5S.s]
+        ignore line: [GNU C++17 (GCC) version 13.3.0 (x86_64-pc-linux-gnu)]
+        ignore line: [	compiled by GNU C version 13.3.0  GMP version 6.2.0  MPFR version 4.1.0-p9  MPC version 1.2.1  isl version none]
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../x86_64-pc-linux-gnu/include"]
+        ignore line: [ignoring duplicate directory "/local/java/gcc-13.3.0/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0"]
+        ignore line: [ignoring duplicate directory "/local/java/gcc-13.3.0/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/x86_64-pc-linux-gnu"]
+        ignore line: [ignoring duplicate directory "/local/java/gcc-13.3.0/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/backward"]
+        ignore line: [ignoring duplicate directory "/local/java/gcc-13.3.0/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/13.3.0/include"]
+        ignore line: [ignoring duplicate directory "/local/java/gcc-13.3.0/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/local/java/gcc-13.3.0/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../x86_64-pc-linux-gnu/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0]
+        ignore line: [ /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/x86_64-pc-linux-gnu]
+        ignore line: [ /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/backward]
+        ignore line: [ /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/include]
+        ignore line: [ /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /local/java/gcc-13.3.0/bin/../lib/gcc/../../include]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: 1cb6b8035ff07afc91616967fbbbae1e]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_86478.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_86478.dir/']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_86478.dir/CMakeCXXCompilerABI.cpp.o /tmp/dcs-tmp.u5604126/ccpHeN5S.s]
+        ignore line: [GNU assembler version 2.35.2 (x86_64-redhat-linux) using BFD version version 2.35.2-72.el9]
+        ignore line: [COMPILER_PATH=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/local/java/gcc-13.3.0/bin/../libexec/gcc/]
+        ignore line: [LIBRARY_PATH=/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/local/java/gcc-13.3.0/bin/../lib/gcc/:/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_86478.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_86478.dir/CMakeCXXCompilerABI.cpp.']
+        ignore line: [Linking CXX executable cmTC_86478]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_86478.dir/link.txt --verbose=1]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/local/java/gcc-13.3.0/bin/g++]
+        ignore line: [COLLECT_LTO_WRAPPER=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper]
+        ignore line: [Target: x86_64-pc-linux-gnu]
+        ignore line: [Configured with: ./configure --prefix /tmp/dcs-tmp.xw/gcc13.3.0 --disable-multilib]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 13.3.0 (GCC) ]
+        ignore line: [COMPILER_PATH=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/local/java/gcc-13.3.0/bin/../libexec/gcc/]
+        ignore line: [LIBRARY_PATH=/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/local/java/gcc-13.3.0/bin/../lib/gcc/:/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_86478' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_86478.']
+        link line: [ /local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/collect2 -plugin /local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/liblto_plugin.so -plugin-opt=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/dcs-tmp.u5604126/ccQB0LEP.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_86478 /lib/../lib64/crt1.o /lib/../lib64/crti.o /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtbegin.o -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0 -L/local/java/gcc-13.3.0/bin/../lib/gcc -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../.. -v CMakeFiles/cmTC_86478.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtend.o /lib/../lib64/crtn.o]
+          arg [/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/dcs-tmp.u5604126/ccQB0LEP.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_86478] ==> ignore
+          arg [/lib/../lib64/crt1.o] ==> obj [/lib/../lib64/crt1.o]
+          arg [/lib/../lib64/crti.o] ==> obj [/lib/../lib64/crti.o]
+          arg [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtbegin.o] ==> obj [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtbegin.o]
+          arg [-L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0] ==> dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0]
+          arg [-L/local/java/gcc-13.3.0/bin/../lib/gcc] ==> dir [/local/java/gcc-13.3.0/bin/../lib/gcc]
+          arg [-L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64] ==> dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64]
+          arg [-L/lib/../lib64] ==> dir [/lib/../lib64]
+          arg [-L/usr/lib/../lib64] ==> dir [/usr/lib/../lib64]
+          arg [-L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../..] ==> dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../..]
+          arg [-v] ==> ignore
+          arg [CMakeFiles/cmTC_86478.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [-lstdc++] ==> lib [stdc++]
+          arg [-lm] ==> lib [m]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lc] ==> lib [c]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtend.o] ==> obj [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtend.o]
+          arg [/lib/../lib64/crtn.o] ==> obj [/lib/../lib64/crtn.o]
+        ignore line: [collect2 version 13.3.0]
+        ignore line: [/usr/bin/ld -plugin /local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/liblto_plugin.so -plugin-opt=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/dcs-tmp.u5604126/ccQB0LEP.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_86478 /lib/../lib64/crt1.o /lib/../lib64/crti.o /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtbegin.o -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0 -L/local/java/gcc-13.3.0/bin/../lib/gcc -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../.. -v CMakeFiles/cmTC_86478.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtend.o /lib/../lib64/crtn.o]
+        linker tool for 'CXX': /usr/bin/ld
+        collapse obj [/lib/../lib64/crt1.o] ==> [/lib64/crt1.o]
+        collapse obj [/lib/../lib64/crti.o] ==> [/lib64/crti.o]
+        collapse obj [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtbegin.o] ==> [/local/java/gcc-13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtbegin.o]
+        collapse obj [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtend.o] ==> [/local/java/gcc-13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtend.o]
+        collapse obj [/lib/../lib64/crtn.o] ==> [/lib64/crtn.o]
+        collapse library dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0] ==> [/local/java/gcc-13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0]
+        collapse library dir [/local/java/gcc-13.3.0/bin/../lib/gcc] ==> [/local/java/gcc-13.3.0/lib/gcc]
+        collapse library dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64] ==> [/local/java/gcc-13.3.0/lib64]
+        collapse library dir [/lib/../lib64] ==> [/lib64]
+        collapse library dir [/usr/lib/../lib64] ==> [/usr/lib64]
+        collapse library dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../..] ==> [/local/java/gcc-13.3.0/lib]
+        implicit libs: [stdc++;m;gcc_s;gcc;c;gcc_s;gcc]
+        implicit objs: [/lib64/crt1.o;/lib64/crti.o;/local/java/gcc-13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtbegin.o;/local/java/gcc-13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtend.o;/lib64/crtn.o]
+        implicit dirs: [/local/java/gcc-13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0;/local/java/gcc-13.3.0/lib/gcc;/local/java/gcc-13.3.0/lib64;/lib64;/usr/lib64;/local/java/gcc-13.3.0/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CMakeDetermineLinkerId.cmake:40 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:255 (cmake_determine_linker_id)"
+      - "/usr/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:4 (project)"
+    message: |
+      Running the CXX compiler's linker: "/usr/bin/ld" "-v"
+      GNU ld version 2.35.2-72.el9
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:74 (try_compile)"
+      - "/usr/share/cmake/Modules/CMakeTestFortranCompiler.cmake:20 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:4 (project)"
+    checks:
+      - "Detecting Fortran compiler ABI info"
+    directories:
+      source: "/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-b06d09"
+      binary: "/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-b06d09"
+    cmakeVariables:
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_Fortran_FLAGS: ""
+      CMAKE_Fortran_FLAGS_DEBUG: "-g"
+    buildResult:
+      variable: "CMAKE_Fortran_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-b06d09'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_9dfdc/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_9dfdc.dir/build.make CMakeFiles/cmTC_9dfdc.dir/build
+        gmake[1]: Entering directory '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-b06d09'
+        Building Fortran object CMakeFiles/cmTC_9dfdc.dir/CMakeFortranCompilerABI.F90.o
+        /local/java/gcc-13.3.0/bin/gfortran   -v -c /usr/share/cmake/Modules/CMakeFortranCompilerABI.F90 -o CMakeFiles/cmTC_9dfdc.dir/CMakeFortranCompilerABI.F90.o
+        Using built-in specs.
+        COLLECT_GCC=/local/java/gcc-13.3.0/bin/gfortran
+        Target: x86_64-pc-linux-gnu
+        Configured with: ./configure --prefix /tmp/dcs-tmp.xw/gcc13.3.0 --disable-multilib
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 13.3.0 (GCC) 
+        COLLECT_GCC_OPTIONS='-v' '-c' '-o' 'CMakeFiles/cmTC_9dfdc.dir/CMakeFortranCompilerABI.F90.o' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_9dfdc.dir/'
+         /local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/f951 /usr/share/cmake/Modules/CMakeFortranCompilerABI.F90 -cpp=/tmp/dcs-tmp.u5604126/cc1LSuX0.f90 -quiet -v -iprefix /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/ /usr/share/cmake/Modules/CMakeFortranCompilerABI.F90 -quiet -dumpdir CMakeFiles/cmTC_9dfdc.dir/ -dumpbase CMakeFortranCompilerABI.F90.F90 -dumpbase-ext .F90 -mtune=generic -march=x86-64 -version -fintrinsic-modules-path /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/finclude -fpre-include=/usr/include/finclude/math-vector-fortran.h -o /tmp/dcs-tmp.u5604126/ccqKoIZD.s
+        GNU Fortran (GCC) version 13.3.0 (x86_64-pc-linux-gnu)
+        	compiled by GNU C version 13.3.0, GMP version 6.2.0, MPFR version 4.1.0-p9, MPC version 1.2.1, isl version none
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../x86_64-pc-linux-gnu/include"
+        ignoring duplicate directory "/local/java/gcc-13.3.0/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/13.3.0/include"
+        ignoring duplicate directory "/local/java/gcc-13.3.0/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed"
+        ignoring nonexistent directory "/local/java/gcc-13.3.0/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../x86_64-pc-linux-gnu/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/finclude
+         /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/include
+         /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed
+         /usr/local/include
+         /local/java/gcc-13.3.0/bin/../lib/gcc/../../include
+         /usr/include
+        End of search list.
+        COLLECT_GCC_OPTIONS='-v' '-c' '-o' 'CMakeFiles/cmTC_9dfdc.dir/CMakeFortranCompilerABI.F90.o' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_9dfdc.dir/'
+         as -v --64 -o CMakeFiles/cmTC_9dfdc.dir/CMakeFortranCompilerABI.F90.o /tmp/dcs-tmp.u5604126/ccqKoIZD.s
+        GNU assembler version 2.35.2 (x86_64-redhat-linux) using BFD version version 2.35.2-72.el9
+        COMPILER_PATH=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/local/java/gcc-13.3.0/bin/../libexec/gcc/
+        LIBRARY_PATH=/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/local/java/gcc-13.3.0/bin/../lib/gcc/:/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-c' '-o' 'CMakeFiles/cmTC_9dfdc.dir/CMakeFortranCompilerABI.F90.o' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_9dfdc.dir/CMakeFortranCompilerABI.F90.'
+        Linking Fortran executable cmTC_9dfdc
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_9dfdc.dir/link.txt --verbose=1
+        Driving: /local/java/gcc-13.3.0/bin/gfortran -v -Wl,-v CMakeFiles/cmTC_9dfdc.dir/CMakeFortranCompilerABI.F90.o -o cmTC_9dfdc -l gfortran -l m -shared-libgcc
+        Using built-in specs.
+        COLLECT_GCC=/local/java/gcc-13.3.0/bin/gfortran
+        COLLECT_LTO_WRAPPER=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper
+        Target: x86_64-pc-linux-gnu
+        Configured with: ./configure --prefix /tmp/dcs-tmp.xw/gcc13.3.0 --disable-multilib
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 13.3.0 (GCC) 
+        Reading specs from /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/libgfortran.spec
+        rename spec lib to liborig
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_9dfdc' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_9dfdc-'
+        COMPILER_PATH=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/local/java/gcc-13.3.0/bin/../libexec/gcc/
+        LIBRARY_PATH=/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/local/java/gcc-13.3.0/bin/../lib/gcc/:/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_9dfdc' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_9dfdc.'
+         /local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/collect2 -plugin /local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/liblto_plugin.so -plugin-opt=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/dcs-tmp.u5604126/cclavCgP.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lquadmath -plugin-opt=-pass-through=-lm -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_9dfdc /lib/../lib64/crt1.o /lib/../lib64/crti.o /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtbegin.o -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0 -L/local/java/gcc-13.3.0/bin/../lib/gcc -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../.. -v CMakeFiles/cmTC_9dfdc.dir/CMakeFortranCompilerABI.F90.o -lgfortran -lm -lgcc_s -lgcc --as-needed -lquadmath --no-as-needed -lm -lc -lgcc_s -lgcc /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtend.o /lib/../lib64/crtn.o
+        collect2 version 13.3.0
+        /usr/bin/ld -plugin /local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/liblto_plugin.so -plugin-opt=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/dcs-tmp.u5604126/cclavCgP.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lquadmath -plugin-opt=-pass-through=-lm -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_9dfdc /lib/../lib64/crt1.o /lib/../lib64/crti.o /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtbegin.o -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0 -L/local/java/gcc-13.3.0/bin/../lib/gcc -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../.. -v CMakeFiles/cmTC_9dfdc.dir/CMakeFortranCompilerABI.F90.o -lgfortran -lm -lgcc_s -lgcc --as-needed -lquadmath --no-as-needed -lm -lc -lgcc_s -lgcc /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtend.o /lib/../lib64/crtn.o
+        GNU ld version 2.35.2-72.el9
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_9dfdc' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_9dfdc.'
+        /local/java/gcc-13.3.0/bin/gfortran  -v -Wl,-v CMakeFiles/cmTC_9dfdc.dir/CMakeFortranCompilerABI.F90.o -o cmTC_9dfdc
+        gmake[1]: Leaving directory '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-b06d09'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:182 (message)"
+      - "/usr/share/cmake/Modules/CMakeTestFortranCompiler.cmake:20 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:4 (project)"
+    message: |
+      Parsed Fortran implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/finclude]
+          add: [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/include]
+          add: [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed]
+          add: [/usr/local/include]
+          add: [/local/java/gcc-13.3.0/bin/../lib/gcc/../../include]
+          add: [/usr/include]
+        end of search list found
+        collapse include dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/finclude] ==> [/local/java/gcc-13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/finclude]
+        collapse include dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/include] ==> [/local/java/gcc-13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include]
+        collapse include dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed] ==> [/local/java/gcc-13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed]
+        collapse include dir [/usr/local/include] ==> [/usr/local/include]
+        collapse include dir [/local/java/gcc-13.3.0/bin/../lib/gcc/../../include] ==> [/local/java/gcc-13.3.0/include]
+        collapse include dir [/usr/include] ==> [/usr/include]
+        implicit include dirs: [/local/java/gcc-13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/finclude;/local/java/gcc-13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include;/local/java/gcc-13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed;/usr/local/include;/local/java/gcc-13.3.0/include;/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:218 (message)"
+      - "/usr/share/cmake/Modules/CMakeTestFortranCompiler.cmake:20 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:4 (project)"
+    message: |
+      Parsed Fortran implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(\\.[a-z]+)?))("|,| |$)]
+        ignore line: [Change Dir: '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-b06d09']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_9dfdc/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_9dfdc.dir/build.make CMakeFiles/cmTC_9dfdc.dir/build]
+        ignore line: [gmake[1]: Entering directory '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-b06d09']
+        ignore line: [Building Fortran object CMakeFiles/cmTC_9dfdc.dir/CMakeFortranCompilerABI.F90.o]
+        ignore line: [/local/java/gcc-13.3.0/bin/gfortran   -v -c /usr/share/cmake/Modules/CMakeFortranCompilerABI.F90 -o CMakeFiles/cmTC_9dfdc.dir/CMakeFortranCompilerABI.F90.o]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/local/java/gcc-13.3.0/bin/gfortran]
+        ignore line: [Target: x86_64-pc-linux-gnu]
+        ignore line: [Configured with: ./configure --prefix /tmp/dcs-tmp.xw/gcc13.3.0 --disable-multilib]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 13.3.0 (GCC) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-c' '-o' 'CMakeFiles/cmTC_9dfdc.dir/CMakeFortranCompilerABI.F90.o' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_9dfdc.dir/']
+        ignore line: [ /local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/f951 /usr/share/cmake/Modules/CMakeFortranCompilerABI.F90 -cpp=/tmp/dcs-tmp.u5604126/cc1LSuX0.f90 -quiet -v -iprefix /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/ /usr/share/cmake/Modules/CMakeFortranCompilerABI.F90 -quiet -dumpdir CMakeFiles/cmTC_9dfdc.dir/ -dumpbase CMakeFortranCompilerABI.F90.F90 -dumpbase-ext .F90 -mtune=generic -march=x86-64 -version -fintrinsic-modules-path /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/finclude -fpre-include=/usr/include/finclude/math-vector-fortran.h -o /tmp/dcs-tmp.u5604126/ccqKoIZD.s]
+        ignore line: [GNU Fortran (GCC) version 13.3.0 (x86_64-pc-linux-gnu)]
+        ignore line: [	compiled by GNU C version 13.3.0  GMP version 6.2.0  MPFR version 4.1.0-p9  MPC version 1.2.1  isl version none]
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../x86_64-pc-linux-gnu/include"]
+        ignore line: [ignoring duplicate directory "/local/java/gcc-13.3.0/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/13.3.0/include"]
+        ignore line: [ignoring duplicate directory "/local/java/gcc-13.3.0/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/local/java/gcc-13.3.0/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../x86_64-pc-linux-gnu/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/finclude]
+        ignore line: [ /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/include]
+        ignore line: [ /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /local/java/gcc-13.3.0/bin/../lib/gcc/../../include]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-c' '-o' 'CMakeFiles/cmTC_9dfdc.dir/CMakeFortranCompilerABI.F90.o' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_9dfdc.dir/']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_9dfdc.dir/CMakeFortranCompilerABI.F90.o /tmp/dcs-tmp.u5604126/ccqKoIZD.s]
+        ignore line: [GNU assembler version 2.35.2 (x86_64-redhat-linux) using BFD version version 2.35.2-72.el9]
+        ignore line: [COMPILER_PATH=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/local/java/gcc-13.3.0/bin/../libexec/gcc/]
+        ignore line: [LIBRARY_PATH=/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/local/java/gcc-13.3.0/bin/../lib/gcc/:/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-c' '-o' 'CMakeFiles/cmTC_9dfdc.dir/CMakeFortranCompilerABI.F90.o' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_9dfdc.dir/CMakeFortranCompilerABI.F90.']
+        ignore line: [Linking Fortran executable cmTC_9dfdc]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_9dfdc.dir/link.txt --verbose=1]
+        ignore line: [Driving: /local/java/gcc-13.3.0/bin/gfortran -v -Wl -v CMakeFiles/cmTC_9dfdc.dir/CMakeFortranCompilerABI.F90.o -o cmTC_9dfdc -l gfortran -l m -shared-libgcc]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/local/java/gcc-13.3.0/bin/gfortran]
+        ignore line: [COLLECT_LTO_WRAPPER=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper]
+        ignore line: [Target: x86_64-pc-linux-gnu]
+        ignore line: [Configured with: ./configure --prefix /tmp/dcs-tmp.xw/gcc13.3.0 --disable-multilib]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 13.3.0 (GCC) ]
+        ignore line: [Reading specs from /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/libgfortran.spec]
+        ignore line: [rename spec lib to liborig]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_9dfdc' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_9dfdc-']
+        ignore line: [COMPILER_PATH=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/local/java/gcc-13.3.0/bin/../libexec/gcc/]
+        ignore line: [LIBRARY_PATH=/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/local/java/gcc-13.3.0/bin/../lib/gcc/:/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_9dfdc' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_9dfdc.']
+        link line: [ /local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/collect2 -plugin /local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/liblto_plugin.so -plugin-opt=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/dcs-tmp.u5604126/cclavCgP.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lquadmath -plugin-opt=-pass-through=-lm -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_9dfdc /lib/../lib64/crt1.o /lib/../lib64/crti.o /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtbegin.o -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0 -L/local/java/gcc-13.3.0/bin/../lib/gcc -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../.. -v CMakeFiles/cmTC_9dfdc.dir/CMakeFortranCompilerABI.F90.o -lgfortran -lm -lgcc_s -lgcc --as-needed -lquadmath --no-as-needed -lm -lc -lgcc_s -lgcc /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtend.o /lib/../lib64/crtn.o]
+          arg [/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/dcs-tmp.u5604126/cclavCgP.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lquadmath] ==> ignore
+          arg [-plugin-opt=-pass-through=-lm] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_9dfdc] ==> ignore
+          arg [/lib/../lib64/crt1.o] ==> obj [/lib/../lib64/crt1.o]
+          arg [/lib/../lib64/crti.o] ==> obj [/lib/../lib64/crti.o]
+          arg [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtbegin.o] ==> obj [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtbegin.o]
+          arg [-L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0] ==> dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0]
+          arg [-L/local/java/gcc-13.3.0/bin/../lib/gcc] ==> dir [/local/java/gcc-13.3.0/bin/../lib/gcc]
+          arg [-L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64] ==> dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64]
+          arg [-L/lib/../lib64] ==> dir [/lib/../lib64]
+          arg [-L/usr/lib/../lib64] ==> dir [/usr/lib/../lib64]
+          arg [-L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../..] ==> dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../..]
+          arg [-v] ==> ignore
+          arg [CMakeFiles/cmTC_9dfdc.dir/CMakeFortranCompilerABI.F90.o] ==> ignore
+          arg [-lgfortran] ==> lib [gfortran]
+          arg [-lm] ==> lib [m]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [--as-needed] ==> ignore
+          arg [-lquadmath] ==> lib [quadmath]
+          arg [--no-as-needed] ==> ignore
+          arg [-lm] ==> lib [m]
+          arg [-lc] ==> lib [c]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtend.o] ==> obj [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtend.o]
+          arg [/lib/../lib64/crtn.o] ==> obj [/lib/../lib64/crtn.o]
+        ignore line: [collect2 version 13.3.0]
+        ignore line: [/usr/bin/ld -plugin /local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/liblto_plugin.so -plugin-opt=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/dcs-tmp.u5604126/cclavCgP.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lquadmath -plugin-opt=-pass-through=-lm -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_9dfdc /lib/../lib64/crt1.o /lib/../lib64/crti.o /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtbegin.o -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0 -L/local/java/gcc-13.3.0/bin/../lib/gcc -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../.. -v CMakeFiles/cmTC_9dfdc.dir/CMakeFortranCompilerABI.F90.o -lgfortran -lm -lgcc_s -lgcc --as-needed -lquadmath --no-as-needed -lm -lc -lgcc_s -lgcc /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtend.o /lib/../lib64/crtn.o]
+        linker tool for 'Fortran': /usr/bin/ld
+        collapse obj [/lib/../lib64/crt1.o] ==> [/lib64/crt1.o]
+        collapse obj [/lib/../lib64/crti.o] ==> [/lib64/crti.o]
+        collapse obj [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtbegin.o] ==> [/local/java/gcc-13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtbegin.o]
+        collapse obj [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtend.o] ==> [/local/java/gcc-13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtend.o]
+        collapse obj [/lib/../lib64/crtn.o] ==> [/lib64/crtn.o]
+        collapse library dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0] ==> [/local/java/gcc-13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0]
+        collapse library dir [/local/java/gcc-13.3.0/bin/../lib/gcc] ==> [/local/java/gcc-13.3.0/lib/gcc]
+        collapse library dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64] ==> [/local/java/gcc-13.3.0/lib64]
+        collapse library dir [/lib/../lib64] ==> [/lib64]
+        collapse library dir [/usr/lib/../lib64] ==> [/usr/lib64]
+        collapse library dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../..] ==> [/local/java/gcc-13.3.0/lib]
+        implicit libs: [gfortran;m;gcc_s;gcc;quadmath;m;c;gcc_s;gcc]
+        implicit objs: [/lib64/crt1.o;/lib64/crti.o;/local/java/gcc-13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtbegin.o;/local/java/gcc-13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtend.o;/lib64/crtn.o]
+        implicit dirs: [/local/java/gcc-13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0;/local/java/gcc-13.3.0/lib/gcc;/local/java/gcc-13.3.0/lib64;/lib64;/usr/lib64;/local/java/gcc-13.3.0/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CMakeDetermineLinkerId.cmake:40 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:255 (cmake_determine_linker_id)"
+      - "/usr/share/cmake/Modules/CMakeTestFortranCompiler.cmake:20 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:4 (project)"
+    message: |
+      Running the Fortran compiler's linker: "/usr/bin/ld" "-v"
+      GNU ld version 2.35.2-72.el9
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/FindMPI.cmake:1283 (try_compile)"
+      - "/usr/share/cmake/Modules/FindMPI.cmake:1327 (_MPI_try_staged_settings)"
+      - "/usr/share/cmake/Modules/FindMPI.cmake:1650 (_MPI_check_lang_works)"
+      - "CMakeLists.txt:166 (find_package)"
+    description: "The MPI test test_mpi for C in mode normal"
+    directories:
+      source: "/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-zIn369"
+      binary: "/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-zIn369"
+    cmakeVariables:
+      CMAKE_C_FLAGS: " -O3 -std=c99 -fPIC -Wall -ffloat-store -g -ftree-vectorize -fopenmp"
+      CMAKE_C_FLAGS_DEBUG: "-g -O0 -std=c99 -fPIC -Wall -ffloat-store -g -fopenmp"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/dcs/24/u5604126/OPS/OPS-Particles/cmake"
+    buildResult:
+      variable: "MPI_RESULT_C_test_mpi_normal"
+      cached: true
+      stdout: |
+        Change Dir: '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-zIn369'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_a7cca/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_a7cca.dir/build.make CMakeFiles/cmTC_a7cca.dir/build
+        gmake[1]: Entering directory '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-zIn369'
+        Building C object CMakeFiles/cmTC_a7cca.dir/test_mpi.c.o
+        /local/java/gcc-13.3.0/bin/gcc   -O3 -std=c99 -fPIC -Wall -ffloat-store -g -ftree-vectorize -fopenmp  -std=gnu99 -o CMakeFiles/cmTC_a7cca.dir/test_mpi.c.o -c /dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-zIn369/test_mpi.c
+        /dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-zIn369/test_mpi.c:1:10: fatal error: mpi.h: No such file or directory
+            1 | #include <mpi.h>
+              |          ^~~~~~~
+        compilation terminated.
+        gmake[1]: *** [CMakeFiles/cmTC_a7cca.dir/build.make:81: CMakeFiles/cmTC_a7cca.dir/test_mpi.c.o] Error 1
+        gmake[1]: Leaving directory '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-zIn369'
+        gmake: *** [Makefile:134: cmTC_a7cca/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/FindMPI.cmake:1283 (try_compile)"
+      - "/usr/share/cmake/Modules/FindMPI.cmake:1327 (_MPI_try_staged_settings)"
+      - "/usr/share/cmake/Modules/FindMPI.cmake:1650 (_MPI_check_lang_works)"
+      - "CMakeLists.txt:166 (find_package)"
+    description: "The MPI test test_mpi for CXX in mode normal"
+    directories:
+      source: "/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-2Uf0ij"
+      binary: "/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-2Uf0ij"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -O3 -fPIC -Wall -ffloat-store -g -std=c++11 -fopenmp"
+      CMAKE_CXX_FLAGS_DEBUG: "-g -O0 -fPIC -Wall -ffloat-store -g -std=c++11"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/dcs/24/u5604126/OPS/OPS-Particles/cmake"
+    buildResult:
+      variable: "MPI_RESULT_CXX_test_mpi_normal"
+      cached: true
+      stdout: |
+        Change Dir: '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-2Uf0ij'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_57efc/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_57efc.dir/build.make CMakeFiles/cmTC_57efc.dir/build
+        gmake[1]: Entering directory '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-2Uf0ij'
+        Building CXX object CMakeFiles/cmTC_57efc.dir/test_mpi.cpp.o
+        /local/java/gcc-13.3.0/bin/g++   -O3 -fPIC -Wall -ffloat-store -g -std=c++11 -fopenmp  -std=gnu++11 -o CMakeFiles/cmTC_57efc.dir/test_mpi.cpp.o -c /dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-2Uf0ij/test_mpi.cpp
+        /dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-2Uf0ij/test_mpi.cpp:1:10: fatal error: mpi.h: No such file or directory
+            1 | #include <mpi.h>
+              |          ^~~~~~~
+        compilation terminated.
+        gmake[1]: *** [CMakeFiles/cmTC_57efc.dir/build.make:81: CMakeFiles/cmTC_57efc.dir/test_mpi.cpp.o] Error 1
+        gmake[1]: Leaving directory '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-2Uf0ij'
+        gmake: *** [Makefile:134: cmTC_57efc/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/FindMPI.cmake:1283 (try_compile)"
+      - "/usr/share/cmake/Modules/FindMPI.cmake:1302 (_MPI_try_staged_settings)"
+      - "/usr/share/cmake/Modules/FindMPI.cmake:1650 (_MPI_check_lang_works)"
+      - "CMakeLists.txt:166 (find_package)"
+    description: "The MPI test test_mpi for Fortran in mode F77_HEADER"
+    directories:
+      source: "/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-9bjHl0"
+      binary: "/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-9bjHl0"
+    cmakeVariables:
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_Fortran_FLAGS: ""
+      CMAKE_Fortran_FLAGS_DEBUG: "-g"
+      CMAKE_MODULE_PATH: "/dcs/24/u5604126/OPS/OPS-Particles/cmake"
+    buildResult:
+      variable: "MPI_RESULT_Fortran_test_mpi_F77_HEADER"
+      cached: true
+      stdout: |
+        Change Dir: '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-9bjHl0'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_458cb/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_458cb.dir/build.make CMakeFiles/cmTC_458cb.dir/build
+        gmake[1]: Entering directory '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-9bjHl0'
+        Building Fortran object CMakeFiles/cmTC_458cb.dir/test_mpi.f90.o
+        /local/java/gcc-13.3.0/bin/gfortran    -c /dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-9bjHl0/test_mpi.f90 -o CMakeFiles/cmTC_458cb.dir/test_mpi.f90.o
+        /dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-9bjHl0/test_mpi.f90:3:0:
+        
+            3 |       include 'mpif.h'
+              | 
+        Fatal Error: Cannot open included file ‘mpif.h’
+        compilation terminated.
+        gmake[1]: *** [CMakeFiles/cmTC_458cb.dir/build.make:81: CMakeFiles/cmTC_458cb.dir/test_mpi.f90.o] Error 1
+        gmake[1]: Leaving directory '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-9bjHl0'
+        gmake: *** [Makefile:134: cmTC_458cb/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/FindMPI.cmake:1283 (try_compile)"
+      - "/usr/share/cmake/Modules/FindMPI.cmake:1303 (_MPI_try_staged_settings)"
+      - "/usr/share/cmake/Modules/FindMPI.cmake:1650 (_MPI_check_lang_works)"
+      - "CMakeLists.txt:166 (find_package)"
+    description: "The MPI test test_mpi for Fortran in mode F90_MODULE"
+    directories:
+      source: "/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-o3Vye4"
+      binary: "/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-o3Vye4"
+    cmakeVariables:
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_Fortran_FLAGS: ""
+      CMAKE_Fortran_FLAGS_DEBUG: "-g"
+      CMAKE_MODULE_PATH: "/dcs/24/u5604126/OPS/OPS-Particles/cmake"
+    buildResult:
+      variable: "MPI_RESULT_Fortran_test_mpi_F90_MODULE"
+      cached: true
+      stdout: |
+        Change Dir: '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-o3Vye4'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_6c64e/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_6c64e.dir/build.make CMakeFiles/cmTC_6c64e.dir/build
+        gmake[1]: Entering directory '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-o3Vye4'
+        Building Fortran object CMakeFiles/cmTC_6c64e.dir/test_mpi.f90.o
+        /local/java/gcc-13.3.0/bin/gfortran    -c /dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-o3Vye4/test_mpi.f90 -o CMakeFiles/cmTC_6c64e.dir/test_mpi.f90.o
+        /dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-o3Vye4/test_mpi.f90:2:11:
+        
+            2 |       use mpi
+              |           1
+        Fatal Error: Cannot open module file ‘mpi.mod’ for reading at (1): No such file or directory
+        compilation terminated.
+        gmake[1]: *** [CMakeFiles/cmTC_6c64e.dir/build.make:81: CMakeFiles/cmTC_6c64e.dir/test_mpi.f90.o] Error 1
+        gmake[1]: Leaving directory '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-o3Vye4'
+        gmake: *** [Makefile:134: cmTC_6c64e/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/FindMPI.cmake:1283 (try_compile)"
+      - "/usr/share/cmake/Modules/FindMPI.cmake:1304 (_MPI_try_staged_settings)"
+      - "/usr/share/cmake/Modules/FindMPI.cmake:1650 (_MPI_check_lang_works)"
+      - "CMakeLists.txt:166 (find_package)"
+    description: "The MPI test test_mpi for Fortran in mode F08_MODULE"
+    directories:
+      source: "/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-Vq23Xa"
+      binary: "/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-Vq23Xa"
+    cmakeVariables:
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_Fortran_FLAGS: ""
+      CMAKE_Fortran_FLAGS_DEBUG: "-g"
+      CMAKE_MODULE_PATH: "/dcs/24/u5604126/OPS/OPS-Particles/cmake"
+    buildResult:
+      variable: "MPI_RESULT_Fortran_test_mpi_F08_MODULE"
+      cached: true
+      stdout: |
+        Change Dir: '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-Vq23Xa'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_f29b7/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_f29b7.dir/build.make CMakeFiles/cmTC_f29b7.dir/build
+        gmake[1]: Entering directory '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-Vq23Xa'
+        Building Fortran object CMakeFiles/cmTC_f29b7.dir/test_mpi.f90.o
+        /local/java/gcc-13.3.0/bin/gfortran    -c /dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-Vq23Xa/test_mpi.f90 -o CMakeFiles/cmTC_f29b7.dir/test_mpi.f90.o
+        /dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-Vq23Xa/test_mpi.f90:2:11:
+        
+            2 |       use mpi_f08
+              |           1
+        Fatal Error: Cannot open module file ‘mpi_f08.mod’ for reading at (1): No such file or directory
+        compilation terminated.
+        gmake[1]: *** [CMakeFiles/cmTC_f29b7.dir/build.make:81: CMakeFiles/cmTC_f29b7.dir/test_mpi.f90.o] Error 1
+        gmake[1]: Leaving directory '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-Vq23Xa'
+        gmake: *** [Makefile:134: cmTC_f29b7/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/FindMPI.cmake:1283 (try_compile)"
+      - "/usr/share/cmake/Modules/FindMPI.cmake:1320 (_MPI_try_staged_settings)"
+      - "/usr/share/cmake/Modules/FindMPI.cmake:1650 (_MPI_check_lang_works)"
+      - "CMakeLists.txt:166 (find_package)"
+    description: "The MPI test test_mpi for Fortran in mode F77_HEADER_NOKIND"
+    directories:
+      source: "/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-eK3hze"
+      binary: "/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-eK3hze"
+    cmakeVariables:
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_Fortran_FLAGS: ""
+      CMAKE_Fortran_FLAGS_DEBUG: "-g"
+      CMAKE_MODULE_PATH: "/dcs/24/u5604126/OPS/OPS-Particles/cmake"
+    buildResult:
+      variable: "MPI_RESULT_Fortran_test_mpi_F77_HEADER_NOKIND"
+      cached: true
+      stdout: |
+        Change Dir: '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-eK3hze'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_304bc/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_304bc.dir/build.make CMakeFiles/cmTC_304bc.dir/build
+        gmake[1]: Entering directory '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-eK3hze'
+        Building Fortran object CMakeFiles/cmTC_304bc.dir/test_mpi.f90.o
+        /local/java/gcc-13.3.0/bin/gfortran    -c /dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-eK3hze/test_mpi.f90 -o CMakeFiles/cmTC_304bc.dir/test_mpi.f90.o
+        /dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-eK3hze/test_mpi.f90:3:0:
+        
+            3 |       include 'mpif.h'
+              | 
+        Fatal Error: Cannot open included file ‘mpif.h’
+        compilation terminated.
+        gmake[1]: *** [CMakeFiles/cmTC_304bc.dir/build.make:81: CMakeFiles/cmTC_304bc.dir/test_mpi.f90.o] Error 1
+        gmake[1]: Leaving directory '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-eK3hze'
+        gmake: *** [Makefile:134: cmTC_304bc/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/FindHDF5.cmake:241 (try_compile)"
+      - "/usr/share/cmake/Modules/FindHDF5.cmake:611 (_HDF5_test_regular_compiler_C)"
+      - "CMakeLists.txt:167 (find_package)"
+    directories:
+      source: "/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-55busK"
+      binary: "/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-55busK"
+    cmakeVariables:
+      CMAKE_C_FLAGS: " -O3 -std=c99 -fPIC -Wall -ffloat-store -g -ftree-vectorize -fopenmp"
+      CMAKE_C_FLAGS_DEBUG: "-g -O0 -std=c99 -fPIC -Wall -ffloat-store -g -fopenmp"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/dcs/24/u5604126/OPS/OPS-Particles/cmake"
+    buildResult:
+      variable: "HDF5_C_COMPILER_NO_INTERROGATE"
+      cached: true
+      stdout: |
+        Change Dir: '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-55busK'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_94b95/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_94b95.dir/build.make CMakeFiles/cmTC_94b95.dir/build
+        gmake[1]: Entering directory '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-55busK'
+        Building C object CMakeFiles/cmTC_94b95.dir/cmake_hdf5_test.c.o
+        /local/java/gcc-13.3.0/bin/gcc   -O3 -std=c99 -fPIC -Wall -ffloat-store -g -ftree-vectorize -fopenmp  -std=gnu99 -o CMakeFiles/cmTC_94b95.dir/cmake_hdf5_test.c.o -c /dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/hdf5/cmake_hdf5_test.c
+        /dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/hdf5/cmake_hdf5_test.c: In function ‘main’:
+        /dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/hdf5/cmake_hdf5_test.c:12:9: warning: variable ‘fid’ set but not used [-Wunused-but-set-variable]
+           12 |   hid_t fid;
+              |         ^~~
+        Linking C executable cmTC_94b95
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_94b95.dir/link.txt --verbose=1
+        /usr/bin/ld: CMakeFiles/cmTC_94b95.dir/cmake_hdf5_test.c.o: in function `main':
+        /dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/hdf5/cmake_hdf5_test.c:13: undefined reference to `H5check_version'
+        /usr/bin/ld: /dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/hdf5/cmake_hdf5_test.c:13: undefined reference to `H5open'
+        /usr/bin/ld: /dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/hdf5/cmake_hdf5_test.c:13: undefined reference to `H5Fcreate'
+        collect2: error: ld returned 1 exit status
+        /local/java/gcc-13.3.0/bin/gcc  -O3 -std=c99 -fPIC -Wall -ffloat-store -g -ftree-vectorize -fopenmp  CMakeFiles/cmTC_94b95.dir/cmake_hdf5_test.c.o -o cmTC_94b95
+        gmake[1]: *** [CMakeFiles/cmTC_94b95.dir/build.make:102: cmTC_94b95] Error 1
+        gmake[1]: Leaving directory '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-55busK'
+        gmake: *** [Makefile:134: cmTC_94b95/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/FindOpenMP.cmake:252 (try_compile)"
+      - "/usr/share/cmake/Modules/FindOpenMP.cmake:522 (_OPENMP_GET_FLAGS)"
+      - "CMakeLists.txt:169 (find_package)"
+    description: "Detecting C OpenMP compiler info"
+    directories:
+      source: "/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-l7zYrX"
+      binary: "/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-l7zYrX"
+    cmakeVariables:
+      CMAKE_C_FLAGS: " -O3 -std=c99 -fPIC -Wall -ffloat-store -g -ftree-vectorize -fopenmp"
+      CMAKE_C_FLAGS_DEBUG: "-g -O0 -std=c99 -fPIC -Wall -ffloat-store -g -fopenmp"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/dcs/24/u5604126/OPS/OPS-Particles/cmake"
+    buildResult:
+      variable: "OpenMP_COMPILE_RESULT_C_fopenmp"
+      cached: true
+      stdout: |
+        Change Dir: '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-l7zYrX'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_726e4/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_726e4.dir/build.make CMakeFiles/cmTC_726e4.dir/build
+        gmake[1]: Entering directory '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-l7zYrX'
+        Building C object CMakeFiles/cmTC_726e4.dir/OpenMPTryFlag.c.o
+        /local/java/gcc-13.3.0/bin/gcc   -O3 -std=c99 -fPIC -Wall -ffloat-store -g -ftree-vectorize -fopenmp -fopenmp -std=gnu99 -o CMakeFiles/cmTC_726e4.dir/OpenMPTryFlag.c.o -c /dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-l7zYrX/OpenMPTryFlag.c
+        Linking C executable cmTC_726e4
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_726e4.dir/link.txt --verbose=1
+        Using built-in specs.
+        COLLECT_GCC=/local/java/gcc-13.3.0/bin/gcc
+        COLLECT_LTO_WRAPPER=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper
+        Target: x86_64-pc-linux-gnu
+        Configured with: ./configure --prefix /tmp/dcs-tmp.xw/gcc13.3.0 --disable-multilib
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 13.3.0 (GCC) 
+        COMPILER_PATH=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/local/java/gcc-13.3.0/bin/../libexec/gcc/
+        LIBRARY_PATH=/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/local/java/gcc-13.3.0/bin/../lib/gcc/:/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../:/lib/:/usr/lib/
+        Reading specs from /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/libgomp.spec
+        COLLECT_GCC_OPTIONS='-O3' '-std=c99' '-fPIC' '-Wall' '-ffloat-store' '-g' '-ftree-vectorize' '-fopenmp' '-v' '-o' 'cmTC_726e4' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'cmTC_726e4.'
+         /local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/collect2 -plugin /local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/liblto_plugin.so -plugin-opt=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/dcs-tmp.u5604126/ccAddhH9.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_726e4 /lib/../lib64/crt1.o /lib/../lib64/crti.o /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtbegin.o -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0 -L/local/java/gcc-13.3.0/bin/../lib/gcc -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../.. CMakeFiles/cmTC_726e4.dir/OpenMPTryFlag.c.o -lgomp -lgcc --push-state --as-needed -lgcc_s --pop-state -lpthread -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtend.o /lib/../lib64/crtn.o
+        COLLECT_GCC_OPTIONS='-O3' '-std=c99' '-fPIC' '-Wall' '-ffloat-store' '-g' '-ftree-vectorize' '-fopenmp' '-v' '-o' 'cmTC_726e4' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'cmTC_726e4.'
+        /local/java/gcc-13.3.0/bin/gcc  -O3 -std=c99 -fPIC -Wall -ffloat-store -g -ftree-vectorize -fopenmp -fopenmp -v CMakeFiles/cmTC_726e4.dir/OpenMPTryFlag.c.o -o cmTC_726e4
+        gmake[1]: Leaving directory '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-l7zYrX'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/FindOpenMP.cmake:296 (message)"
+      - "/usr/share/cmake/Modules/FindOpenMP.cmake:522 (_OPENMP_GET_FLAGS)"
+      - "CMakeLists.txt:169 (find_package)"
+    message: |
+      Parsed C OpenMP implicit link information from above output:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        ignore line: [Change Dir: '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-l7zYrX']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_726e4/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_726e4.dir/build.make CMakeFiles/cmTC_726e4.dir/build]
+        ignore line: [gmake[1]: Entering directory '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-l7zYrX']
+        ignore line: [Building C object CMakeFiles/cmTC_726e4.dir/OpenMPTryFlag.c.o]
+        ignore line: [/local/java/gcc-13.3.0/bin/gcc   -O3 -std=c99 -fPIC -Wall -ffloat-store -g -ftree-vectorize -fopenmp -fopenmp -std=gnu99 -o CMakeFiles/cmTC_726e4.dir/OpenMPTryFlag.c.o -c /dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-l7zYrX/OpenMPTryFlag.c]
+        ignore line: [Linking C executable cmTC_726e4]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_726e4.dir/link.txt --verbose=1]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/local/java/gcc-13.3.0/bin/gcc]
+        ignore line: [COLLECT_LTO_WRAPPER=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper]
+        ignore line: [Target: x86_64-pc-linux-gnu]
+        ignore line: [Configured with: ./configure --prefix /tmp/dcs-tmp.xw/gcc13.3.0 --disable-multilib]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 13.3.0 (GCC) ]
+        ignore line: [COMPILER_PATH=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/local/java/gcc-13.3.0/bin/../libexec/gcc/]
+        ignore line: [LIBRARY_PATH=/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/local/java/gcc-13.3.0/bin/../lib/gcc/:/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../:/lib/:/usr/lib/]
+        ignore line: [Reading specs from /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/libgomp.spec]
+        ignore line: [COLLECT_GCC_OPTIONS='-O3' '-std=c99' '-fPIC' '-Wall' '-ffloat-store' '-g' '-ftree-vectorize' '-fopenmp' '-v' '-o' 'cmTC_726e4' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'cmTC_726e4.']
+        link line: [ /local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/collect2 -plugin /local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/liblto_plugin.so -plugin-opt=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/dcs-tmp.u5604126/ccAddhH9.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_726e4 /lib/../lib64/crt1.o /lib/../lib64/crti.o /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtbegin.o -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0 -L/local/java/gcc-13.3.0/bin/../lib/gcc -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../.. CMakeFiles/cmTC_726e4.dir/OpenMPTryFlag.c.o -lgomp -lgcc --push-state --as-needed -lgcc_s --pop-state -lpthread -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtend.o /lib/../lib64/crtn.o]
+          arg [/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/dcs-tmp.u5604126/ccAddhH9.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lpthread] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_726e4] ==> ignore
+          arg [-L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0] ==> dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0]
+          arg [-L/local/java/gcc-13.3.0/bin/../lib/gcc] ==> dir [/local/java/gcc-13.3.0/bin/../lib/gcc]
+          arg [-L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64] ==> dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64]
+          arg [-L/lib/../lib64] ==> dir [/lib/../lib64]
+          arg [-L/usr/lib/../lib64] ==> dir [/usr/lib/../lib64]
+          arg [-L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../..] ==> dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../..]
+          arg [CMakeFiles/cmTC_726e4.dir/OpenMPTryFlag.c.o] ==> ignore
+          arg [-lgomp] ==> lib [gomp]
+          arg [-lgcc] ==> lib [gcc]
+          arg [--push-state] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [--pop-state] ==> ignore
+          arg [-lpthread] ==> lib [pthread]
+          arg [-lc] ==> lib [c]
+          arg [-lgcc] ==> lib [gcc]
+          arg [--push-state] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [--pop-state] ==> ignore
+        collapse library dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0] ==> [/local/java/gcc-13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0]
+        collapse library dir [/local/java/gcc-13.3.0/bin/../lib/gcc] ==> [/local/java/gcc-13.3.0/lib/gcc]
+        collapse library dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64] ==> [/local/java/gcc-13.3.0/lib64]
+        collapse library dir [/lib/../lib64] ==> [/lib64]
+        collapse library dir [/usr/lib/../lib64] ==> [/usr/lib64]
+        collapse library dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../..] ==> [/local/java/gcc-13.3.0/lib]
+        implicit libs: [gomp;gcc;gcc_s;pthread;c;gcc;gcc_s]
+        implicit objs: []
+        implicit dirs: [/local/java/gcc-13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0;/local/java/gcc-13.3.0/lib/gcc;/local/java/gcc-13.3.0/lib64;/lib64;/usr/lib64;/local/java/gcc-13.3.0/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/FindOpenMP.cmake:252 (try_compile)"
+      - "/usr/share/cmake/Modules/FindOpenMP.cmake:522 (_OPENMP_GET_FLAGS)"
+      - "CMakeLists.txt:169 (find_package)"
+    description: "Detecting CXX OpenMP compiler info"
+    directories:
+      source: "/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-RBe4oy"
+      binary: "/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-RBe4oy"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -O3 -fPIC -Wall -ffloat-store -g -std=c++11 -fopenmp"
+      CMAKE_CXX_FLAGS_DEBUG: "-g -O0 -fPIC -Wall -ffloat-store -g -std=c++11"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/dcs/24/u5604126/OPS/OPS-Particles/cmake"
+    buildResult:
+      variable: "OpenMP_COMPILE_RESULT_CXX_fopenmp"
+      cached: true
+      stdout: |
+        Change Dir: '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-RBe4oy'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_67bfc/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_67bfc.dir/build.make CMakeFiles/cmTC_67bfc.dir/build
+        gmake[1]: Entering directory '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-RBe4oy'
+        Building CXX object CMakeFiles/cmTC_67bfc.dir/OpenMPTryFlag.cpp.o
+        /local/java/gcc-13.3.0/bin/g++   -O3 -fPIC -Wall -ffloat-store -g -std=c++11 -fopenmp -fopenmp -std=gnu++11 -o CMakeFiles/cmTC_67bfc.dir/OpenMPTryFlag.cpp.o -c /dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-RBe4oy/OpenMPTryFlag.cpp
+        Linking CXX executable cmTC_67bfc
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_67bfc.dir/link.txt --verbose=1
+        Using built-in specs.
+        COLLECT_GCC=/local/java/gcc-13.3.0/bin/g++
+        COLLECT_LTO_WRAPPER=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper
+        Target: x86_64-pc-linux-gnu
+        Configured with: ./configure --prefix /tmp/dcs-tmp.xw/gcc13.3.0 --disable-multilib
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 13.3.0 (GCC) 
+        COMPILER_PATH=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/local/java/gcc-13.3.0/bin/../libexec/gcc/
+        LIBRARY_PATH=/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/local/java/gcc-13.3.0/bin/../lib/gcc/:/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../:/lib/:/usr/lib/
+        Reading specs from /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/libgomp.spec
+        COLLECT_GCC_OPTIONS='-O3' '-fPIC' '-Wall' '-ffloat-store' '-g' '-std=c++11' '-fopenmp' '-v' '-o' 'cmTC_67bfc' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'cmTC_67bfc.'
+         /local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/collect2 -plugin /local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/liblto_plugin.so -plugin-opt=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/dcs-tmp.u5604126/ccPFnwAW.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_67bfc /lib/../lib64/crt1.o /lib/../lib64/crti.o /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtbegin.o -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0 -L/local/java/gcc-13.3.0/bin/../lib/gcc -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../.. CMakeFiles/cmTC_67bfc.dir/OpenMPTryFlag.cpp.o -lstdc++ -lm -lgomp -lgcc_s -lgcc -lpthread -lc -lgcc_s -lgcc /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtend.o /lib/../lib64/crtn.o
+        COLLECT_GCC_OPTIONS='-O3' '-fPIC' '-Wall' '-ffloat-store' '-g' '-std=c++11' '-fopenmp' '-v' '-o' 'cmTC_67bfc' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'cmTC_67bfc.'
+        /local/java/gcc-13.3.0/bin/g++  -O3 -fPIC -Wall -ffloat-store -g -std=c++11 -fopenmp -fopenmp -v CMakeFiles/cmTC_67bfc.dir/OpenMPTryFlag.cpp.o -o cmTC_67bfc
+        gmake[1]: Leaving directory '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-RBe4oy'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/FindOpenMP.cmake:296 (message)"
+      - "/usr/share/cmake/Modules/FindOpenMP.cmake:522 (_OPENMP_GET_FLAGS)"
+      - "CMakeLists.txt:169 (find_package)"
+    message: |
+      Parsed CXX OpenMP implicit link information from above output:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        ignore line: [Change Dir: '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-RBe4oy']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_67bfc/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_67bfc.dir/build.make CMakeFiles/cmTC_67bfc.dir/build]
+        ignore line: [gmake[1]: Entering directory '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-RBe4oy']
+        ignore line: [Building CXX object CMakeFiles/cmTC_67bfc.dir/OpenMPTryFlag.cpp.o]
+        ignore line: [/local/java/gcc-13.3.0/bin/g++   -O3 -fPIC -Wall -ffloat-store -g -std=c++11 -fopenmp -fopenmp -std=gnu++11 -o CMakeFiles/cmTC_67bfc.dir/OpenMPTryFlag.cpp.o -c /dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-RBe4oy/OpenMPTryFlag.cpp]
+        ignore line: [Linking CXX executable cmTC_67bfc]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_67bfc.dir/link.txt --verbose=1]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/local/java/gcc-13.3.0/bin/g++]
+        ignore line: [COLLECT_LTO_WRAPPER=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper]
+        ignore line: [Target: x86_64-pc-linux-gnu]
+        ignore line: [Configured with: ./configure --prefix /tmp/dcs-tmp.xw/gcc13.3.0 --disable-multilib]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 13.3.0 (GCC) ]
+        ignore line: [COMPILER_PATH=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/local/java/gcc-13.3.0/bin/../libexec/gcc/]
+        ignore line: [LIBRARY_PATH=/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/local/java/gcc-13.3.0/bin/../lib/gcc/:/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../:/lib/:/usr/lib/]
+        ignore line: [Reading specs from /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/libgomp.spec]
+        ignore line: [COLLECT_GCC_OPTIONS='-O3' '-fPIC' '-Wall' '-ffloat-store' '-g' '-std=c++11' '-fopenmp' '-v' '-o' 'cmTC_67bfc' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'cmTC_67bfc.']
+        link line: [ /local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/collect2 -plugin /local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/liblto_plugin.so -plugin-opt=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/dcs-tmp.u5604126/ccPFnwAW.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_67bfc /lib/../lib64/crt1.o /lib/../lib64/crti.o /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtbegin.o -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0 -L/local/java/gcc-13.3.0/bin/../lib/gcc -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../.. CMakeFiles/cmTC_67bfc.dir/OpenMPTryFlag.cpp.o -lstdc++ -lm -lgomp -lgcc_s -lgcc -lpthread -lc -lgcc_s -lgcc /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtend.o /lib/../lib64/crtn.o]
+          arg [/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/dcs-tmp.u5604126/ccPFnwAW.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lpthread] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_67bfc] ==> ignore
+          arg [-L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0] ==> dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0]
+          arg [-L/local/java/gcc-13.3.0/bin/../lib/gcc] ==> dir [/local/java/gcc-13.3.0/bin/../lib/gcc]
+          arg [-L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64] ==> dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64]
+          arg [-L/lib/../lib64] ==> dir [/lib/../lib64]
+          arg [-L/usr/lib/../lib64] ==> dir [/usr/lib/../lib64]
+          arg [-L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../..] ==> dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../..]
+          arg [CMakeFiles/cmTC_67bfc.dir/OpenMPTryFlag.cpp.o] ==> ignore
+          arg [-lstdc++] ==> lib [stdc++]
+          arg [-lm] ==> lib [m]
+          arg [-lgomp] ==> lib [gomp]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lpthread] ==> lib [pthread]
+          arg [-lc] ==> lib [c]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+        collapse library dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0] ==> [/local/java/gcc-13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0]
+        collapse library dir [/local/java/gcc-13.3.0/bin/../lib/gcc] ==> [/local/java/gcc-13.3.0/lib/gcc]
+        collapse library dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64] ==> [/local/java/gcc-13.3.0/lib64]
+        collapse library dir [/lib/../lib64] ==> [/lib64]
+        collapse library dir [/usr/lib/../lib64] ==> [/usr/lib64]
+        collapse library dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../..] ==> [/local/java/gcc-13.3.0/lib]
+        implicit libs: [stdc++;m;gomp;gcc_s;gcc;pthread;c;gcc_s;gcc]
+        implicit objs: []
+        implicit dirs: [/local/java/gcc-13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0;/local/java/gcc-13.3.0/lib/gcc;/local/java/gcc-13.3.0/lib64;/lib64;/usr/lib64;/local/java/gcc-13.3.0/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/FindOpenMP.cmake:252 (try_compile)"
+      - "/usr/share/cmake/Modules/FindOpenMP.cmake:541 (_OPENMP_GET_FLAGS)"
+      - "CMakeLists.txt:169 (find_package)"
+    description: "Detecting Fortran OpenMP compiler info"
+    directories:
+      source: "/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-AMcnq1"
+      binary: "/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-AMcnq1"
+    cmakeVariables:
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_Fortran_FLAGS: ""
+      CMAKE_Fortran_FLAGS_DEBUG: "-g"
+      CMAKE_MODULE_PATH: "/dcs/24/u5604126/OPS/OPS-Particles/cmake"
+    buildResult:
+      variable: "OpenMP_COMPILE_RESULT_FortranHeader_fopenmp"
+      cached: true
+      stdout: |
+        Change Dir: '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-AMcnq1'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_2b6ae/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_2b6ae.dir/build.make CMakeFiles/cmTC_2b6ae.dir/build
+        gmake[1]: Entering directory '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-AMcnq1'
+        Building Fortran object CMakeFiles/cmTC_2b6ae.dir/OpenMPTryFlag.F90.o
+        /local/java/gcc-13.3.0/bin/gfortran   -fopenmp -c /dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-AMcnq1/OpenMPTryFlag.F90 -o CMakeFiles/cmTC_2b6ae.dir/OpenMPTryFlag.F90.o
+        Linking Fortran executable cmTC_2b6ae
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_2b6ae.dir/link.txt --verbose=1
+        Driving: /local/java/gcc-13.3.0/bin/gfortran -v -fopenmp CMakeFiles/cmTC_2b6ae.dir/OpenMPTryFlag.F90.o -o cmTC_2b6ae -l gfortran -l m -shared-libgcc
+        Using built-in specs.
+        COLLECT_GCC=/local/java/gcc-13.3.0/bin/gfortran
+        COLLECT_LTO_WRAPPER=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper
+        Target: x86_64-pc-linux-gnu
+        Configured with: ./configure --prefix /tmp/dcs-tmp.xw/gcc13.3.0 --disable-multilib
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 13.3.0 (GCC) 
+        Reading specs from /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/libgfortran.spec
+        rename spec lib to liborig
+        COLLECT_GCC_OPTIONS='-v' '-fopenmp' '-o' 'cmTC_2b6ae' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'cmTC_2b6ae-'
+        COMPILER_PATH=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/local/java/gcc-13.3.0/bin/../libexec/gcc/
+        LIBRARY_PATH=/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/local/java/gcc-13.3.0/bin/../lib/gcc/:/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../:/lib/:/usr/lib/
+        Reading specs from /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/libgomp.spec
+        COLLECT_GCC_OPTIONS='-v' '-fopenmp' '-o' 'cmTC_2b6ae' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'cmTC_2b6ae.'
+         /local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/collect2 -plugin /local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/liblto_plugin.so -plugin-opt=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/dcs-tmp.u5604126/ccoX515Z.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lquadmath -plugin-opt=-pass-through=-lm -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_2b6ae /lib/../lib64/crt1.o /lib/../lib64/crti.o /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtbegin.o -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0 -L/local/java/gcc-13.3.0/bin/../lib/gcc -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../.. CMakeFiles/cmTC_2b6ae.dir/OpenMPTryFlag.F90.o -lgfortran -lm -lgomp -lgcc_s -lgcc --as-needed -lquadmath --no-as-needed -lm -lpthread -lc -lgcc_s -lgcc /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtend.o /lib/../lib64/crtn.o
+        COLLECT_GCC_OPTIONS='-v' '-fopenmp' '-o' 'cmTC_2b6ae' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'cmTC_2b6ae.'
+        /local/java/gcc-13.3.0/bin/gfortran -v  -fopenmp CMakeFiles/cmTC_2b6ae.dir/OpenMPTryFlag.F90.o -o cmTC_2b6ae
+        gmake[1]: Leaving directory '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-AMcnq1'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/FindOpenMP.cmake:296 (message)"
+      - "/usr/share/cmake/Modules/FindOpenMP.cmake:541 (_OPENMP_GET_FLAGS)"
+      - "CMakeLists.txt:169 (find_package)"
+    message: |
+      Parsed Fortran OpenMP implicit link information from above output:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        ignore line: [Change Dir: '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-AMcnq1']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_2b6ae/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_2b6ae.dir/build.make CMakeFiles/cmTC_2b6ae.dir/build]
+        ignore line: [gmake[1]: Entering directory '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-AMcnq1']
+        ignore line: [Building Fortran object CMakeFiles/cmTC_2b6ae.dir/OpenMPTryFlag.F90.o]
+        ignore line: [/local/java/gcc-13.3.0/bin/gfortran   -fopenmp -c /dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-AMcnq1/OpenMPTryFlag.F90 -o CMakeFiles/cmTC_2b6ae.dir/OpenMPTryFlag.F90.o]
+        ignore line: [Linking Fortran executable cmTC_2b6ae]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_2b6ae.dir/link.txt --verbose=1]
+        ignore line: [Driving: /local/java/gcc-13.3.0/bin/gfortran -v -fopenmp CMakeFiles/cmTC_2b6ae.dir/OpenMPTryFlag.F90.o -o cmTC_2b6ae -l gfortran -l m -shared-libgcc]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/local/java/gcc-13.3.0/bin/gfortran]
+        ignore line: [COLLECT_LTO_WRAPPER=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper]
+        ignore line: [Target: x86_64-pc-linux-gnu]
+        ignore line: [Configured with: ./configure --prefix /tmp/dcs-tmp.xw/gcc13.3.0 --disable-multilib]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 13.3.0 (GCC) ]
+        ignore line: [Reading specs from /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/libgfortran.spec]
+        ignore line: [rename spec lib to liborig]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-fopenmp' '-o' 'cmTC_2b6ae' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'cmTC_2b6ae-']
+        ignore line: [COMPILER_PATH=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/local/java/gcc-13.3.0/bin/../libexec/gcc/]
+        ignore line: [LIBRARY_PATH=/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/local/java/gcc-13.3.0/bin/../lib/gcc/:/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../:/lib/:/usr/lib/]
+        ignore line: [Reading specs from /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/libgomp.spec]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-fopenmp' '-o' 'cmTC_2b6ae' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'cmTC_2b6ae.']
+        link line: [ /local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/collect2 -plugin /local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/liblto_plugin.so -plugin-opt=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/dcs-tmp.u5604126/ccoX515Z.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lquadmath -plugin-opt=-pass-through=-lm -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_2b6ae /lib/../lib64/crt1.o /lib/../lib64/crti.o /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtbegin.o -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0 -L/local/java/gcc-13.3.0/bin/../lib/gcc -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../.. CMakeFiles/cmTC_2b6ae.dir/OpenMPTryFlag.F90.o -lgfortran -lm -lgomp -lgcc_s -lgcc --as-needed -lquadmath --no-as-needed -lm -lpthread -lc -lgcc_s -lgcc /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtend.o /lib/../lib64/crtn.o]
+          arg [/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/dcs-tmp.u5604126/ccoX515Z.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lquadmath] ==> ignore
+          arg [-plugin-opt=-pass-through=-lm] ==> ignore
+          arg [-plugin-opt=-pass-through=-lpthread] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_2b6ae] ==> ignore
+          arg [-L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0] ==> dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0]
+          arg [-L/local/java/gcc-13.3.0/bin/../lib/gcc] ==> dir [/local/java/gcc-13.3.0/bin/../lib/gcc]
+          arg [-L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64] ==> dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64]
+          arg [-L/lib/../lib64] ==> dir [/lib/../lib64]
+          arg [-L/usr/lib/../lib64] ==> dir [/usr/lib/../lib64]
+          arg [-L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../..] ==> dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../..]
+          arg [CMakeFiles/cmTC_2b6ae.dir/OpenMPTryFlag.F90.o] ==> ignore
+          arg [-lgfortran] ==> lib [gfortran]
+          arg [-lm] ==> lib [m]
+          arg [-lgomp] ==> lib [gomp]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [--as-needed] ==> ignore
+          arg [-lquadmath] ==> lib [quadmath]
+          arg [--no-as-needed] ==> ignore
+          arg [-lm] ==> lib [m]
+          arg [-lpthread] ==> lib [pthread]
+          arg [-lc] ==> lib [c]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+        collapse library dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0] ==> [/local/java/gcc-13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0]
+        collapse library dir [/local/java/gcc-13.3.0/bin/../lib/gcc] ==> [/local/java/gcc-13.3.0/lib/gcc]
+        collapse library dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64] ==> [/local/java/gcc-13.3.0/lib64]
+        collapse library dir [/lib/../lib64] ==> [/lib64]
+        collapse library dir [/usr/lib/../lib64] ==> [/usr/lib64]
+        collapse library dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../..] ==> [/local/java/gcc-13.3.0/lib]
+        implicit libs: [gfortran;m;gomp;gcc_s;gcc;quadmath;m;pthread;c;gcc_s;gcc]
+        implicit objs: []
+        implicit dirs: [/local/java/gcc-13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0;/local/java/gcc-13.3.0/lib/gcc;/local/java/gcc-13.3.0/lib64;/lib64;/usr/lib64;/local/java/gcc-13.3.0/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/FindOpenMP.cmake:252 (try_compile)"
+      - "/usr/share/cmake/Modules/FindOpenMP.cmake:561 (_OPENMP_GET_FLAGS)"
+      - "CMakeLists.txt:169 (find_package)"
+    description: "Detecting Fortran OpenMP compiler info"
+    directories:
+      source: "/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-bw5KQW"
+      binary: "/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-bw5KQW"
+    cmakeVariables:
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_Fortran_FLAGS: ""
+      CMAKE_Fortran_FLAGS_DEBUG: "-g"
+      CMAKE_MODULE_PATH: "/dcs/24/u5604126/OPS/OPS-Particles/cmake"
+    buildResult:
+      variable: "OpenMP_COMPILE_RESULT_FortranModule_fopenmp"
+      cached: true
+      stdout: |
+        Change Dir: '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-bw5KQW'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_1a00b/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_1a00b.dir/build.make CMakeFiles/cmTC_1a00b.dir/build
+        gmake[1]: Entering directory '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-bw5KQW'
+        Building Fortran object CMakeFiles/cmTC_1a00b.dir/OpenMPTryFlag.F90.o
+        /local/java/gcc-13.3.0/bin/gfortran   -fopenmp -c /dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-bw5KQW/OpenMPTryFlag.F90 -o CMakeFiles/cmTC_1a00b.dir/OpenMPTryFlag.F90.o
+        Linking Fortran executable cmTC_1a00b
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1a00b.dir/link.txt --verbose=1
+        Driving: /local/java/gcc-13.3.0/bin/gfortran -v -fopenmp CMakeFiles/cmTC_1a00b.dir/OpenMPTryFlag.F90.o -o cmTC_1a00b -l gfortran -l m -shared-libgcc
+        Using built-in specs.
+        COLLECT_GCC=/local/java/gcc-13.3.0/bin/gfortran
+        COLLECT_LTO_WRAPPER=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper
+        Target: x86_64-pc-linux-gnu
+        Configured with: ./configure --prefix /tmp/dcs-tmp.xw/gcc13.3.0 --disable-multilib
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 13.3.0 (GCC) 
+        Reading specs from /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/libgfortran.spec
+        rename spec lib to liborig
+        COLLECT_GCC_OPTIONS='-v' '-fopenmp' '-o' 'cmTC_1a00b' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'cmTC_1a00b-'
+        COMPILER_PATH=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/local/java/gcc-13.3.0/bin/../libexec/gcc/
+        LIBRARY_PATH=/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/local/java/gcc-13.3.0/bin/../lib/gcc/:/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../:/lib/:/usr/lib/
+        Reading specs from /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/libgomp.spec
+        COLLECT_GCC_OPTIONS='-v' '-fopenmp' '-o' 'cmTC_1a00b' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'cmTC_1a00b.'
+         /local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/collect2 -plugin /local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/liblto_plugin.so -plugin-opt=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/dcs-tmp.u5604126/ccA6w40s.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lquadmath -plugin-opt=-pass-through=-lm -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_1a00b /lib/../lib64/crt1.o /lib/../lib64/crti.o /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtbegin.o -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0 -L/local/java/gcc-13.3.0/bin/../lib/gcc -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../.. CMakeFiles/cmTC_1a00b.dir/OpenMPTryFlag.F90.o -lgfortran -lm -lgomp -lgcc_s -lgcc --as-needed -lquadmath --no-as-needed -lm -lpthread -lc -lgcc_s -lgcc /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtend.o /lib/../lib64/crtn.o
+        COLLECT_GCC_OPTIONS='-v' '-fopenmp' '-o' 'cmTC_1a00b' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'cmTC_1a00b.'
+        /local/java/gcc-13.3.0/bin/gfortran -v  -fopenmp CMakeFiles/cmTC_1a00b.dir/OpenMPTryFlag.F90.o -o cmTC_1a00b
+        gmake[1]: Leaving directory '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-bw5KQW'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/FindOpenMP.cmake:296 (message)"
+      - "/usr/share/cmake/Modules/FindOpenMP.cmake:561 (_OPENMP_GET_FLAGS)"
+      - "CMakeLists.txt:169 (find_package)"
+    message: |
+      Parsed Fortran OpenMP implicit link information from above output:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        ignore line: [Change Dir: '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-bw5KQW']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_1a00b/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_1a00b.dir/build.make CMakeFiles/cmTC_1a00b.dir/build]
+        ignore line: [gmake[1]: Entering directory '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-bw5KQW']
+        ignore line: [Building Fortran object CMakeFiles/cmTC_1a00b.dir/OpenMPTryFlag.F90.o]
+        ignore line: [/local/java/gcc-13.3.0/bin/gfortran   -fopenmp -c /dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-bw5KQW/OpenMPTryFlag.F90 -o CMakeFiles/cmTC_1a00b.dir/OpenMPTryFlag.F90.o]
+        ignore line: [Linking Fortran executable cmTC_1a00b]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1a00b.dir/link.txt --verbose=1]
+        ignore line: [Driving: /local/java/gcc-13.3.0/bin/gfortran -v -fopenmp CMakeFiles/cmTC_1a00b.dir/OpenMPTryFlag.F90.o -o cmTC_1a00b -l gfortran -l m -shared-libgcc]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/local/java/gcc-13.3.0/bin/gfortran]
+        ignore line: [COLLECT_LTO_WRAPPER=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper]
+        ignore line: [Target: x86_64-pc-linux-gnu]
+        ignore line: [Configured with: ./configure --prefix /tmp/dcs-tmp.xw/gcc13.3.0 --disable-multilib]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 13.3.0 (GCC) ]
+        ignore line: [Reading specs from /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/libgfortran.spec]
+        ignore line: [rename spec lib to liborig]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-fopenmp' '-o' 'cmTC_1a00b' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'cmTC_1a00b-']
+        ignore line: [COMPILER_PATH=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/local/java/gcc-13.3.0/bin/../libexec/gcc/]
+        ignore line: [LIBRARY_PATH=/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/local/java/gcc-13.3.0/bin/../lib/gcc/:/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../:/lib/:/usr/lib/]
+        ignore line: [Reading specs from /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/libgomp.spec]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-fopenmp' '-o' 'cmTC_1a00b' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'cmTC_1a00b.']
+        link line: [ /local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/collect2 -plugin /local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/liblto_plugin.so -plugin-opt=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/dcs-tmp.u5604126/ccA6w40s.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lquadmath -plugin-opt=-pass-through=-lm -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_1a00b /lib/../lib64/crt1.o /lib/../lib64/crti.o /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtbegin.o -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0 -L/local/java/gcc-13.3.0/bin/../lib/gcc -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../.. CMakeFiles/cmTC_1a00b.dir/OpenMPTryFlag.F90.o -lgfortran -lm -lgomp -lgcc_s -lgcc --as-needed -lquadmath --no-as-needed -lm -lpthread -lc -lgcc_s -lgcc /local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtend.o /lib/../lib64/crtn.o]
+          arg [/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/local/java/gcc-13.3.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/dcs-tmp.u5604126/ccA6w40s.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lquadmath] ==> ignore
+          arg [-plugin-opt=-pass-through=-lm] ==> ignore
+          arg [-plugin-opt=-pass-through=-lpthread] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_1a00b] ==> ignore
+          arg [-L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0] ==> dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0]
+          arg [-L/local/java/gcc-13.3.0/bin/../lib/gcc] ==> dir [/local/java/gcc-13.3.0/bin/../lib/gcc]
+          arg [-L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64] ==> dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64]
+          arg [-L/lib/../lib64] ==> dir [/lib/../lib64]
+          arg [-L/usr/lib/../lib64] ==> dir [/usr/lib/../lib64]
+          arg [-L/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../..] ==> dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../..]
+          arg [CMakeFiles/cmTC_1a00b.dir/OpenMPTryFlag.F90.o] ==> ignore
+          arg [-lgfortran] ==> lib [gfortran]
+          arg [-lm] ==> lib [m]
+          arg [-lgomp] ==> lib [gomp]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [--as-needed] ==> ignore
+          arg [-lquadmath] ==> lib [quadmath]
+          arg [--no-as-needed] ==> ignore
+          arg [-lm] ==> lib [m]
+          arg [-lpthread] ==> lib [pthread]
+          arg [-lc] ==> lib [c]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+        collapse library dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0] ==> [/local/java/gcc-13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0]
+        collapse library dir [/local/java/gcc-13.3.0/bin/../lib/gcc] ==> [/local/java/gcc-13.3.0/lib/gcc]
+        collapse library dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64] ==> [/local/java/gcc-13.3.0/lib64]
+        collapse library dir [/lib/../lib64] ==> [/lib64]
+        collapse library dir [/usr/lib/../lib64] ==> [/usr/lib64]
+        collapse library dir [/local/java/gcc-13.3.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../..] ==> [/local/java/gcc-13.3.0/lib]
+        implicit libs: [gfortran;m;gomp;gcc_s;gcc;quadmath;m;pthread;c;gcc_s;gcc]
+        implicit objs: []
+        implicit dirs: [/local/java/gcc-13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0;/local/java/gcc-13.3.0/lib/gcc;/local/java/gcc-13.3.0/lib64;/lib64;/usr/lib64;/local/java/gcc-13.3.0/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/FindOpenMP.cmake:456 (try_compile)"
+      - "/usr/share/cmake/Modules/FindOpenMP.cmake:596 (_OPENMP_GET_SPEC_DATE)"
+      - "CMakeLists.txt:169 (find_package)"
+    description: "Detecting C OpenMP version"
+    directories:
+      source: "/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-91XKdY"
+      binary: "/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-91XKdY"
+    cmakeVariables:
+      CMAKE_C_FLAGS: " -O3 -std=c99 -fPIC -Wall -ffloat-store -g -ftree-vectorize -fopenmp"
+      CMAKE_C_FLAGS_DEBUG: "-g -O0 -std=c99 -fPIC -Wall -ffloat-store -g -fopenmp"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/dcs/24/u5604126/OPS/OPS-Particles/cmake"
+    buildResult:
+      variable: "OpenMP_SPECTEST_C_"
+      cached: true
+      stdout: |
+        Change Dir: '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-91XKdY'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_e746e/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_e746e.dir/build.make CMakeFiles/cmTC_e746e.dir/build
+        gmake[1]: Entering directory '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-91XKdY'
+        Building C object CMakeFiles/cmTC_e746e.dir/OpenMPCheckVersion.c.o
+        /local/java/gcc-13.3.0/bin/gcc   -O3 -std=c99 -fPIC -Wall -ffloat-store -g -ftree-vectorize -fopenmp -fopenmp -std=gnu99 -o CMakeFiles/cmTC_e746e.dir/OpenMPCheckVersion.c.o -c /dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-91XKdY/OpenMPCheckVersion.c
+        Linking C executable cmTC_e746e
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e746e.dir/link.txt --verbose=1
+        /local/java/gcc-13.3.0/bin/gcc  -O3 -std=c99 -fPIC -Wall -ffloat-store -g -ftree-vectorize -fopenmp -fopenmp CMakeFiles/cmTC_e746e.dir/OpenMPCheckVersion.c.o -o cmTC_e746e
+        gmake[1]: Leaving directory '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-91XKdY'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/FindOpenMP.cmake:456 (try_compile)"
+      - "/usr/share/cmake/Modules/FindOpenMP.cmake:596 (_OPENMP_GET_SPEC_DATE)"
+      - "CMakeLists.txt:169 (find_package)"
+    description: "Detecting CXX OpenMP version"
+    directories:
+      source: "/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-KMItJE"
+      binary: "/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-KMItJE"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -O3 -fPIC -Wall -ffloat-store -g -std=c++11 -fopenmp"
+      CMAKE_CXX_FLAGS_DEBUG: "-g -O0 -fPIC -Wall -ffloat-store -g -std=c++11"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/dcs/24/u5604126/OPS/OPS-Particles/cmake"
+    buildResult:
+      variable: "OpenMP_SPECTEST_CXX_"
+      cached: true
+      stdout: |
+        Change Dir: '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-KMItJE'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_f7aef/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_f7aef.dir/build.make CMakeFiles/cmTC_f7aef.dir/build
+        gmake[1]: Entering directory '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-KMItJE'
+        Building CXX object CMakeFiles/cmTC_f7aef.dir/OpenMPCheckVersion.cpp.o
+        /local/java/gcc-13.3.0/bin/g++   -O3 -fPIC -Wall -ffloat-store -g -std=c++11 -fopenmp -fopenmp -std=gnu++11 -o CMakeFiles/cmTC_f7aef.dir/OpenMPCheckVersion.cpp.o -c /dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-KMItJE/OpenMPCheckVersion.cpp
+        Linking CXX executable cmTC_f7aef
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f7aef.dir/link.txt --verbose=1
+        /local/java/gcc-13.3.0/bin/g++  -O3 -fPIC -Wall -ffloat-store -g -std=c++11 -fopenmp -fopenmp CMakeFiles/cmTC_f7aef.dir/OpenMPCheckVersion.cpp.o -o cmTC_f7aef
+        gmake[1]: Leaving directory '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-KMItJE'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/FindOpenMP.cmake:456 (try_compile)"
+      - "/usr/share/cmake/Modules/FindOpenMP.cmake:596 (_OPENMP_GET_SPEC_DATE)"
+      - "CMakeLists.txt:169 (find_package)"
+    description: "Detecting Fortran OpenMP version"
+    directories:
+      source: "/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-FOjMBp"
+      binary: "/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-FOjMBp"
+    cmakeVariables:
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_Fortran_FLAGS: ""
+      CMAKE_Fortran_FLAGS_DEBUG: "-g"
+      CMAKE_MODULE_PATH: "/dcs/24/u5604126/OPS/OPS-Particles/cmake"
+    buildResult:
+      variable: "OpenMP_SPECTEST_Fortran_"
+      cached: true
+      stdout: |
+        Change Dir: '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-FOjMBp'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_aff51/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_aff51.dir/build.make CMakeFiles/cmTC_aff51.dir/build
+        gmake[1]: Entering directory '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-FOjMBp'
+        Building Fortran object CMakeFiles/cmTC_aff51.dir/OpenMPCheckVersion.F90.o
+        /local/java/gcc-13.3.0/bin/gfortran   -fopenmp -c /dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-FOjMBp/OpenMPCheckVersion.F90 -o CMakeFiles/cmTC_aff51.dir/OpenMPCheckVersion.F90.o
+        Linking Fortran executable cmTC_aff51
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_aff51.dir/link.txt --verbose=1
+        /local/java/gcc-13.3.0/bin/gfortran  -fopenmp CMakeFiles/cmTC_aff51.dir/OpenMPCheckVersion.F90.o -o cmTC_aff51
+        gmake[1]: Leaving directory '/dcs/24/u5604126/OPS/OPS-Particles/CMakeFiles/CMakeScratch/TryCompile-FOjMBp'
+        
+      exitCode: 0
+...

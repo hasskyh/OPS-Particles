@@ -15,7 +15,7 @@ void set_val(ACC<double> &A, const double *val) {
   A(0,0,0) = *val;
 }
 
-void apply_stencil(const ACC<double> &A, 
+void apply_stencil(const ACC<double> &A,
   ACC<double> &Anew, double *error) {
   Anew(0,0,0) = 0.25f * ( A(1,0,0) + A(-1,0,0)
       + A(0,-1,0) + A(0,1,0) + A(1,0,-1) + A(-1,0,-1)
@@ -25,13 +25,13 @@ void apply_stencil(const ACC<double> &A,
 }
 
 void set_equilibrium(ACC<double> &f,
-  const ACC<double> &rho, 
-  const ACC<double> &ux, 
-  const ACC<double> &uy, 
-  const ACC<double> &uz, 
-  const int *cx, 
+  const ACC<double> &rho,
+  const ACC<double> &ux,
+  const ACC<double> &uy,
+  const ACC<double> &uz,
+  const int *cx,
   const int *cy,
-  const int *cz, 
+  const int *cz,
   const double *w) {
 
   double u_x = ux(0,0,0);
@@ -39,27 +39,27 @@ void set_equilibrium(ACC<double> &f,
   double u_z = uz(0,0,0);
   double density = rho(0,0,0);
 
-  double uu = u_x*u_x 
+  double uu = u_x*u_x
     + u_y*u_y
     + u_z*u_z;
 
   for (int i = 0; i < 27; i++) {
-    double cu = cx[i]*ux(0,0,0) 
-    + cy[i]*uy(0,0,0) 
+    double cu = cx[i]*ux(0,0,0)
+    + cy[i]*uy(0,0,0)
     + cz[i]*uz(0,0,0);
 
-    f(i,0,0,0) = w[i] * density * 
+    f(i,0,0,0) = w[i] * density *
       (1 + 3*cu + 4.5*cu*cu - 1.5*uu);
   }
 }
 
 
-void macro(const ACC<double> &f, 
-  ACC<double> &rho, 
-  ACC<double> &ux, 
-  ACC<double> &uy, 
-  ACC<double> &uz, 
-  const int *cx, 
+void macro(const ACC<double> &f,
+  ACC<double> &rho,
+  ACC<double> &ux,
+  ACC<double> &uy,
+  ACC<double> &uz,
+  const int *cx,
   const int *cy,
   const int *cz) {
 
@@ -91,33 +91,33 @@ void macro(const ACC<double> &f,
 
 void collide(const ACC<double> &f,
   ACC<double> &f_copy,
-  const ACC<double> &rho, 
-  const ACC<double> &ux, 
-  const ACC<double> &uy, 
-  const ACC<double> &uz, 
-  const int *cx, 
+  const ACC<double> &rho,
+  const ACC<double> &ux,
+  const ACC<double> &uy,
+  const ACC<double> &uz,
+  const int *cx,
   const int *cy,
-  const int *cz, 
+  const int *cz,
   const double *w,
   const double *tau) {
-  
+
   double u_x = ux(0,0,0);
   double u_y = uy(0,0,0);
   double u_z = uz(0,0,0);
   double density = rho(0,0,0);
 
-  double uu = u_x*u_x 
+  double uu = u_x*u_x
     + u_y*u_y
     + u_z*u_z;
 
   for (int i = 0; i < 27; i++) {
-    double cu = cx[i]*ux(0,0,0) 
-    + cy[i]*uy(0,0,0) 
+    double cu = cx[i]*ux(0,0,0)
+    + cy[i]*uy(0,0,0)
     + cz[i]*uz(0,0,0);
 
     double fi = f(i,0,0,0);
 
-    double f_eq_i = w[i] * density * 
+    double f_eq_i = w[i] * density *
       (1 + 3*cu + 4.5*cu*cu - 1.5*uu);
 
     f_copy(i,0,0,0) = fi - (fi - f_eq_i)/(*tau);
@@ -125,11 +125,11 @@ void collide(const ACC<double> &f,
 }
 
 void stream(ACC<double> &f,
-  const ACC<double> &f_copy, 
-  const int *cx, 
+  const ACC<double> &f_copy,
+  const int *cx,
   const int *cy,
   const int *cz) {
-  
+
   for (int i = 0; i < 27; i++) {
     f(i,0,0,0) = f_copy(i, -cx[i], -cy[i], -cz[i]);
   }
@@ -146,8 +146,8 @@ void bump_experiment(ACC<double> &ux,
   double x = (double) idx[0];
   double y = (double) idx[1];
   double z = (double) idx[2];
-  double r_sqrd = (x-centrex)*(x-centrex) + 
-                  (y-centrey)*(y-centrey) + 
+  double r_sqrd = (x-centrex)*(x-centrex) +
+                  (y-centrey)*(y-centrey) +
                   (z-centrez)*(z-centrez);
   ux(0,0,0) = amplitude * exp(-r_sqrd / (2 * width * width));
 }
@@ -164,52 +164,91 @@ void open_boundary(ACC<double> &f,
 }
 
 void pressurised_boundary(ACC<double> &f_copy,
-                          const ACC<double> &rho, 
-                          const ACC<double> &ux, 
-                          const ACC<double> &uy, 
-                          const ACC<double> &uz, 
-                          const int *cx, 
+                          const ACC<double> &rho,
+                          const ACC<double> &ux,
+                          const ACC<double> &uy,
+                          const ACC<double> &uz,
+                          const int *cx,
                           const int *cy,
-                          const int *cz, 
+                          const int *cz,
                           const double *w,
                           const int *idx,
                           const int *dims) {
   int ox = idx[0] < 0 ? 1 : (idx[0] >= dims[0] ? -1 : 0);
   int oy = idx[1] < 0 ? 1 : (idx[1] >= dims[1] ? -1 : 0);
   int oz = idx[2] < 0 ? 1 : (idx[2] >= dims[2] ? -1 : 0);
-  if (ox == 0 && oy == 0 && oz == 0) return;
+  if (ox != 0 || oy != 0 || oz != 0) {
+    double u_x = ux(ox,oy,oz);
+    double u_y = uy(ox,oy,oz);
+    double u_z = uz(ox,oy,oz);
+    double density = rho(ox,oy,oz);
 
-  double u_x = ux(ox,oy,oz);
-  double u_y = uy(ox,oy,oz);
-  double u_z = uz(ox,oy,oz);
-  double density = rho(ox,oy,oz);
+    double uu = u_x*u_x
+      + u_y*u_y
+      + u_z*u_z;
 
-  double uu = u_x*u_x 
-    + u_y*u_y
-    + u_z*u_z;
+    for (int i = 0; i < 27; i++) {
+      double cu = cx[i]*u_x
+        + cy[i]*u_y
+        + cz[i]*u_z;
 
-  for (int i = 0; i < 27; i++) {
-    double cu = cx[i]*u_x 
-    + cy[i]*u_y 
-    + cz[i]*u_z;
+      double f_eq_n = w[i] * density *
+        (1 + 3*cu + 4.5*cu*cu - 1.5*uu);
+      double f_eq_b = w[i] * 1 *
+        (1 + 3*cu + 4.5*cu*cu - 1.5*uu);
 
-    double f_eq_n = w[i] * density * 
-      (1 + 3*cu + 4.5*cu*cu - 1.5*uu);
-    double f_eq_b = w[i] * 1 *
-      (1 + 3*cu + 4.5*cu*cu - 1.5*uu);
-    
-    f_copy(i,0,0,0) = f_eq_b + (f_copy(i,ox,oy,oz) - f_eq_n);
+      f_copy(i,0,0,0) = f_eq_b + (f_copy(i,ox,oy,oz) - f_eq_n);
+    }
   }
 }
 
-inline double hash_noise(unsigned int a, unsigned int b, unsigned int c,
-                         unsigned int seed) {
-  unsigned int h = a * 73856093u ^ b * 19349663u ^ c * 83492791u ^ seed * 2654435761u;
-  h ^= h >> 16; h *= 0x7feb352dU;
-  h ^= h >> 15; h *= 0x846ca68bU;
-  h ^= h >> 16;
-  return h * (2.0 / 4294967295.0) - 1.0;
+void closed_boundary(ACC<double> &f_copy,
+		     const ACC<double> &rho,
+		     const ACC<double> &ux,
+		     const ACC<double> &uy,
+		     const ACC<double> &uz,
+		     const int *cx,
+		     const int *cy,
+		     const int *cz,
+		     const double *w,
+		     const int *idx,
+		     const int *dims) {
+  int ox = idx[0] < 0 ? 1 : (idx[0] >= dims[0] ? -1 : 0);
+  int oy = idx[1] < 0 ? 1 : (idx[1] >= dims[1] ? -1 : 0);
+  int oz = idx[2] < 0 ? 1 : (idx[2] >= dims[2] ? -1 : 0);
+  if (ox != 0 || oy != 0 || oz != 0) {
+    double u_x = ux(ox,oy,oz);
+    double u_y = ux(ox,oy,oz);
+    double u_z = ux(ox,oy,oz);
+    double density = rho(ox,oy,oz);
+
+    double uu = u_x*u_x
+      + u_y*u_y
+      + u_z*u_z;
+
+    double uu_b = (1-ox*ox)*u_x*u_x
+      + (1-oy*oy)*u_y*u_y
+      + (1-oz*oz)*u_z*u_z;
+
+    for (int i = 0; i < 27; i++) {
+      double cu = cx[i]*u_x
+        + cy[i]*u_y
+        + cz[i]*u_z;
+
+      double cu_b = (1-ox*ox)*cx[i]*u_x
+        + (1-oy*oy)*cy[i]*u_y
+        + (1-oz*oz)*cz[i]*u_z;
+
+      double f_eq_n = w[i] * density *
+        (1 + 3*cu + 4.5*cu*cu - 1.5*uu);
+      double f_eq_b = w[i] * 1 *
+        (1 + 3*cu_b + 4.5*cu_b*cu_b - 1.5*uu_b);
+
+      f_copy(i,0,0,0) = f_eq_b + (f_copy(i,ox,oy,oz) - f_eq_n);
+    }
+  }
 }
+
 
 // params = {centre_y, centre_z, radius, u_inlet, density, timestep, noise_amp}
 // noise_amp is the transverse velocity fluctuation as a fraction of u_inlet.
@@ -223,6 +262,14 @@ void inlet(ACC<double> &f, const int *idx, double *params,
   const double density  = params[4];
   const unsigned int step = (unsigned int) params[5];
   const double noise_amp  = params[6];
+  const auto hash_noise = [](unsigned int a, unsigned int b, unsigned int c,
+                             unsigned int seed) {
+    unsigned int h = a * 73856093u ^ b * 19349663u ^ c * 83492791u ^ seed * 2654435761u;
+    h ^= h >> 16; h *= 0x7feb352dU;
+    h ^= h >> 15; h *= 0x846ca68bU;
+    h ^= h >> 16;
+    return h * (2.0 / 4294967295.0) - 1.0;
+  };
 
   const double dy = idx[1] - centre_y;
   const double dz = idx[2] - centre_z;

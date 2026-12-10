@@ -1,0 +1,104 @@
+In file included from pdesj_ops.cpp:15:
+/dcs/24/u5604126/OPS/OPS-Particles/ops/c/include/ops_particle_seq.h: In function ‘void init_off_grids(ops_arg&, int, int, int&, ops_particle_mapping)’:
+/dcs/24/u5604126/OPS/OPS-Particles/ops/c/include/ops_particle_seq.h:515:9: warning: unused variable ‘ifirst’ [-Wunused-variable]
+  515 |     int ifirst = part2grid[0];
+      |         ^~~~~~
+/dcs/24/u5604126/OPS/OPS-Particles/ops/c/include/ops_particle_seq.h:516:9: warning: unused variable ‘local_point’ [-Wunused-variable]
+  516 |     int local_point[OPS_MAX_DIM] = {};
+      |         ^~~~~~~~~~~
+/dcs/24/u5604126/OPS/OPS-Particles/ops/c/include/ops_particle_seq.h:517:9: warning: variable ‘d_mb’ set but not used [-Wunused-but-set-variable]
+  517 |     int d_mb[OPS_MAX_DIM] = {};
+      |         ^~~~
+/dcs/24/u5604126/OPS/OPS-Particles/ops/c/include/ops_particle_seq.h: In function ‘void compute_offsets(ops_arg&, int, int, int, ops_particle_mapping, int&, int&, OPS_instance*)’:
+/dcs/24/u5604126/OPS/OPS-Particles/ops/c/include/ops_particle_seq.h:550:9: warning: variable ‘d_mb’ set but not used [-Wunused-but-set-variable]
+  550 |     int d_mb[OPS_MAX_DIM] = {};
+      |         ^~~~
+/dcs/24/u5604126/OPS/OPS-Particles/ops/c/include/ops_particle_seq.h:581:10: warning: variable ‘d_mb’ set but not used [-Wunused-but-set-variable]
+  581 |      int d_mb[OPS_MAX_DIM] = {};
+      |          ^~~~
+In file included from pdesj_ops.cpp:40:
+lattice_kernels.h: In function ‘void closed_boundary(ACC<double>&, const ACC<double>&, const ACC<double>&, const ACC<double>&, const ACC<double>&, const int*, const int*, const int*, const double*, const int*, const int*)’:
+lattice_kernels.h:233:5: error: expected ‘,’ or ‘;’ before ‘for’
+  233 |     for (int i = 0; i < 27; i++) {
+      |     ^~~
+lattice_kernels.h:233:21: error: ‘i’ was not declared in this scope
+  233 |     for (int i = 0; i < 27; i++) {
+      |                     ^
+lattice_kernels.h:223:12: warning: unused variable ‘density’ [-Wunused-variable]
+  223 |     double density = rho(ox,oy,oz);
+      |            ^~~~~~~
+lattice_kernels.h:225:12: warning: unused variable ‘uu’ [-Wunused-variable]
+  225 |     double uu = u_x*u_x
+      |            ^~
+lattice_kernels.h:229:12: warning: unused variable ‘uu_b’ [-Wunused-variable]
+  229 |     double uu_b = (1-ox*ox)*u_x*u_x
+      |            ^~~~
+In file included from pdesj_ops.cpp:38:
+/dcs/24/u5604126/OPS/OPS-Particles/ops/c/include/ops_particle_insert_del.h: In instantiation of ‘void ops_particle_insert_impl(indices<J ...>, int (*)(int, double*, double*, double*, double*), void (*)(ParamType ...), const char*, ops_particle, int, int, int, double*, double*, OPSARG ...) [with ParamType = {ACCP<double>&}; OPSARG = {ops_arg}; long unsigned int ...J = {0}; ops_particle = ops_particle_core*]’:
+/dcs/24/u5604126/OPS/OPS-Particles/ops/c/include/ops_particle_insert_del.h:360:27:   required from ‘void ops_particle_insert(void (*)(ParamType ...), const char*, int (*)(int, double*, double*, double*, double*), ops_particle, int, int, int, double*, double*, OPSPARG ...) [with ParamType = {ACCP<double>&}; OPSPARG = {ops_arg}; ops_particle = ops_particle_core*]’
+pdesj_ops.cpp:74:22:   required from here
+/dcs/24/u5604126/OPS/OPS-Particles/ops/c/include/ops_particle_insert_del.h:158:11: warning: unused variable ‘args’ [-Wunused-variable]
+  158 |   ops_arg args[N] = {arguments...};
+      |           ^~~~
+/dcs/24/u5604126/OPS/OPS-Particles/ops/c/include/ops_particle_seq.h: In instantiation of ‘void ops_particle_par_loop_impl(indices<J ...>, void (*)(ParamType ...), const char*, ops_particle, int, ops_particle_iterate_type, double*, ops_particle_mapping, OPSARG ...) [with ParamType = {ACCP<double>&, const ACCP<double>&, const ACC<double>&, const ACC<double>&, const ACC<double>&, const ACC<double>&, const double*}; OPSARG = {ops_arg, ops_arg, ops_arg, ops_arg, ops_arg, ops_arg, ops_arg}; long unsigned int ...J = {0, 1, 2, 3, 4, 5, 6}; ops_particle = ops_particle_core*; ops_particle_mapping = ops_particle_mapping_core*]’:
+/dcs/24/u5604126/OPS/OPS-Particles/ops/c/include/ops_particle_seq.h:960:29:   required from ‘void ops_particle_par_loop(void (*)(ParamType ...), const char*, ops_particle, int, ops_particle_iterate_type, double*, ops_particle_mapping, OPSARG ...) [with ParamType = {ACCP<double>&, const ACCP<double>&, const ACC<double>&, const ACC<double>&, const ACC<double>&, const ACC<double>&, const double*}; OPSARG = {ops_arg, ops_arg, ops_arg, ops_arg, ops_arg, ops_arg, ops_arg}; ops_particle = ops_particle_core*; ops_particle_mapping = ops_particle_mapping_core*]’
+pdesj_ops.cpp:384:28:   required from here
+/dcs/24/u5604126/OPS/OPS-Particles/ops/c/include/ops_particle_seq.h:824:11: warning: unused variable ‘args’ [-Wunused-variable]
+  824 |   ops_arg args[N] = {arguments...};
+      |           ^~~~
+/dcs/24/u5604126/OPS/OPS-Particles/ops/c/include/ops_particle_seq.h: In instantiation of ‘void ops_particle_par_loop_impl(indices<J ...>, void (*)(ParamType ...), const char*, ops_particle, int, ops_particle_iterate_type, double*, ops_particle_mapping, OPSARG ...) [with ParamType = {ACCP<double>&, const ACCP<double>&, const double*}; OPSARG = {ops_arg, ops_arg, ops_arg}; long unsigned int ...J = {0, 1, 2}; ops_particle = ops_particle_core*; ops_particle_mapping = ops_particle_mapping_core*]’:
+/dcs/24/u5604126/OPS/OPS-Particles/ops/c/include/ops_particle_seq.h:960:29:   required from ‘void ops_particle_par_loop(void (*)(ParamType ...), const char*, ops_particle, int, ops_particle_iterate_type, double*, ops_particle_mapping, OPSARG ...) [with ParamType = {ACCP<double>&, const ACCP<double>&, const double*}; OPSARG = {ops_arg, ops_arg, ops_arg}; ops_particle = ops_particle_core*; ops_particle_mapping = ops_particle_mapping_core*]’
+pdesj_ops.cpp:394:28:   required from here
+/dcs/24/u5604126/OPS/OPS-Particles/ops/c/include/ops_particle_seq.h:824:11: warning: unused variable ‘args’ [-Wunused-variable]
+In file included from pdesj_ops.cpp:14:
+/dcs/24/u5604126/OPS/OPS-Particles/ops/c/include/ops_lib_core.h: In instantiation of ‘ACCP<T>::ACCP(int, int, T*) [with T = double]’:
+/dcs/24/u5604126/OPS/OPS-Particles/ops/c/include/ops_particle_seq.h:745:23:   required from ‘static char* particle_param_handler<ACCP<T> >::construct(const ops_arg&, int, int, ops_block, ops_particle_mapping, size_t) [with T = double; ops_block = ops_block_core*; ops_particle_mapping = ops_particle_mapping_core*; size_t = long unsigned int]’
+/dcs/24/u5604126/OPS/OPS-Particles/ops/c/include/ops_particle_insert_del.h:161:72:   required from ‘void ops_particle_insert_impl(indices<J ...>, int (*)(int, double*, double*, double*, double*), void (*)(ParamType ...), const char*, ops_particle, int, int, int, double*, double*, OPSARG ...) [with ParamType = {ACCP<double>&}; OPSARG = {ops_arg}; long unsigned int ...J = {0}; ops_particle = ops_particle_core*]’
+/dcs/24/u5604126/OPS/OPS-Particles/ops/c/include/ops_particle_insert_del.h:360:27:   required from ‘void ops_particle_insert(void (*)(ParamType ...), const char*, int (*)(int, double*, double*, double*, double*), ops_particle, int, int, int, double*, double*, OPSPARG ...) [with ParamType = {ACCP<double>&}; OPSPARG = {ops_arg}; ops_particle = ops_particle_core*]’
+pdesj_ops.cpp:74:22:   required from here
+/dcs/24/u5604126/OPS/OPS-Particles/ops/c/include/ops_lib_core.h:1602:7: warning: ‘ACCP<double>::mdim’ will be initialized after [-Wreorder]
+ 1602 |   int mdim;
+      |       ^~~~
+/dcs/24/u5604126/OPS/OPS-Particles/ops/c/include/ops_lib_core.h:1597:7: warning:   ‘int ACCP<double>::bin_address’ [-Wreorder]
+ 1597 |   int bin_address;
+      |       ^~~~~~~~~~~
+/dcs/24/u5604126/OPS/OPS-Particles/ops/c/include/ops_lib_core.h:1578:3: warning:   when initialized here [-Wreorder]
+ 1578 |   ACCP(int _mdim, int _sizex, T *_ptr) :
+      |   ^~~~
+In file included from /dcs/24/u5604126/OPS/OPS-Particles/ops/c/include/ops_particle_seq.h:23:
+/dcs/24/u5604126/OPS/OPS-Particles/ops/c/include/ops_seq_v2.h: At global scope:
+/dcs/24/u5604126/OPS/OPS-Particles/ops/c/include/ops_seq_v2.h:204:13: warning: ‘void initoffs(const ops_arg&, int*, const int&, int*, int*)’ defined but not used [-Wunused-function]
+  204 | static void initoffs(const ops_arg &arg, int *offs, const int &ndim, int *start, int *end) {
+      |             ^~~~~~~~
+In file included from ./mpi_openmp/mpi_openmp_kernels.cpp:27:
+./mpi_openmp/closed_boundary_kernel.cpp: In function ‘void ops_par_loop_closed_boundary(const char*, ops_block, int, int*, ops_arg, ops_arg, ops_arg, ops_arg, ops_arg, ops_arg, ops_arg, ops_arg, ops_arg, ops_arg, ops_arg)’:
+./mpi_openmp/closed_boundary_kernel.cpp:216:5: error: expected ‘,’ or ‘;’ before ‘for’
+  216 |     for (int i = 0; i < 27; i++) {
+      |     ^~~
+./mpi_openmp/closed_boundary_kernel.cpp:216:21: error: ‘i’ was not declared in this scope
+  216 |     for (int i = 0; i < 27; i++) {
+      |                     ^
+./mpi_openmp/closed_boundary_kernel.cpp:206:12: warning: unused variable ‘density’ [-Wunused-variable]
+  206 |     double density = rho(ox,oy,oz);
+      |            ^~~~~~~
+./mpi_openmp/closed_boundary_kernel.cpp:208:12: warning: unused variable ‘uu’ [-Wunused-variable]
+  208 |     double uu = u_x*u_x
+      |            ^~
+./mpi_openmp/closed_boundary_kernel.cpp:212:12: warning: unused variable ‘uu_b’ [-Wunused-variable]
+  212 |     double uu_b = (1-ox*ox)*u_x*u_x
+      |            ^~~~
+./mpi_openmp/closed_boundary_kernel.cpp:145:25: warning: unused variable ‘cx’ [-Wunused-variable]
+  145 |     int * __restrict__  cx = (int *)args[5].data;
+      |                         ^~
+./mpi_openmp/closed_boundary_kernel.cpp:146:25: warning: unused variable ‘cy’ [-Wunused-variable]
+  146 |     int * __restrict__  cy = (int *)args[6].data;
+      |                         ^~
+./mpi_openmp/closed_boundary_kernel.cpp:147:25: warning: unused variable ‘cz’ [-Wunused-variable]
+  147 |     int * __restrict__  cz = (int *)args[7].data;
+      |                         ^~
+./mpi_openmp/closed_boundary_kernel.cpp:148:28: warning: unused variable ‘w’ [-Wunused-variable]
+  148 |     double * __restrict__  w = (double *)args[8].data;
+      |                            ^
+make: *** [/dcs/24/u5604126/OPS/OPS-Particles/ops/../makefiles/Makefile.c_app:159: pdesj_seq] Error 1
+no rho_timestep_*.txt files in /dcs/24/u5604126/OPS/OPS-Particles/apps/c/PolyDisperse-Evaporating-Spray-Jet/data
+run the simulation first, or pass --dir
