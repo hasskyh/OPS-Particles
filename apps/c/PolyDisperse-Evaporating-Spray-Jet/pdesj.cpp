@@ -64,6 +64,8 @@ int main(int argc, char ** argv) {
     //==========================================================
     // Set up variables
     //==========================================================
+    int Nsteps = 1000;
+    int output_interval = 20;
 
     ops_block lb_block = ops_decl_block(3, "lattice-boltzmann_grid");
     int xmax = 192;
@@ -84,7 +86,7 @@ int main(int argc, char ** argv) {
     int d_m[]  = {-1,-1,-1};     // max boundary depths in the negative direction
     int d_p[]  = { 1, 1, 1};     // max boundary depths in the positive direction
 
-    const double velocity_val = 0.0;
+    const double velocity_val = 0.01;
     const double tau = 0.55;
 
     double *temp_dbl = NULL;
@@ -189,6 +191,8 @@ int main(int argc, char ** argv) {
     int full_range[] = {-1,xmax+1, -1,ymax+1, -1,zmax+1};
     int interior[] = {0,xmax, 0,ymax, 0,zmax};
     int left_wall[] = {-1,0, 0,ymax, 0,zmax};
+    int right_wall[] = {xmax,xmax+1, 0,ymax, 0,zmax};
+    int mid_column[] = {29,41, 0,ymax, (zmax/2 - 4),(zmax/2 + 4)};
     ops_par_loop(init_particle_grid, "init particles", lb_block, 3, interior,
               ops_arg_dat(position_grid, 3, S3D_1pt, "double", OPS_WRITE),
               ops_arg_gbl(&dx, 1, "double", OPS_READ),
@@ -200,12 +204,13 @@ int main(int argc, char ** argv) {
     ops_par_loop(set_val, "set val", lb_block, 3, full_range,
       ops_arg_dat(u_x, 1, S3D_1pt, "double", OPS_WRITE),
       ops_arg_gbl(&velocity_val, 1, "double", OPS_READ));
+    const int no_velocity = 0.0;
     ops_par_loop(set_val, "set val", lb_block, 3, full_range,
       ops_arg_dat(u_y, 1, S3D_1pt, "double", OPS_WRITE),
-      ops_arg_gbl(&velocity_val, 1, "double", OPS_READ));
+      ops_arg_gbl(&no_velocity, 1, "double", OPS_READ));
     ops_par_loop(set_val, "set val", lb_block, 3, full_range,
       ops_arg_dat(u_z, 1, S3D_1pt, "double", OPS_WRITE),
-      ops_arg_gbl(&velocity_val, 1, "double", OPS_READ));
+      ops_arg_gbl(&no_velocity, 1, "double", OPS_READ));
     ops_par_loop(set_zero, "set zero", lb_block, 3, full_range,
       ops_arg_dat(temperature, 1, S3D_1pt, "double", OPS_WRITE));
     ops_par_loop(set_zero, "set zero", lb_block, 3, full_range,
@@ -239,8 +244,6 @@ int main(int argc, char ** argv) {
     // Run simulation
     //=============================================================
 
-    int Nsteps = 10000;
-
     // Particle source: a disc matching the inlet, just downstream of it
     // (lattice units). Must be inside the particle domain [0, xmax-1].
     const double inlet_disc[] = {(ymax - 1) / 2.0, (zmax - 1) / 2.0, 12.0};
@@ -261,7 +264,7 @@ int main(int argc, char ** argv) {
 
     for (int timestep = 0; timestep < Nsteps; timestep++) {
 
-      if (timestep % 50 == 0) {
+      if (timestep % output_interval == 0) {
         output_grid_dat(group, timestep);
         ops_particle_print_data_to_txtfile(particle,
           ("data/particle_data_" + std::to_string(timestep) + ".txt").c_str());
@@ -302,9 +305,39 @@ int main(int argc, char ** argv) {
         ops_arg_gbl(size, 3, "int", OPS_READ)
       );
 
-      params[5] = timestep;
-      params[3] = 0.01;
+      ops_par_loop(pressurised_boundary, "boundary", lb_block, 3, right_wall,
+        ops_arg_dat(f_copy,  27, S3D_27, "double", OPS_RW),
+        ops_arg_dat(rho, 1, S3D_27, "double", OPS_READ),
+        ops_arg_dat(u_x, 1, S3D_27, "double", OPS_READ),
+        ops_arg_dat(u_y, 1, S3D_27, "double", OPS_READ),
+        ops_arg_dat(u_z, 1, S3D_27, "double", OPS_READ),
+        ops_arg_gbl(c_x, 27, "int", OPS_READ),
+        ops_arg_gbl(c_y, 27, "int", OPS_READ),
+        ops_arg_gbl(c_z, 27, "int", OPS_READ),
+        ops_arg_gbl(w_d3q27, 27, "double", OPS_READ),
+        ops_arg_idx(),
+        ops_arg_gbl(size, 3, "int", OPS_READ)
+      );
+
+      //Add an obstacle just so there is some interesting turbulence
+      int dims[] = {30,40, 0,ymax, (zmax/2 - 5),(zmax/2 + 5)};
+      ops_par_loop(closed, "obstacle", lb_block, 3, mid_column,
+        ops_arg_dat(f_copy,  27, S3D_27, "double", OPS_RW),
+        ops_arg_dat(rho, 1, S3D_27, "double", OPS_READ),
+        ops_arg_dat(u_x, 1, S3D_27, "double", OPS_READ),
+        ops_arg_dat(u_y, 1, S3D_27, "double", OPS_READ),
+        ops_arg_dat(u_z, 1, S3D_27, "double", OPS_READ),
+        ops_arg_gbl(c_x, 27, "int", OPS_READ),
+        ops_arg_gbl(c_y, 27, "int", OPS_READ),
+        ops_arg_gbl(c_z, 27, "int", OPS_READ),
+        ops_arg_gbl(w_d3q27, 27, "double", OPS_READ),
+        ops_arg_idx(),
+        ops_arg_gbl(dims, 6, "int", OPS_READ)
+      );
+
       params[2] = ymax/2;
+      params[3] = 0.01;
+      params[5] = timestep;
       params[6] = 0.0;  // no noise on the slow wall flow
       ops_par_loop(inlet, "wall speed", lb_block, 3, left_wall,
         ops_arg_dat(f_copy,  27, S3D_1pt, "double", OPS_RW),
@@ -315,6 +348,7 @@ int main(int argc, char ** argv) {
         ops_arg_gbl(c_z, 27, "int", OPS_READ),
         ops_arg_gbl(w_d3q27, 27, "double", OPS_READ)
       );
+
 
       params[3] = 0.1;
       params[2] = 6;

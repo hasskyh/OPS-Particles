@@ -1,4 +1,4 @@
-// Auto-generated at 2026-12-10 01:32:03.405226 by ops-translator
+// Auto-generated at 2026-12-10 18:43:19.635983 by ops-translator
 
 __constant__ int dims_set_one[1][2];
 static int dims_set_one_h[1][2] = {{0}};

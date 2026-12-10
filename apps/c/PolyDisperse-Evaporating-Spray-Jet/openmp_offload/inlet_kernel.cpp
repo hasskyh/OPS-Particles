@@ -1,4 +1,4 @@
-// Auto-generated at 2026-12-10 01:32:03.486088 by ops-translator
+// Auto-generated at 2026-12-10 18:43:19.731288 by ops-translator
 
 
 //  ==================
@@ -50,13 +50,13 @@ void ops_par_loop_inlet_execute(ops_kernel_descriptor *desc)
     args[6] = arg6;
 
 #if defined(CHECKPOINTING) && !defined(OPS_LAZY)
-    if (!ops_checkpointing_before(args, 7, range, 8)) return;
+    if (!ops_checkpointing_before(args, 7, range, 10)) return;
 #endif
 
     if (block->instance->OPS_diags > 1)
     {
-        ops_timing_realloc(block->instance, 8, "inlet");
-        block->instance->OPS_kernels[8].count++;
+        ops_timing_realloc(block->instance, 10, "inlet");
+        block->instance->OPS_kernels[10].count++;
         ops_timers_core(&__c1, &__t1);
     }
 
@@ -194,7 +194,7 @@ void ops_par_loop_inlet_execute(ops_kernel_descriptor *desc)
 
     if (block->instance->OPS_diags > 1) {
         ops_timers_core(&__c2, &__t2);
-        block->instance->OPS_kernels[8].mpi_time += __t2 - __t1;
+        block->instance->OPS_kernels[10].mpi_time += __t2 - __t1;
     }
 
     #pragma omp target teams distribute parallel for collapse(3)
@@ -249,7 +249,7 @@ void ops_par_loop_inlet_execute(ops_kernel_descriptor *desc)
     if (block->instance->OPS_diags > 1)
     {
         ops_timers_core(&__c1, &__t1);
-        block->instance->OPS_kernels[8].time += __t1 - __t2;
+        block->instance->OPS_kernels[10].time += __t1 - __t2;
     }
 
 #ifndef OPS_LAZY
@@ -263,8 +263,8 @@ void ops_par_loop_inlet_execute(ops_kernel_descriptor *desc)
 //      Update kernel record
 //      ====================
         ops_timers_core(&__c2, &__t2);
-        block->instance->OPS_kernels[8].mpi_time += __t2 -__t1;
-        block->instance->OPS_kernels[8].transfer += ops_compute_transfer(dim, start_indx, end_indx, &arg0);
+        block->instance->OPS_kernels[10].mpi_time += __t2 -__t1;
+        block->instance->OPS_kernels[10].transfer += ops_compute_transfer(dim, start_indx, end_indx, &arg0);
     }
 }
 
@@ -293,6 +293,6 @@ void ops_par_loop_inlet(
     args[5] = arg5;
     args[6] = arg6;
 
-    create_kerneldesc_and_enque("inlet", args, 7, 8, dim, 1, range, block, ops_par_loop_inlet_execute);
+    create_kerneldesc_and_enque("inlet", args, 7, 10, dim, 1, range, block, ops_par_loop_inlet_execute);
 }
 #endif

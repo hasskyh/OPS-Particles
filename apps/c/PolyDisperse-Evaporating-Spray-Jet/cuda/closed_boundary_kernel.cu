@@ -1,4 +1,4 @@
-// Auto-generated at 2026-12-10 01:32:03.385846 by ops-translator
+// Auto-generated at 2026-12-10 18:43:19.607931 by ops-translator
 
 __constant__ int dims_closed_boundary[11][2];
 static int dims_closed_boundary_h[11][2] = {{0}};
@@ -13,8 +13,8 @@ __device__ void closed_boundary_gpu(ACC<double> &f_copy, const ACC<double> &rho,
   int oz = idx[2] < 0 ? 1 : (idx[2] >= dims[2] ? -1 : 0);
   if (ox != 0 || oy != 0 || oz != 0) {
     double u_x = ux(ox,oy,oz);
-    double u_y = ux(ox,oy,oz);
-    double u_z = ux(ox,oy,oz);
+    double u_y = uy(ox,oy,oz);
+    double u_z = uz(ox,oy,oz);
     double density = rho(ox,oy,oz);
 
     double uu = u_x*u_x

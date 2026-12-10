@@ -1,4 +1,4 @@
-// Auto-generated at 2026-12-10 01:32:03.488625 by ops-translator
+// Auto-generated at 2026-12-10 18:43:19.734048 by ops-translator
 
 
 //  ==================
@@ -44,13 +44,13 @@ void ops_par_loop_stream_execute(ops_kernel_descriptor *desc)
     args[4] = arg4;
 
 #if defined(CHECKPOINTING) && !defined(OPS_LAZY)
-    if (!ops_checkpointing_before(args, 5, range, 9)) return;
+    if (!ops_checkpointing_before(args, 5, range, 11)) return;
 #endif
 
     if (block->instance->OPS_diags > 1)
     {
-        ops_timing_realloc(block->instance, 9, "stream");
-        block->instance->OPS_kernels[9].count++;
+        ops_timing_realloc(block->instance, 11, "stream");
+        block->instance->OPS_kernels[11].count++;
         ops_timers_core(&__c1, &__t1);
     }
 
@@ -154,7 +154,7 @@ void ops_par_loop_stream_execute(ops_kernel_descriptor *desc)
 
     if (block->instance->OPS_diags > 1) {
         ops_timers_core(&__c2, &__t2);
-        block->instance->OPS_kernels[9].mpi_time += __t2 - __t1;
+        block->instance->OPS_kernels[11].mpi_time += __t2 - __t1;
     }
 
     #pragma omp target teams distribute parallel for collapse(3)
@@ -188,7 +188,7 @@ void ops_par_loop_stream_execute(ops_kernel_descriptor *desc)
     if (block->instance->OPS_diags > 1)
     {
         ops_timers_core(&__c1, &__t1);
-        block->instance->OPS_kernels[9].time += __t1 - __t2;
+        block->instance->OPS_kernels[11].time += __t1 - __t2;
     }
 
 #ifndef OPS_LAZY
@@ -202,9 +202,9 @@ void ops_par_loop_stream_execute(ops_kernel_descriptor *desc)
 //      Update kernel record
 //      ====================
         ops_timers_core(&__c2, &__t2);
-        block->instance->OPS_kernels[9].mpi_time += __t2 -__t1;
-        block->instance->OPS_kernels[9].transfer += ops_compute_transfer(dim, start_indx, end_indx, &arg0);
-        block->instance->OPS_kernels[9].transfer += ops_compute_transfer(dim, start_indx, end_indx, &arg1);
+        block->instance->OPS_kernels[11].mpi_time += __t2 -__t1;
+        block->instance->OPS_kernels[11].transfer += ops_compute_transfer(dim, start_indx, end_indx, &arg0);
+        block->instance->OPS_kernels[11].transfer += ops_compute_transfer(dim, start_indx, end_indx, &arg1);
     }
 }
 
@@ -229,6 +229,6 @@ void ops_par_loop_stream(
     args[3] = arg3;
     args[4] = arg4;
 
-    create_kerneldesc_and_enque("stream", args, 5, 9, dim, 1, range, block, ops_par_loop_stream_execute);
+    create_kerneldesc_and_enque("stream", args, 5, 11, dim, 1, range, block, ops_par_loop_stream_execute);
 }
 #endif

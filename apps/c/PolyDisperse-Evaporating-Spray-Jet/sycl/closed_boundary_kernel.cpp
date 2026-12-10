@@ -1,4 +1,4 @@
-// Auto-generated at 2026-12-10 01:32:03.558411 by ops-translator
+// Auto-generated at 2026-12-10 18:43:19.803645 by ops-translator
 
 
 //  ==================
@@ -265,8 +265,8 @@ void ops_par_loop_closed_boundary_execute(ops_kernel_descriptor *desc)
   int oz = idx[2] < 0 ? 1 : (idx[2] >= dims[2] ? -1 : 0);
   if (ox != 0 || oy != 0 || oz != 0) {
     double u_x = ux(ox,oy,oz);
-    double u_y = ux(ox,oy,oz);
-    double u_z = ux(ox,oy,oz);
+    double u_y = uy(ox,oy,oz);
+    double u_z = uz(ox,oy,oz);
     double density = rho(ox,oy,oz);
 
     double uu = u_x*u_x

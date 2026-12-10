@@ -202,6 +202,53 @@ void pressurised_boundary(ACC<double> &f_copy,
   }
 }
 
+void closed(ACC<double>&f_copy,
+		     const ACC<double> &rho,
+		     const ACC<double> &ux,
+		     const ACC<double> &uy,
+		     const ACC<double> &uz,
+		     const int *cx,
+		     const int *cy,
+		     const int *cz,
+		     const double *w,
+		     const int *idx,
+		     const int *dims) {
+  int ox = idx[0] < dims[0] ? 1 : (idx[0] >= dims[1] ? -1 : 0);
+  int oy = idx[1] < dims[2] ? 1 : (idx[1] >= dims[3] ? -1 : 0);
+  int oz = idx[2] < dims[4] ? 1 : (idx[2] >= dims[5] ? -1 : 0);
+  if (ox != 0 || oy != 0 || oz != 0) {
+    double u_x = ux(ox,oy,oz);
+    double u_y = uy(ox,oy,oz);
+    double u_z = uz(ox,oy,oz);
+    double density = rho(ox,oy,oz);
+
+    double uu = u_x*u_x
+      + u_y*u_y
+      + u_z*u_z;
+
+    double uu_b = (1-ox*ox)*u_x*u_x
+      + (1-oy*oy)*u_y*u_y
+      + (1-oz*oz)*u_z*u_z;
+
+    for (int i = 0; i < 27; i++) {
+      double cu = cx[i]*u_x
+        + cy[i]*u_y
+        + cz[i]*u_z;
+
+      double cu_b = (1-ox*ox)*cx[i]*u_x
+        + (1-oy*oy)*cy[i]*u_y
+        + (1-oz*oz)*cz[i]*u_z;
+
+      double f_eq_n = w[i] * density *
+        (1 + 3*cu + 4.5*cu*cu - 1.5*uu);
+      double f_eq_b = w[i] * 1 *
+        (1 + 3*cu_b + 4.5*cu_b*cu_b - 1.5*uu_b);
+
+      f_copy(i,0,0,0) = f_eq_b + (f_copy(i,ox,oy,oz) - f_eq_n);
+    }
+  }
+}
+
 void closed_boundary(ACC<double> &f_copy,
 		     const ACC<double> &rho,
 		     const ACC<double> &ux,
@@ -218,8 +265,8 @@ void closed_boundary(ACC<double> &f_copy,
   int oz = idx[2] < 0 ? 1 : (idx[2] >= dims[2] ? -1 : 0);
   if (ox != 0 || oy != 0 || oz != 0) {
     double u_x = ux(ox,oy,oz);
-    double u_y = ux(ox,oy,oz);
-    double u_z = ux(ox,oy,oz);
+    double u_y = uy(ox,oy,oz);
+    double u_z = uz(ox,oy,oz);
     double density = rho(ox,oy,oz);
 
     double uu = u_x*u_x

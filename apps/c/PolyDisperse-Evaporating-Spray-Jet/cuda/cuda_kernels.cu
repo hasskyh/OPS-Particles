@@ -1,4 +1,4 @@
-// Auto-generated at 2026-12-10 01:32:03.399892 by ops-translator
+// Auto-generated at 2026-12-10 18:43:19.629878 by ops-translator
 
 // headers
 #define OPS_3D
@@ -50,6 +50,8 @@ void ops_decl_const_char(OPS_instance *instance, int dim, char const *type, int 
 #include "set_equilibrium_kernel.cu"
 #include "collide_kernel.cu"
 #include "closed_boundary_kernel.cu"
+#include "pressurised_boundary_kernel.cu"
+#include "closed_kernel.cu"
 #include "inlet_kernel.cu"
 #include "stream_kernel.cu"
 #include "macro_kernel.cu"
